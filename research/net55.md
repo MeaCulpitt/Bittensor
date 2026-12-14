@@ -1,6 +1,6 @@
-# Subnet 55: Root
+# Subnet 55: NIOME
 
-> Registry name was `Precog` — updated to live chain name `Root`.
+> Name history: third-party registry said `Precog`; first live scrape showed placeholder `Root`; live chain name **NIOME** confirmed 2026-12-14 (repo genomesio/subnet-niome unchanged throughout).
 
 ## One-liner
 Owner describes it as: NIOME is a decentralized AI subnet that enables privacy-safe genomic intelligence by replacing real human genomes with high-fidelity synthetic genomic profiles [1]

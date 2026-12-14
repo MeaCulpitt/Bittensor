@@ -1,5 +1,8 @@
 # Subnet 1: Apex
 
+
+> Chain repo update (14 Dec 2026): chain-registered github repo is now `https://github.com/macrocosm-os/apex` (profile body below still analyses an earlier generation / older repo). live_names.json unaffected.
+
 ## One-liner
 Owner describes it as: The general intelligence platform [1]
 ## Product / service

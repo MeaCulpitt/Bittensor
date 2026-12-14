@@ -1,0 +1,72 @@
+{
+ "new_netuids": [],
+ "missing_from_chain": [],
+ "renames_vs_live_names": [
+  {
+   "netuid": 55,
+   "live_names.json": "Root",
+   "chain_now": "NIOME"
+  },
+  {
+   "netuid": 136,
+   "live_names.json": "Unknown",
+   "chain_now": "Livedreams"
+  }
+ ],
+ "header_name_drift": [
+  {
+   "netuid": 55,
+   "header": "Root",
+   "chain_now": "NIOME"
+  },
+  {
+   "netuid": 136,
+   "header": "Unknown (SN136)",
+   "chain_now": "Livedreams"
+  }
+ ],
+ "emission_baseline": {
+  "files_with_dated_snapshot": 123,
+  "files_with_snapshot_older_than_2days": 0,
+  "woy_movers_over_2pp": [],
+  "note": "baseline availability only"
+ },
+ "intraday_emission_shifts_ge_05pp": [],
+ "github_diffs": [
+  {
+   "netuid": 1,
+   "chain_now": "https://github.com/macrocosm-os/apex",
+   "profile_md": "https://github.com/macrocosm-os/prompting"
+  },
+  {
+   "netuid": 2,
+   "chain_now": "https://github.com/DaniLabsAI/subnet",
+   "profile_md": "https://github.com/inference-labs-inc/omron-subnet"
+  },
+  {
+   "netuid": 3,
+   "chain_now": "https://github.com/unarbos/teutonic",
+   "profile_md": "https://github.com/tplr-ai/templar"
+  },
+  {
+   "netuid": 5,
+   "chain_now": "https://github.com/hone-subnet-org/hone-subnet",
+   "profile_md": "https://github.com/openkaito/openkaito"
+  },
+  {
+   "netuid": 8,
+   "chain_now": "https://github.com/taoshidev/vanta-network",
+   "profile_md": "https://github.com/taoshidev/proprietary-trading-network"
+  },
+  {
+   "netuid": 9,
+   "chain_now": "https://github.com/macrocosm-os/iota",
+   "profile_md": "https://github.com/macrocosm-os/pretraining"
+  },
+  {
+   "netuid": 10,
+   "chain_now": "https://github.com/Pareton-ai/pareton",
+   "profile_md": "https://github.com/sturdy-subnet/sturdy-subnet"
+  }
+ ]
+}

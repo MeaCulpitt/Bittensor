@@ -1,5 +1,7 @@
 # Subnet 10: Pareton
 
+
+> Chain repo update (14 Dec 2026): chain-registered github repo is now `https://github.com/Pareton-ai/pareton` (profile body below still analyses an earlier generation / older repo). live_names.json unaffected.
 > Registry name was `Sturdy` — updated to live chain name `Pareton`.
 
 ## One-liner

@@ -1,5 +1,7 @@
 # Subnet 2: DaniLabs
 
+
+> Chain repo update (14 Dec 2026): chain-registered github repo is now `https://github.com/DaniLabsAI/subnet` (profile body below still analyses an earlier generation / older repo). live_names.json unaffected.
 > Registry name was `Omron` — updated to live chain name `DaniLabs`.
 
 ## One-liner

@@ -1,5 +1,7 @@
 # Subnet 9: iota
 
+
+> Chain repo update (14 Dec 2026): chain-registered github repo is now `https://github.com/macrocosm-os/iota` (profile body below still analyses an earlier generation / older repo). live_names.json unaffected.
 > Registry name was `Pretraining` — updated to live chain name `iota`.
 
 ## One-liner

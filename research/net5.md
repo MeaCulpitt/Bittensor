@@ -1,5 +1,7 @@
 # Subnet 5: Hone
 
+
+> Chain repo update (14 Dec 2026): chain-registered github repo is now `https://github.com/hone-subnet-org/hone-subnet` (profile body below still analyses an earlier generation / older repo). live_names.json unaffected.
 > Registry name was `Open Kaito` — updated to live chain name `Hone`.
 
 ## One-liner

@@ -1,5 +1,7 @@
 # Subnet 8: Vanta
 
+
+> Chain repo update (14 Dec 2026): chain-registered github repo is now `https://github.com/taoshidev/vanta-network` (profile body below still analyses an earlier generation / older repo). live_names.json unaffected.
 > Registry name was `Proprietary Trading Network` — updated to live chain name `Vanta`.
 
 ## One-liner
