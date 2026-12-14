@@ -24,3 +24,24 @@ Outliner mode + click-expand extraction archived to research/xmind-outliner-full
 SN1 Apex answer (~2.8KB): product description, miner/validator roles, hardware needs.
 research/asklinus-sn1-answer.txt; merged into net1.md as "Deep-dive" section.
 Usable as on-demand per-subnet researcher — free chat, no login required for answers.
+
+## taodaily.io TOOLS SUITE — the real find (14 Dec)
+Nav: News | Research | **Subnets Pulse** | **Whale Tracker** | Watchlist | **Subnet Explorer** |
+Historical Price | Leaderboard History | Market Calendar | TAO Calculator + per-subnet profile pages.
+`https://taodaily.io/subnet-profile/?sn=<netuid>` works for ANY netuid, FREE, live chain data.
+
+### Profile fields harvested (per netuid)
+ALPHA PRICE (USD/τ) · MARKET CAP · 24H CHANGE · NET FLOW 24H · VOLUME 24H · BURN RATE ·
+EARNING MINERS · VALIDATORS (permits) · ROOT PROPORTION · SENTIMENT score · liquidity rank ·
+7D range + high/low deltas · neighbours-by-mcap
+
+### Harvest status
+39/139 netuids captured (2 waves; browser session drops frames intermittently → 'no close frame' errors).
+Clean data: research/taodaily_profiles.json (+ incremental .jsonl). Remaining 100 to retry in smaller
+batches with longer sleeps. Homepage movers list gives a free sanity check (SN26 +310% top mover).
+
+### Sample datapoints (from harvest)
+- SN64 Chutes: $9.13 α, $58.7M mcap, 15 miners, burn 0.0%
+- SN3 Teutonic: $2.89 α, $17.2M, 7 miners
+- SN1 Apex: $0.88 α, $4.7M, burn 56.3%, sentiment 43
+- SN26 Unknown: $0.0168 τ, +310% 24h, ZERO earning miners, burn 100% (pure speculation proxy)

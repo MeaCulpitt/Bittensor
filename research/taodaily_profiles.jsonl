@@ -1,0 +1,145 @@
+{"netuid": 0, "name": "Root", "alpha_usd": "\u2014", "mcap": "\u2014", "chg24": "\u2014", "flow": "\u2014", "vol": "\u2014", "burn": "\u2014", "miners": null, "valis": "256", "root_prop": "\u2014", "sentiment": "\u2014"}
+{"netuid": 1, "name": "Apex", "alpha_usd": "$0.8784", "mcap": "$4.7M", "chg24": "-0.38%", "flow": "\u221240 \u03c4", "vol": "135 \u03c4", "burn": "56.3%", "miners": "3", "valis": "256", "root_prop": "13.51%", "sentiment": "43"}
+{"netuid": 2, "name": "DaniLabs", "alpha_usd": "$0.5410", "mcap": "$2.9M", "chg24": "+0.06%", "flow": "+3 \u03c4", "vol": "127 \u03c4", "burn": "100.0%", "miners": "0", "valis": "256", "root_prop": "13.81%", "sentiment": "47"}
+{"netuid": 3, "name": "Teutonic", "alpha_usd": "$2.8889", "mcap": "$17.2M", "chg24": "-0.06%", "flow": "\u2212102 \u03c4", "vol": "328 \u03c4", "burn": "0.0%", "miners": "7", "valis": "256", "root_prop": "13.18%", "sentiment": "43"}
+{"netuid": 4, "name": "Targon", "alpha_usd": "$8.2733", "mcap": "$49.7M", "chg24": "-2.17%", "flow": "\u22121,782 \u03c4", "vol": "3,777 \u03c4", "burn": "0.0%", "miners": "3", "valis": "256", "root_prop": "12.88%", "sentiment": "45"}
+{"netuid": 5, "name": "Hone", "alpha_usd": "$1.8040", "mcap": "$8.6M", "chg24": "-0.41%", "flow": "\u2212109 \u03c4", "vol": "110 \u03c4", "burn": "0.0%", "miners": "242", "valis": "256", "root_prop": "13.74%", "sentiment": "40"}
+{"netuid": 6, "name": "Numinous", "alpha_usd": "$0.3162", "mcap": "$1.9M", "chg24": "-0.07%", "flow": "\u22122 \u03c4", "vol": "12 \u03c4", "burn": "0.0%", "miners": "25", "valis": "256", "root_prop": "13.77%", "sentiment": "46"}
+{"netuid": 7, "name": "Tensorader", "alpha_usd": "$0.3423", "mcap": "$1.9M", "chg24": "-1.43%", "flow": "\u221238 \u03c4", "vol": "1,254 \u03c4", "burn": "100.0%", "miners": "0", "valis": "256", "root_prop": "15.03%", "sentiment": "49"}
+{"netuid": 8, "name": "Vanta", "alpha_usd": "$5.3614", "mcap": "$30.5M", "chg24": "+0.98%", "flow": "+288 \u03c4", "vol": "2,620 \u03c4", "burn": "0.0%", "miners": "2", "valis": "256", "root_prop": "13.17%", "sentiment": "56"}
+{"netuid": 9, "name": "iota", "alpha_usd": "$3.4028", "mcap": "$18.3M", "chg24": "-0.81%", "flow": "\u2212309 \u03c4", "vol": "377 \u03c4", "burn": "0.0%", "miners": "2", "valis": "256", "root_prop": "13.12%", "sentiment": "39"}
+{"netuid": 10, "name": "Pareton", "alpha_usd": "$0.6355", "mcap": "$3.5M", "chg24": "-2.38%", "flow": "\u2212162 \u03c4", "vol": "646 \u03c4", "burn": "100.0%", "miners": "0", "valis": "256", "root_prop": "13.45%", "sentiment": "37"}
+{"netuid": 11, "name": "TrajectoryRL", "alpha_usd": "$1.0145", "mcap": "$5.3M", "chg24": "-0.19%", "flow": "\u221217 \u03c4", "vol": "58 \u03c4", "burn": "100.0%", "miners": "0", "valis": "256", "root_prop": "13.47%", "sentiment": "49"}
+{"netuid": 12, "name": "Horde", "alpha_usd": "$0.6896", "mcap": "$3.3M", "chg24": "-0.35%", "flow": "\u221221 \u03c4", "vol": "21 \u03c4", "burn": "0.0%", "miners": "8", "valis": "256", "root_prop": "12.98%", "sentiment": "38"}
+{"netuid": 13, "name": "Data Universe", "alpha_usd": "$0.5716", "mcap": "$3.2M", "chg24": "-0.42%", "flow": "\u221236 \u03c4", "vol": "36 \u03c4", "burn": "70.7%", "miners": "198", "valis": "256", "root_prop": "13.30%", "sentiment": "36"}
+{"netuid": 14, "name": "Cacheon", "alpha_usd": "$1.3291", "mcap": "$6.9M", "chg24": "-0.38%", "flow": "\u221261 \u03c4", "vol": "62 \u03c4", "burn": "0.0%", "miners": "3", "valis": "256", "root_prop": "13.43%", "sentiment": "42"}
+{"netuid": 15, "name": "ORO", "alpha_usd": "$2.6191", "mcap": "$5.8M", "chg24": "+0.19%", "flow": "\u221229 \u03c4", "vol": "502 \u03c4", "burn": "0.0%", "miners": "16", "valis": "256", "root_prop": "27.60%", "sentiment": "51"}
+{"netuid": 16, "name": "Unknown", "alpha_usd": "$0.1980", "mcap": "$30K", "chg24": "-9.22%", "flow": "\u22125 \u03c4", "vol": "5 \u03c4", "burn": "0.0%", "miners": "1", "valis": "256", "root_prop": "86.90%", "sentiment": "26"}
+{"netuid": 17, "name": "404\u2014GEN", "alpha_usd": "$0.9360", "mcap": "$5.8M", "chg24": "-0.34%", "flow": "\u221237 \u03c4", "vol": "273 \u03c4", "burn": "0.0%", "miners": "1", "valis": "256", "root_prop": "13.28%", "sentiment": "37"}
+{"netuid": 18, "name": "Zeus", "alpha_usd": "$0.5046", "mcap": "$3.0M", "chg24": "+0.23%", "flow": "+12 \u03c4", "vol": "140 \u03c4", "burn": "9.5%", "miners": "25", "valis": "256", "root_prop": "13.80%", "sentiment": "49"}
+{"netuid": 19, "name": "blockmachine", "alpha_usd": "$1.2151", "mcap": "$6.6M", "chg24": "-0.06%", "flow": "\u221220 \u03c4", "vol": "871 \u03c4", "burn": "0.0%", "miners": "25", "valis": "256", "root_prop": "13.29%", "sentiment": "36"}
+{"netuid": 20, "name": "Witness", "alpha_usd": "$0.3377", "mcap": "$1.7M", "chg24": "-0.63%", "flow": "\u221220 \u03c4", "vol": "20 \u03c4", "burn": "0.0%", "miners": "1", "valis": "256", "root_prop": "13.52%", "sentiment": "39"}
+{"netuid": 21, "name": "AdTAO", "alpha_usd": "$0.5559", "mcap": "$3.1M", "chg24": "-3.85%", "flow": "\u2212158 \u03c4", "vol": "390 \u03c4", "burn": "0.0%", "miners": "20", "valis": "256", "root_prop": "13.34%", "sentiment": "35"}
+{"netuid": 22, "name": "Desearch", "alpha_usd": "$0.3998", "mcap": "$2.1M", "chg24": "-0.29%", "flow": "\u221211 \u03c4", "vol": "12 \u03c4", "burn": "30.5%", "miners": "220", "valis": "256", "root_prop": "13.28%", "sentiment": "42"}
+{"netuid": 23, "name": "Trishool", "alpha_usd": "$0.7791", "mcap": "$4.0M", "chg24": "-0.66%", "flow": "\u221226 \u03c4", "vol": "257 \u03c4", "burn": "80.0%", "miners": "1", "valis": "256", "root_prop": "13.34%", "sentiment": "46"}
+{"netuid": 24, "name": "ms.computer", "error": "no close frame received or sent"}
+{"netuid": 25, "name": "UR", "error": "no close frame received or sent"}
+{"netuid": 26, "name": "Pocket", "error": "no close frame received or sent"}
+{"netuid": 27, "name": "Komms", "error": "no close frame received or sent"}
+{"netuid": 28, "name": "SayGM", "error": "no close frame received or sent"}
+{"netuid": 29, "name": "ho\u03c4floa\u03c4", "error": "no close frame received or sent"}
+{"netuid": 30, "name": "Endure Network", "error": "no close frame received or sent"}
+{"netuid": 31, "name": "rec4ll", "error": "no close frame received or sent"}
+{"netuid": 32, "name": "ItsAI", "error": "no close frame received or sent"}
+{"netuid": 33, "name": "SN33", "error": "no close frame received or sent"}
+{"netuid": 34, "name": "Yugos", "error": "no close frame received or sent"}
+{"netuid": 35, "name": "TTedu", "error": "no close frame received or sent"}
+{"netuid": 36, "name": "Weir", "error": "no close frame received or sent"}
+{"netuid": 37, "name": "Aurelius", "error": "no close frame received or sent"}
+{"netuid": 38, "name": "ChronoLLM", "error": "no close frame received or sent"}
+{"netuid": 39, "name": "Kokoah", "error": "no close frame received or sent"}
+{"netuid": 40, "name": "Ralph", "error": "no close frame received or sent"}
+{"netuid": 41, "name": "Almanac", "error": "no close frame received or sent"}
+{"netuid": 42, "name": "CADmind", "error": "no close frame received or sent"}
+{"netuid": 43, "name": "Graphite", "error": "no close frame received or sent"}
+{"netuid": 44, "name": "Score", "error": "no close frame received or sent"}
+{"netuid": 45, "name": "AlphaRidge.ai", "error": "no close frame received or sent"}
+{"netuid": 46, "name": "Instant", "error": "no close frame received or sent"}
+{"netuid": 47, "name": "Optia", "error": "no close frame received or sent"}
+{"netuid": 48, "name": "Quantum Compute", "error": "no close frame received or sent"}
+{"netuid": 49, "name": "Nepher Robotics", "error": "no close frame received or sent"}
+{"netuid": 50, "name": "Synth", "error": "no close frame received or sent"}
+{"netuid": 51, "name": "lium.io", "error": "no close frame received or sent"}
+{"netuid": 52, "name": "Dojo", "error": "no close frame received or sent"}
+{"netuid": 53, "name": "engy", "error": "no close frame received or sent"}
+{"netuid": 54, "name": "Yanez", "error": "no close frame received or sent"}
+{"netuid": 55, "name": "Root", "error": "no close frame received or sent"}
+{"netuid": 56, "name": "Gradients", "error": "no close frame received or sent"}
+{"netuid": 57, "name": "Roa", "error": "no close frame received or sent"}
+{"netuid": 58, "name": "Attune", "error": "no close frame received or sent"}
+{"netuid": 59, "name": "Unknown", "error": "no close frame received or sent"}
+{"netuid": 60, "name": "Bitsec.ai", "error": "no close frame received or sent"}
+{"netuid": 61, "name": "RedTeam", "error": "no close frame received or sent"}
+{"netuid": 62, "name": "Ridges", "error": "no close frame received or sent"}
+{"netuid": 63, "name": "Enigma", "error": "no close frame received or sent"}
+{"netuid": 64, "name": "Chutes", "error": "no close frame received or sent"}
+{"netuid": 65, "name": "True Performance Network", "error": "no close frame received or sent"}
+{"netuid": 66, "name": "conjectures", "error": "no close frame received or sent"}
+{"netuid": 67, "name": "Harnyx", "error": "no close frame received or sent"}
+{"netuid": 68, "name": "NOVA", "error": "no close frame received or sent"}
+{"netuid": 69, "name": "Herald", "error": "no close frame received or sent"}
+{"netuid": 70, "name": "Fugal", "error": "no close frame received or sent"}
+{"netuid": 71, "name": "Leadpoet", "error": "no close frame received or sent"}
+{"netuid": 72, "name": "coldev", "error": "no close frame received or sent"}
+{"netuid": 73, "name": "Elenost", "error": "no close frame received or sent"}
+{"netuid": 74, "name": "Gittensor", "error": "no close frame received or sent"}
+{"netuid": 75, "name": "Hippius", "error": "no close frame received or sent"}
+{"netuid": 76, "name": "Ormas", "error": "no close frame received or sent"}
+{"netuid": 77, "name": "Liquidity", "error": "no close frame received or sent"}
+{"netuid": 78, "name": "Sentinel", "error": "no close frame received or sent"}
+{"netuid": 79, "name": "MVTRX", "error": "no close frame received or sent"}
+{"netuid": 80, "name": "OpenRoboto", "error": "no close frame received or sent"}
+{"netuid": 81, "name": "Reliquary", "error": "no close frame received or sent"}
+{"netuid": 82, "name": "Noah", "error": "no close frame received or sent"}
+{"netuid": 83, "name": "CliqueAI", "error": "no close frame received or sent"}
+{"netuid": 84, "name": "Soren", "error": "no close frame received or sent"}
+{"netuid": 24, "name": "ms.computer", "alpha_usd": "$1.3671", "mcap": "$7.6M", "chg24": "-16.35%", "flow": "\u22121,263 \u03c4", "vol": "9,729 \u03c4", "burn": "0.0%", "miners": "4", "valis": "256", "root_prop": "13.47%", "sentiment": "32"}
+{"netuid": 25, "name": "UR", "alpha_usd": "$0.5905", "mcap": "$3.2M", "chg24": "+0.75%", "flow": "+39 \u03c4", "vol": "87 \u03c4", "burn": "0.0%", "miners": "3", "valis": "256", "root_prop": "13.36%", "sentiment": "52"}
+{"netuid": 26, "name": "Pocket", "alpha_usd": "$2.4965", "mcap": "$56K", "chg24": "+310.54%", "flow": "+89 \u03c4", "vol": "767 \u03c4", "burn": "100.0%", "miners": "0", "valis": "256", "root_prop": "97.72%", "sentiment": "72"}
+{"netuid": 27, "name": "Komms", "alpha_usd": "$0.3188", "mcap": "$1.6M", "chg24": "+0.98%", "flow": "+30 \u03c4", "vol": "141 \u03c4", "burn": "100.0%", "miners": "0", "valis": "256", "root_prop": "13.23%", "sentiment": "48"}
+{"netuid": 28, "name": "SayGM", "alpha_usd": "$4.3364", "mcap": "$22.3M", "chg24": "+4.64%", "flow": "+528 \u03c4", "vol": "7,862 \u03c4", "burn": "0.1%", "miners": "78", "valis": "256", "root_prop": "13.10%", "sentiment": "61"}
+{"netuid": 29, "name": "ho\u03c4floa\u03c4", "alpha_usd": "$0.3456", "mcap": "$2.0M", "chg24": "-0.02%", "flow": "\u22120 \u03c4", "vol": "0 \u03c4", "burn": "0.0%", "miners": "1", "valis": "256", "root_prop": "13.39%", "sentiment": "39"}
+{"netuid": 30, "name": "Endure Network", "alpha_usd": "$0.4871", "mcap": "$2.6M", "chg24": "+0.88%", "flow": "+37 \u03c4", "vol": "197 \u03c4", "burn": "98.2%", "miners": "0", "valis": "256", "root_prop": "13.48%", "sentiment": "51"}
+{"netuid": 31, "name": "rec4ll", "alpha_usd": "$0.5304", "mcap": "$923K", "chg24": "+9.44%", "flow": "+60 \u03c4", "vol": "825 \u03c4", "burn": "0.0%", "miners": "6", "valis": "256", "root_prop": "27.33%", "sentiment": "68"}
+{"netuid": 32, "name": "ItsAI", "alpha_usd": "$0.3534", "mcap": "$2.3M", "chg24": "-0.23%", "flow": "\u221210 \u03c4", "vol": "128 \u03c4", "burn": "0.0%", "miners": "242", "valis": "256", "root_prop": "13.38%", "sentiment": "40"}
+{"netuid": 33, "name": "SN33", "alpha_usd": "$0.4347", "mcap": "$2.2M", "chg24": "-0.46%", "flow": "\u221228 \u03c4", "vol": "29 \u03c4", "burn": "25.4%", "miners": "245", "valis": "256", "root_prop": "14.68%", "sentiment": "37"}
+{"netuid": 34, "name": "Yugos", "alpha_usd": "$1.7760", "mcap": "$10.3M", "chg24": "+0.02%", "flow": "\u221227 \u03c4", "vol": "68 \u03c4", "burn": "0.0%", "miners": "3", "valis": "256", "root_prop": "13.91%", "sentiment": "45"}
+{"netuid": 35, "name": "TTedu", "alpha_usd": "$0.7745", "mcap": "$30K", "chg24": "-6.01%", "flow": "\u22122 \u03c4", "vol": "274 \u03c4", "burn": "0.0%", "miners": "1", "valis": "256", "root_prop": "95.03%", "sentiment": "62"}
+{"netuid": 36, "name": "Weir", "alpha_usd": "$1.5149", "mcap": "$254K", "chg24": "+10.14%", "flow": "+38 \u03c4", "vol": "184 \u03c4", "burn": "0.0%", "miners": "8", "valis": "256", "root_prop": "85.56%", "sentiment": "75"}
+{"netuid": 37, "name": "Aurelius", "alpha_usd": "$0.4070", "mcap": "$2.0M", "chg24": "+0.52%", "flow": "+19 \u03c4", "vol": "468 \u03c4", "burn": "75.0%", "miners": "1", "valis": "256", "root_prop": "13.29%", "sentiment": "59"}
+{"netuid": 38, "name": "ChronoLLM", "alpha_usd": "$0.6869", "mcap": "$1.6M", "chg24": "-1.03%", "flow": "\u221220 \u03c4", "vol": "166 \u03c4", "burn": "0.0%", "miners": "9", "valis": "256", "root_prop": "26.18%", "sentiment": "38"}
+{"netuid": 39, "name": "Kokoah", "error": "no close frame received or sent"}
+{"netuid": 40, "name": "Ralph", "error": "no close frame received or sent"}
+{"netuid": 41, "name": "Almanac", "error": "no close frame received or sent"}
+{"netuid": 42, "name": "CADmind", "error": "no close frame received or sent"}
+{"netuid": 43, "name": "Graphite", "error": "no close frame received or sent"}
+{"netuid": 44, "name": "Score", "error": "no close frame received or sent"}
+{"netuid": 45, "name": "AlphaRidge.ai", "error": "no close frame received or sent"}
+{"netuid": 46, "name": "Instant", "error": "no close frame received or sent"}
+{"netuid": 47, "name": "Optia", "error": "no close frame received or sent"}
+{"netuid": 48, "name": "Quantum Compute", "error": "no close frame received or sent"}
+{"netuid": 49, "name": "Nepher Robotics", "error": "no close frame received or sent"}
+{"netuid": 50, "name": "Synth", "error": "no close frame received or sent"}
+{"netuid": 51, "name": "lium.io", "error": "no close frame received or sent"}
+{"netuid": 52, "name": "Dojo", "error": "no close frame received or sent"}
+{"netuid": 53, "name": "engy", "error": "no close frame received or sent"}
+{"netuid": 54, "name": "Yanez", "error": "no close frame received or sent"}
+{"netuid": 55, "name": "Root", "error": "no close frame received or sent"}
+{"netuid": 56, "name": "Gradients", "error": "no close frame received or sent"}
+{"netuid": 57, "name": "Roa", "error": "no close frame received or sent"}
+{"netuid": 58, "name": "Attune", "error": "no close frame received or sent"}
+{"netuid": 59, "name": "Unknown", "error": "no close frame received or sent"}
+{"netuid": 60, "name": "Bitsec.ai", "error": "no close frame received or sent"}
+{"netuid": 61, "name": "RedTeam", "error": "no close frame received or sent"}
+{"netuid": 62, "name": "Ridges", "error": "no close frame received or sent"}
+{"netuid": 63, "name": "Enigma", "error": "no close frame received or sent"}
+{"netuid": 64, "name": "Chutes", "error": "no close frame received or sent"}
+{"netuid": 65, "name": "True Performance Network", "error": "no close frame received or sent"}
+{"netuid": 66, "name": "conjectures", "error": "no close frame received or sent"}
+{"netuid": 67, "name": "Harnyx", "error": "no close frame received or sent"}
+{"netuid": 68, "name": "NOVA", "error": "no close frame received or sent"}
+{"netuid": 69, "name": "Herald", "error": "no close frame received or sent"}
+{"netuid": 70, "name": "Fugal", "error": "no close frame received or sent"}
+{"netuid": 71, "name": "Leadpoet", "error": "no close frame received or sent"}
+{"netuid": 72, "name": "coldev", "error": "no close frame received or sent"}
+{"netuid": 73, "name": "Elenost", "error": "no close frame received or sent"}
+{"netuid": 74, "name": "Gittensor", "error": "no close frame received or sent"}
+{"netuid": 75, "name": "Hippius", "error": "no close frame received or sent"}
+{"netuid": 76, "name": "Ormas", "error": "no close frame received or sent"}
+{"netuid": 77, "name": "Liquidity", "error": "no close frame received or sent"}
+{"netuid": 78, "name": "Sentinel", "error": "no close frame received or sent"}
+{"netuid": 79, "name": "MVTRX", "error": "no close frame received or sent"}
+{"netuid": 80, "name": "OpenRoboto", "error": "no close frame received or sent"}
+{"netuid": 81, "name": "Reliquary", "error": "no close frame received or sent"}
+{"netuid": 82, "name": "Noah", "error": "no close frame received or sent"}
+{"netuid": 83, "name": "CliqueAI", "error": "no close frame received or sent"}
