@@ -1,20 +1,23 @@
 # Bittensor Subnet Census
 
-Goal: one structured profile per Bittensor subnet — what it does (product/service minimum),
-how value flows, maturity signals.
+One structured profile per live Bittensor subnet: product/service, mechanics, token flow, maturity signals, and source confidence. Profiles live at `research/net<N>.md` and follow `templates/subnet-template.md`.
 
-## Status
-- 75/75 first-pass skeletons from the official taostat/subnets-infos registry (names, owners,
-  GitHub links, descriptions)
-- 9 leading subnets enriched from their repo READMEs (1,2,3,4,5,8,9,10,11,13,15,16,17 — partial set)
-- Pending enrichment: net11,14,18,19 (+ all not-yet-README'd)
+## Status — 14 Dec 2026
+- **139/139 live netuids (0–138)** have profile files.
+- A Taostats live snapshot was added to all 139 profiles at **2026-12-14 04:24:48 UTC, block 9,718,165**: alpha price, TAO/USD-estimated market cap, pool reserves, 24-hour volume, emission share, and estimated TAO/day.
+- The row-level snapshot and calculation notes are in `research/live_token_flow_2026-12-14.json`.
+- Re-parsed live on-chain identity descriptions: **126 of 138 non-root subnets** had a description. Missing descriptions remain explicitly unknown; present descriptions are marked owner-published, not independently validated. The map is `research/live_descs.json`.
+- Existing richer product research was preserved; 126 placeholder product sections and owner-description one-liners were filled from live identity text where available. Missing live descriptions remain explicitly unknown. This does not replace implementation/documentation review.
+- Mechanics, maturity and historical token-flow research remain incomplete for many profiles. A current snapshot is not a time series or proof of service quality.
 
-## Sources
-- taostat/subnets-infos registry (public GitHub, no key): names + descriptions + github links
-- Repo READMEs via raw.githubusercontent / GitHub API (unauthenticated, rate-limited 60/hr)
-- taostats.io API v1: requires key (user will supply) → unlocks live emissions/stake/price data
+## Sources and method
+- Taostats live subnet page payload: names, identity text, alpha price, pool reserves, emissions, and trading data. Chain/live payloads take precedence over registries.
+- TAO/USD reference for the approximate USD market caps: **$148.6565** near the snapshot. USD figures are estimates derived from TAO-denominated market cap.
+- Daily emission estimate: `(subnet emission + excess TAO) × 7,200 blocks/day ÷ 1e9`; emission share is calculated over non-root subnets. Raw and derived fields are retained in the JSON snapshot.
+- Owner-published identity descriptions are claims, not independently verified performance evidence.
 
-## Next
-- fill Product/service for remaining 66 (README pass)
-- add token-flow from docs once emissions source available
-- template iteration per user's standard-info decisions
+## Next work
+1. Enrich miner/validator mechanics from current official repositories and documentation, beginning with high-emission subnets and then unresolved profiles.
+2. Add emissions splits, registration costs and reward mechanics from current chain parameters where useful; distinguish live TAO flows from alpha-denominated rewards.
+3. Add maturity and product validation evidence; record contradictions or missing documentation rather than inferring.
+4. Refresh live snapshots periodically and preserve retrieval timestamps.

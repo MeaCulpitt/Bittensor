@@ -29,20 +29,16 @@ token flow, maturity). Standard template: `templates/subnet-template.md`. One fi
    net18 Cortex.t→Zeus, net41 Sportstensor→Almanac. Old name preserved in each profile header.
 
 ## CURRENT STATE OF FILES
-- `research/net{0..138}.md` — 139 profiles rebuilt on live names. Fields still open per profile:
-  Product/service (9 top nets have README excerpts), How it works (empty), Token flow (empty),
-  Maturity signals (partial), Socials & governance (SN0–13 filled from Magellan map).
-- `research/live_names.json` — canonical netuid→name (chain truth).
-- `research/live_descs.json` — description extraction FAILED first pass (regex); needs re-parse.
-- `research/taodaily_profiles.json` — **85/139** netuids with live market data harvested from
-  taodaily.io subnet-profile pages (alpha price USD/τ, mcap, 24h change, net flow, volume, burn rate,
-  earning miners, validators w/ permits, root proportion, sentiment score, liquidity rank).
-  Remaining ~54 retryable in small batches (browser session drops frames → 'no close frame' errors;
-  sleep 7s between pages and reconnect session every ~15 pages).
-- `research/sources-xmind.txt`, `research/xmind-outliner-full.txt` — Magellan mindmap dump
-  (deep dossiers SN0–13 only: owner-doxxed status + full social matrix; all maps updated 2026-11-29).
+- `research/net{0..138}.md` — all 139 live netuids have structured profiles. All contain a timestamped live token-flow snapshot (price, market cap, pool reserves, 24h volume, emission share and estimated TAO/day).
+- Live identity descriptions were re-parsed from the Taostats page payload: 126/138 non-root descriptions are non-empty. Product/service placeholders and one-liner placeholders were filled from those owner-published descriptions where available; missing descriptions remain explicitly unknown. Existing deeper research was preserved.
+- `research/live_token_flow_2026-12-14.json` — 139 validated rows, snapshot 14 Dec 2026 04:24:48 UTC / block 9,718,165, including unit and calculation notes.
+- `research/live_descs.json` — refreshed description map for netuids 1–138.
+- `research/live_names.json` — canonical live netuid→name map.
+- `research/taodaily_profiles.json` — 85/139 netuids harvested previously; remaining ~54 are still retryable in small batches (browser session drops frames; sleep 7s between pages and reconnect every ~15 pages).
+- `research/sources-xmind.txt`, `research/xmind-outliner-full.txt` — Magellan mindmap dump (deep dossiers SN0–13 only; map updated 2026-11-29).
 - `research/asklinus-sn1-answer.txt` — sample AskLinus research output for SN1 Apex.
-- `notes/findings-2026-12-14.md`, `notes/source-recon.md` — method + source assessments.
+- `notes/live-refresh-2026-12-14.md` — latest refresh methodology and results; older notes remain useful for source reconnaissance.
+- **Main remaining gap:** miner/validator mechanics, independent product validation, and deeper maturity/token-split research for most subnets.
 
 ## SOURCE MAP (assessed)
 | source | gives | access |
@@ -67,17 +63,15 @@ Top mcap: Root $1.03B · lium.io $81M · Chutes $56M · Targon $47M · Vanta $32
   ~15 loads — batch ≤15 with fresh navigation + 7s sleeps, resume tolerant (JSONL append, dedupe by netuid).
 - The xmind mindmap share renders only SN0–13 in both canvas and outliner view despite "SUBNETS 0-64"
   section headers; deeper sections don't render without login.
--_subnet_description_ fields exist in taostats RSC payload but my regex failed — re-parse with wider window.
+- Subnet identity descriptions were extracted from the Taostats RSC payload on 14 Dec; see `research/live_descs.json`. Descriptions are owner-published claims and may be absent or stale.
 
 ## NEXT STEPS (priority order)
-1. Pull remaining getSubnets pages (limit 50 × 3 calls covers 139) → merge emission_share, mcap_usd,
-   pool depth into every profile's Token flow section (use taostats MCP directly).
-2. Re-parse live_descs properly from taostats RSC payload (or use MCP subnet params/description fields).
-3. Finish taodaily harvest (~54 remaining) to cross-validate mcap/sentiment.
-4. Fill 'How it works' per subnet: README pass (66 pending) using pace-limited GitHub fetching;
-   AskLinus for gaps (free chat, proven on SN1).
-5. Iterate template once first 25 full profiles exist — user wants to iron out standard info fields.
-6. Optional: watchlist/monitoring later (cron in this profile).
+1. Fill miner/validator mechanics from current official subnet repositories and docs; start with high-emission networks, then cover profiles with blank or very terse owner descriptions. Pace-limit GitHub fetching.
+2. Add current chain parameters, owner/miner/validator emission splits, neuron-registration burns, and subnet registration-cost context where relevant; distinguish Alpha rewards from TAO-equivalent estimates.
+3. Validate products independently (working endpoints, current docs, customer-facing service); label owner descriptions as claims and report missing/conflicting evidence.
+4. Finish taodaily harvest (~54/139 remaining) to cross-validate mcap, flow, miners and sentiment; use batches ≤15 with 7s waits and JSONL dedupe.
+5. Add maturity signals and compare emissions/liquidity across time using history tools; refresh the live snapshot periodically with timestamps.
+6. Revisit the template once the first 25 profiles have substantive mechanics, and consider monitoring only after the research fields are stable.
 
 ## KATZ-TAO SEPARATION
 Do NOT touch /Users/agent/katz-tao-barrier — that project lives in the default profile and has its

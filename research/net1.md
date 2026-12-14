@@ -1,11 +1,12 @@
 # Subnet 1: Apex
 
 ## One-liner
-(from live chain data; description pass pending)
-
+Owner describes it as: The general intelligence platform [1]
 ## Product / service
 (from https://github.com/macrocosm-os/prompting README):
 Apex A decentralized orchestration layer for intelligence at scale. !Discord Chathttps://img.shields.io/discord/308323056592486420.svghttps://discord.gg/bittensor !License: MIThttps://img.shields.io/badge/License-MIT-yellow.svghttps://opensource.org/licenses/MIT !License: MIThttps://img.shields.io/badge/License-MIT-yellow.svghttps://opensource.org/licenses/MIT !Docshttps://img.shields.io/badge/Docs-8A2BE2https://docs.macrocosmos.ai/subnets/new-subnet-1-apex </div --- What is Apex? Apexhttps://ap
+
+> **Owner-published live identity description:** The general intelligence platform [1]
 
 ## How it works
 - Miners do:
@@ -13,6 +14,9 @@ Apex A decentralized orchestration layer for intelligence at scale. !Discord Cha
 
 ## Token flow
 (emissions, registration cost — needs taostats key)
+
+
+- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Apex price 0.00504765 TAO/α; market cap ≈27,799.96 TAO (≈$4,132,645, using TAO/USD $148.6565); pool reserves 20,240.55 TAO + 4,009,896.45 α; 24h volume 94.69 TAO; emission share 0.0201% (≈0.723 TAO/day). [1][2]
 
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
@@ -97,5 +101,18 @@ Report rankings that inform Bittensor's reward allocation.
 
 Validators are not primarily trying to solve the underlying problem themselve
 
+
+## Links (chain-registered via taostats)
+- GitHub: https://github.com/macrocosm-os/apex
+- Website: https://apex.macrocosmos.ai
+- Discord: https://discord.gg/bvBDat3Gy
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes
+- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
+- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
+
+## Sources
+
+[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
+[2] https://taostats.io — Taostats TAO/USD market snapshot

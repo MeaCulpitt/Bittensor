@@ -1,0 +1,744 @@
+{
+ "0": {
+  "name": "Root"
+ },
+ "51": {
+  "name": "lium.io",
+  "gh": "https://github.com/Datura-ai/lium-io",
+  "url": "https://lium.io",
+  "discord": "https://discord.gg/lium"
+ },
+ "64": {
+  "name": "Chutes",
+  "gh": "https://github.com/chutesai/chutes",
+  "url": "https://chutes.ai",
+  "discord": "https://discord.gg/chutes"
+ },
+ "4": {
+  "name": "Targon",
+  "gh": "https://github.com/manifold-inc/targon",
+  "url": "https://targon.com"
+ },
+ "8": {
+  "name": "Vanta",
+  "gh": "https://github.com/taoshidev/vanta-network",
+  "url": "https://www.vantanetwork.io/",
+  "discord": "tl_arrash"
+ },
+ "53": {
+  "name": "engy",
+  "gh": "https://github.com/hanlinai/engy",
+  "url": "https://engy.ai"
+ },
+ "120": {
+  "name": "Affine",
+  "gh": "https://github.com/AffineFoundation/affine",
+  "url": "www.affine.io",
+  "discord": "consttt"
+ },
+ "44": {
+  "name": "Score",
+  "gh": "https://github.com/score-technologies/turbovision",
+  "url": "https://www.wearescore.com/"
+ },
+ "9": {
+  "name": "iota",
+  "gh": "https://github.com/macrocosm-os/iota",
+  "url": "https://iota.macrocosmos.ai/",
+  "discord": "https://discord.gg/adsQPnFRY"
+ },
+ "28": {
+  "name": "SayGM",
+  "gh": "https://github.com/taostat/gm-miner",
+  "url": "https://saygm.com/"
+ },
+ "3": {
+  "name": "Teutonic",
+  "gh": "https://github.com/unarbos/teutonic",
+  "url": "https://www.teutonic.ai/",
+  "discord": "@unarbos"
+ },
+ "110": {
+  "name": "Green Compute",
+  "url": "https://www.green-compute.com/"
+ },
+ "75": {
+  "name": "Hippius",
+  "gh": "https://github.com/thenervelab/thebrain",
+  "url": "https://hippius.com/"
+ },
+ "68": {
+  "name": "NOVA",
+  "gh": "https://github.com/metanova-labs/nova/",
+  "url": "https://www.metanova-labs.ai"
+ },
+ "56": {
+  "name": "Gradients",
+  "gh": "https://github.com/gradients-ai/G.O.D",
+  "url": "https://www.sn56.io"
+ },
+ "34": {
+  "name": "Yugos",
+  "gh": "https://github.com/BitMind-AI/yugos",
+  "url": "https://yugos.ai",
+  "discord": "https://discord.gg/ceSUCereV3"
+ },
+ "93": {
+  "name": "Bitcast",
+  "gh": "https://github.com/bitcast-network/bitcast",
+  "url": "https://stats.bitcast.network/"
+ },
+ "5": {
+  "name": "Hone",
+  "gh": "https://github.com/hone-subnet-org/hone-subnet",
+  "url": "https://honedashboard.com"
+ },
+ "24": {
+  "name": "ms.computer",
+  "gh": "https://github.com/misscomputer/mscomputer-miner",
+  "url": "https://ms.computer",
+  "discord": "https://discord.gg/9DdfsRRDs"
+ },
+ "107": {
+  "name": "Minos",
+  "gh": "https://github.com/minos-protocol/minos_subnet",
+  "url": "https://theminos.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1467949024769478793"
+ },
+ "39": {
+  "name": "Kokoah",
+  "gh": "https://github.com/kokoahdotcom/kokoah-subnet",
+  "url": "https://kokoah.com/",
+  "discord": "https://discord.com/invite/XXYRc2MMmN"
+ },
+ "114": {
+  "name": "bitts.io",
+  "gh": "https://github.com/DendriteHQ/SOMA",
+  "url": "https://bitts.io",
+  "discord": "https://discord.gg/durr4Sg6sM"
+ },
+ "48": {
+  "name": "Quantum Compute",
+  "gh": "https://github.com/qbittensor-labs/quantum-compute",
+  "url": "https://www.qbittensorlabs.com/",
+  "discord": "qbittensorlabs"
+ },
+ "11": {
+  "name": "TrajectoryRL",
+  "gh": "https://github.com/trajectoryRL/trajectoryRL",
+  "url": "https://trajrl.com"
+ },
+ "14": {
+  "name": "Cacheon",
+  "gh": "https://github.com/latent-to/cacheon",
+  "url": "https://cacheon.ai",
+  "discord": "https://discord.gg/SFt8s4gJD"
+ },
+ "95": {
+  "name": "Actual",
+  "gh": "https://github.com/actual-computer/actual-subnet-95",
+  "url": "https://actual.inc"
+ },
+ "19": {
+  "name": "blockmachine",
+  "gh": "https://github.com/taostat/blockmachine/",
+  "url": "blockmachine.io"
+ },
+ "62": {
+  "name": "Ridges",
+  "gh": "https://github.com/ridgesai/ridges",
+  "url": "https://www.ridges.ai/",
+  "discord": "https://discord.gg/WeDvTnYDad"
+ },
+ "41": {
+  "name": "Almanac",
+  "gh": "https://github.com/corvxai/almanac",
+  "url": "https://almnc.ai"
+ },
+ "80": {
+  "name": "OpenRoboto",
+  "gh": "https://github.com/openroboto-ai/openroboto-subnet",
+  "url": "https://www.openroboto.ai/",
+  "discord": "https://discord.gg/N4F7UhEBY"
+ },
+ "17": {
+  "name": "404\u2014GEN",
+  "gh": "https://github.com/404-Repo/404-gen-subnet",
+  "url": "https://www.404.xyz"
+ },
+ "50": {
+  "name": "Synth",
+  "gh": "https://github.com/mode-network/synth-subnet",
+  "url": "https://synthdata.co"
+ },
+ "15": {
+  "name": "ORO",
+  "gh": "https://github.com/ORO-AI/oro",
+  "url": "https://oroagents.com",
+  "discord": "https://discord.gg/MHqAVWTdka"
+ },
+ "74": {
+  "name": "Gittensor",
+  "gh": "https://github.com/entrius/gittensor/tree/main",
+  "url": "https://gittensor.io",
+  "discord": " "
+ },
+ "124": {
+  "name": "Swarm",
+  "gh": "https://github.com/swarm-subnet/swarm",
+  "url": "www.swarm124.com"
+ },
+ "52": {
+  "name": "Dojo",
+  "gh": "https://github.com/tensorplex-labs/dojo"
+ },
+ "1": {
+  "name": "Apex",
+  "gh": "https://github.com/macrocosm-os/apex",
+  "url": "https://apex.macrocosmos.ai",
+  "discord": "https://discord.gg/bvBDat3Gy"
+ },
+ "112": {
+  "name": "THOR",
+  "url": "https://thormachines.ai/"
+ },
+ "61": {
+  "name": "RedTeam",
+  "gh": "https://github.com/RedTeamSubnet/RedTeam",
+  "url": "https://www.theredteam.io/",
+  "discord": "https://discord.com/channels/799672011265015819/1319313447435108413"
+ },
+ "77": {
+  "name": "Liquidity",
+  "gh": "https://github.com/creativebuilds/sn77",
+  "url": "https://sn77.xyz",
+  "discord": "CreativeBuilds"
+ },
+ "83": {
+  "name": "CliqueAI",
+  "gh": "https://github.com/toptensor/CliqueAI",
+  "url": "https://cliqueai.toptensor.ai/",
+  "discord": "https://discord.com/channels/799672011265015819/1355560253076410428"
+ },
+ "81": {
+  "name": "Reliquary",
+  "gh": "https://github.com/reliquadotai/reliquary",
+  "url": "https://www.reliqua.ai/",
+  "discord": "https://discord.com/channels/799672011265015819/1493247592551678012"
+ },
+ "23": {
+  "name": "Trishool",
+  "gh": "https://github.com/TrishoolAI/trishool-phase2",
+  "url": "https://trishool.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1437447445176127618"
+ },
+ "12": {
+  "name": "Horde",
+  "gh": "https://github.com/backend-developers-ltd/ComputeHorde/",
+  "url": "https://horde-ecosystem.com"
+ },
+ "97": {
+  "name": "Ingot",
+  "gh": "https://github.com/DendriteLabs/ingot",
+  "url": "https://theingot.ai"
+ },
+ "43": {
+  "name": "Graphite",
+  "gh": "https://github.com/GraphiteAI/Graphite-Subnet"
+ },
+ "104": {
+  "name": "TAOstatus",
+  "gh": "https://github.com/taostatus/taostatus-subnet",
+  "url": "https://taostatus.com/",
+  "discord": "https://discord.gg/t8k9vm4KMG"
+ },
+ "13": {
+  "name": "Data Universe",
+  "gh": "https://github.com/macrocosm-os/data-universe",
+  "url": "https://datauniverse.macrocosmos.ai/",
+  "discord": "https://discord.gg/adsQPnFRY"
+ },
+ "54": {
+  "name": "Yanez",
+  "gh": "https://github.com/yanez-compliance/MIID-subnet",
+  "url": "www.yanez.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1351934165964296232"
+ },
+ "10": {
+  "name": "Pareton",
+  "gh": "https://github.com/Pareton-ai/pareton",
+  "url": "https://www.pareton.ai/"
+ },
+ "63": {
+  "name": "Enigma",
+  "gh": "https://github.com/qbittensor-labs/enigma",
+  "url": "https://www.qbittensorlabs.com/",
+  "discord": "qbittensorlabs"
+ },
+ "33": {
+  "name": "SN33"
+ },
+ "30": {
+  "name": "Endure Network",
+  "gh": "https://github.com/Endure-Network/endure-subnet",
+  "url": "https://endure.network/",
+  "discord": "https://discord.gg/SqT3X7T8zv"
+ },
+ "85": {
+  "name": "Vidaio",
+  "gh": "https://github.com/vidaio-subnet/vidaio-subnet",
+  "url": "https://vidaio.io/",
+  "discord": "https://discord.gg/xhn4jxJMEX"
+ },
+ "25": {
+  "name": "UR",
+  "gh": "https://github.com/urfoundation/sn",
+  "url": "https://ur.xyz/",
+  "discord": "xcolwell"
+ },
+ "2": {
+  "name": "DaniLabs",
+  "gh": "https://github.com/DaniLabsAI/subnet",
+  "url": "https://danilabs.ai/",
+  "discord": "opendansor"
+ },
+ "18": {
+  "name": "Zeus",
+  "gh": "https://github.com/Orpheus-AI/Zeus",
+  "url": "https://www.zeussubnet.com/",
+  "discord": "wouter_orpheusai"
+ },
+ "79": {
+  "name": "MVTRX",
+  "gh": "https://github.com/taos-im/sn-79",
+  "url": "https://mvtrx.ai"
+ },
+ "111": {
+  "name": "Claims",
+  "gh": "https://github.com/DeSciClaims/Claims",
+  "discord": "https://discord.com/channels/799672011265015819/1515007366016401599"
+ },
+ "32": {
+  "name": "ItsAI",
+  "gh": "https://github.com/It-s-AI/llm-detection",
+  "url": "https://its-ai.org/en",
+  "discord": "https://discord.com/channels/799672011265015819/1215319932062011464"
+ },
+ "117": {
+  "name": "everyframe.studio",
+  "gh": "https://github.com/everyframe-studios/everyframe-miner",
+  "url": "https://everyframe.studio/",
+  "discord": "https://discord.com/channels/799672011265015819/1544011415692644444"
+ },
+ "22": {
+  "name": "Desearch",
+  "gh": "https://github.com/datura-ai/desearch",
+  "url": "https://desearch.ai",
+  "discord": "https://discord.gg/P44zrJmdFy"
+ },
+ "92": {
+  "name": "REAX",
+  "gh": "https://github.com/reaxlabs/reax-subnet",
+  "url": "https://reax.co/"
+ },
+ "90": {
+  "name": "KubeTEE",
+  "gh": "https://github.com/KubeTEE-AI/kubetee-subnet",
+  "url": "https://kubetee.ai",
+  "discord": "https://discord.gg/KUeXm9XQG4"
+ },
+ "89": {
+  "name": "InfiniteQuant",
+  "gh": "https://github.com/DeltaCompute24/InfiniteQuant-Subnet",
+  "url": "https://infinitequant.app"
+ },
+ "128": {
+  "name": "ByteLeap",
+  "gh": "https://github.com/byteleapai/byteleap-Miner",
+  "url": "ByteLeap.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1387438124132733110"
+ },
+ "88": {
+  "name": "Investing",
+  "gh": "https://github.com/mobiusfund/investing",
+  "url": "https://Investing88.ai"
+ },
+ "21": {
+  "name": "AdTAO",
+  "gh": "https://github.com/ippcteam/SN21-adtao",
+  "url": "https://adtao.io"
+ },
+ "58": {
+  "name": "Attune",
+  "gh": "https://github.com/robotensor/attune-subnet",
+  "url": "https://attune.robotensor.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1550516268002578432"
+ },
+ "37": {
+  "name": "Aurelius",
+  "gh": "https://github.com/Aurelius-Protocol/Aurelius-Protocol",
+  "url": "https://aureliusaligned.ai"
+ },
+ "66": {
+  "name": "conjectures",
+  "gh": "https://github.com/conjectures-io/conjectures-validator",
+  "url": "https://conjectures.io",
+  "discord": "wejh"
+ },
+ "6": {
+  "name": "Numinous",
+  "gh": "https://github.com/numinouslabs/numinous",
+  "url": "https://numinouslabs.io/",
+  "discord": "amedeo_ma"
+ },
+ "29": {
+  "name": "ho\u03c4floa\u03c4",
+  "gh": "https://github.com/coldint/hotfloat",
+  "url": "http://hotfloat.io"
+ },
+ "42": {
+  "name": "CADmind",
+  "gh": "https://github.com/cadmindai/cadmind-einstein",
+  "url": "https://cadmind.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1486496645058138152"
+ },
+ "46": {
+  "name": "Instant",
+  "gh": "https://github.com/Subnet46/sn46-validator",
+  "url": "https://instantnetwork.ai",
+  "discord": "https://discord.com/BJ7DkeUmFm"
+ },
+ "116": {
+  "name": "Carbon",
+  "gh": "https://github.com/carbonphysicsai/Carbon",
+  "url": "https://carbonphysics.ai"
+ },
+ "60": {
+  "name": "Bitsec.ai",
+  "gh": "https://github.com/Bitsec-AI/sandbox",
+  "url": "https://bitsec.ai",
+  "discord": "yubo"
+ },
+ "121": {
+  "name": "sundae_bar",
+  "gh": "https://github.com/sundae-bar/bittensor-subnet",
+  "url": "https://www.sundaebar.ai/"
+ },
+ "38": {
+  "name": "ChronoLLM",
+  "gh": "https://github.com/chronollm/sn38",
+  "url": "https://chronollm.crunchdao.com/",
+  "discord": "https://discord.com/channels/799672011265015819/1485634202895519844"
+ },
+ "71": {
+  "name": "Leadpoet",
+  "gh": "https://github.com/leadpoet/leadpoet",
+  "url": "https://leadpoet.com"
+ },
+ "105": {
+  "name": "Beam",
+  "gh": "https://github.com/orgs/Beam-Network/repositories",
+  "url": "https://b1m.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1437473346026475702"
+ },
+ "27": {
+  "name": "Komms",
+  "gh": "https://github.com/Komms-protocol/komms-docs",
+  "url": "https://komms.app",
+  "discord": "https://discord.gg/kfg6WRAtJ"
+ },
+ "101": {
+  "name": "Tag101",
+  "gh": "https://github.com/tag101-ai/tag101",
+  "url": "http://tag101.ai",
+  "discord": "Tag101"
+ },
+ "45": {
+  "name": "AlphaRidge.ai",
+  "gh": "https://github.com/Team-Rizzo/alpharidge-ai",
+  "url": "https://alpharidge.ai",
+  "discord": "canti_dev"
+ },
+ "73": {
+  "name": "Elenost",
+  "url": "https://elenost.ai/"
+ },
+ "72": {
+  "name": "coldev",
+  "gh": "https://github.com/natixnetwork/streetvision-subnet",
+  "url": "https://coldev.io",
+  "discord": "https://discord.com/channels/799672011265015819/1349122541754515538"
+ },
+ "118": {
+  "name": "HeyDitto",
+  "gh": "https://github.com/orgs/ditto-assistant/repositories",
+  "url": "https://heyditto.ai",
+  "discord": "https://discord.gg/qNKYZEMpkD"
+ },
+ "35": {
+  "name": "TTedu",
+  "gh": "https://github.com/telureo/ttedu-subnet",
+  "url": "https://subnet.telureo.com",
+  "discord": "ttedumaindev"
+ },
+ "20": {
+  "name": "Witness",
+  "gh": "https://github.com/witnessvision/witness_subnet/",
+  "url": "https://witnessvision.io/",
+  "discord": "https://discord.gg/P2Y93BRYyC"
+ },
+ "65": {
+  "name": "True Performance Network",
+  "gh": "https://github.com/taofu-labs/true-performance-network",
+  "url": "https://www.trueperformancenetwork.com/",
+  "discord": "https://discord.com/invite/GRVZyPYd6G"
+ },
+ "106": {
+  "name": "Nodexo",
+  "gh": "https://github.com/nodexo-ai/nodexo",
+  "url": "https://nodexo.ai",
+  "discord": "https://discord.gg/fwjBwxUcdX"
+ },
+ "69": {
+  "name": "Herald",
+  "gh": "https://github.com/HeraldMedia/herald",
+  "url": "https://www.heraldmedia.ai",
+  "discord": "https://discord.gg/kQpeef9EPe"
+ },
+ "55": {
+  "name": "NIOME",
+  "gh": "https://github.com/genomesio/subnet-niome",
+  "url": "https://niome.genomes.io",
+  "discord": "https://discord.gg/7mJkaJZX"
+ },
+ "94": {
+  "name": "Cathedral",
+  "gh": "https://github.com/cathedralai/cathedral-sandbox",
+  "url": "https://cathedral.computer/",
+  "discord": "https://discord.com/channels/799672011265015819/1526241812589711571"
+ },
+ "31": {
+  "name": "rec4ll",
+  "gh": "https://github.com/rec4ll-main",
+  "url": "https://rec4ll.com/",
+  "discord": "discord.gg/bittensor"
+ },
+ "127": {
+  "name": "Zils",
+  "gh": "https://github.com/ooo-hq/zils",
+  "url": "https://zils.ai",
+  "discord": "https://discord.gg/25yJSpvhC"
+ },
+ "82": {
+  "name": "Noah",
+  "gh": "https://github.com/Vora-Inc/NOAH",
+  "url": "https://subnet82.com"
+ },
+ "123": {
+  "name": "MANTIS",
+  "gh": "https://github.com/Barbariandev/MANTIS",
+  "url": "https://mantis123.com"
+ },
+ "125": {
+  "name": "Refinery",
+  "gh": "https://github.com/Barbariandev/refinery",
+  "url": "https://refinery125.com"
+ },
+ "98": {
+  "name": "NeverPlayAlone",
+  "gh": "https://github.com/neverplayalone/neverplayalone_subnet",
+  "url": "https://neverplayalone.ai",
+  "discord": "https://discord.com/invite/MG3nkhayjh"
+ },
+ "126": {
+  "name": "Attelier",
+  "gh": "https://github.com/attelierai/attelierai_subnet/",
+  "url": "https://attelier.ai"
+ },
+ "67": {
+  "name": "Harnyx",
+  "gh": "https://github.com/harnyx/harnyx",
+  "url": "https://harnyx.ai/",
+  "discord": "https://discord.com/channels/799672011265015819/1457737666316472351"
+ },
+ "102": {
+  "name": "ConnitoAI",
+  "gh": "https://github.com/Connito-AI/Connito",
+  "url": "https://connito.ai/",
+  "discord": "isabella618033"
+ },
+ "100": {
+  "name": "Cortex",
+  "gh": "https://github.com/CortexLM/cortex",
+  "url": "https://network.cortex.foundation"
+ },
+ "91": {
+  "name": "cascade",
+  "gh": "https://github.com/TensorLink-AI/cascade",
+  "url": "https://www.cascade.industries/",
+  "discord": "https://discord.gg/bittensor"
+ },
+ "115": {
+  "name": "MoirAI",
+  "gh": "https://github.com/moirai115/MoirAI",
+  "discord": "https://discord.com/channels/799672011265015819/1379143301478744064"
+ },
+ "87": {
+  "name": "Provenonce",
+  "url": "https://provenonce.ai",
+  "discord": "https://discord.com/channels/799672011265015819/1521124924759080972"
+ },
+ "119": {
+  "name": "CapabilityForge Next",
+  "gh": "https://github.com/capabilityforge-next/capabilityforge",
+  "discord": "https://discord.com/channels/799672011265015819/1381660350818029578"
+ },
+ "26": {
+  "name": "Pocket",
+  "gh": "https://github.com/pocketerlily/pocket-tao",
+  "url": "https://usepocket.fun"
+ },
+ "36": {
+  "name": "Weir",
+  "gh": "https://github.com/weircompute/weir-subnet",
+  "url": "https://weircompute.com"
+ },
+ "113": {
+  "name": "Elo",
+  "gh": "https://github.com/elobrowser/subnet113",
+  "url": "https://elobrowser.com"
+ },
+ "99": {
+  "name": "Axonry",
+  "gh": "https://github.com/AxOrganization/axonry",
+  "url": "https://axonry.ai/"
+ },
+ "49": {
+  "name": "Nepher Robotics",
+  "gh": "https://github.com/nepher-ai/nepher-subnet",
+  "url": "https://www.nepher.ai/",
+  "discord": "https://discord.gg/qZUc3vdjVq"
+ },
+ "86": {
+  "name": "OnSale"
+ },
+ "122": {
+  "name": "CookingTAO",
+  "gh": "https://github.com/CookingTao",
+  "url": "https://cookingtao.com/"
+ },
+ "135": {
+  "name": "Layer 1",
+  "gh": "https://github.com/layer1compute/layer1",
+  "url": "https://layer1compute.com",
+  "discord": "alecglover"
+ },
+ "96": {
+  "name": "Verathos",
+  "gh": "https://github.com/verathos-ai/verathos",
+  "url": "https://verathos.ai"
+ },
+ "84": {
+  "name": "Soren",
+  "gh": "https://github.com/sorenlabsio/soren",
+  "url": "https://sorenlabs.io"
+ },
+ "59": {
+  "name": "Unknown"
+ },
+ "40": {
+  "name": "Ralph",
+  "gh": "https://github.com/RalphLabsAI/ralph",
+  "url": "https://ralphlabs.ai"
+ },
+ "130": {
+  "name": "Atlas",
+  "gh": "https://github.com/atlas-compute/atlas-compute",
+  "url": "https://atlasbox.cloud"
+ },
+ "76": {
+  "name": "Ormas",
+  "gh": "https://github.com/heroncovelabs/ormas-subnet",
+  "url": "https://ormas.ai",
+  "discord": "ormasheroncovelabs_43871"
+ },
+ "132": {
+  "name": "kitani",
+  "gh": "https://github.com/kitani-inc/kitani-subnet",
+  "url": "https://kitani.ai/",
+  "discord": "rxnd"
+ },
+ "131": {
+  "name": "Unidroid",
+  "gh": "https://github.com/Unidroid-AI/unidroid-subnet",
+  "url": "https://unidroid.ai"
+ },
+ "129": {
+  "name": "Microtensor",
+  "gh": "https://github.com/microtensor-io/microtensor-subnet",
+  "url": "https://www.microtensor.cloud/"
+ },
+ "70": {
+  "name": "Fugal",
+  "gh": "https://github.com/fugal-ai/fugal-subnet",
+  "url": "https://www.fugalai.com",
+  "discord": "https://discord.com/channels/799672011265015819/1564273282356871348"
+ },
+ "108": {
+  "name": "ChipForge",
+  "gh": "https://github.com/TatsuProject/ChipForge_SN108",
+  "url": "https://www.chipforge.io/",
+  "discord": "https://discord.com/channels/799672011265015819/1408463235082092564"
+ },
+ "47": {
+  "name": "Optia",
+  "url": "https://tryoptia.com"
+ },
+ "133": {
+  "name": "signet",
+  "gh": "https://github.com/Signtech-Lab/signet-subnet",
+  "url": "https://signtech.ai/"
+ },
+ "103": {
+  "name": "Terza Inference",
+  "gh": "https://github.com/terza-labs/terza-miner",
+  "url": "https://terza.si"
+ },
+ "7": {
+  "name": "Tensorader",
+  "gh": "https://github.com/Tensorader/subnet",
+  "url": "https://tensorader.com"
+ },
+ "136": {
+  "name": "Unknown"
+ },
+ "16": {
+  "name": "Unknown"
+ },
+ "78": {
+  "name": "Sentinel",
+  "gh": "https://github.com/Ayoshiss/sentinel-subnet",
+  "url": "https://sentinelsubnet.com",
+  "discord": "https://discord.com/channels/799672011265015819/1547355822839963748"
+ },
+ "57": {
+  "name": "Roa",
+  "gh": "roa-network/roa-subnet",
+  "url": "https://roa.network",
+  "discord": "roa.network"
+ },
+ "138": {
+  "name": "Unknown"
+ },
+ "134": {
+  "name": "Unknown"
+ },
+ "137": {
+  "name": "Prexon AI",
+  "gh": "https://github.com/prexon-ai/prexon-subnet",
+  "url": "https://prexonai.com"
+ },
+ "109": {
+  "name": "Unknown"
+ }
+}
