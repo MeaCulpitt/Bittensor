@@ -17,5 +17,18 @@
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner:  doxxed
+- Github
+- github.com/trajectoryRL/trajectoryRL
+- Ning Ren | LinkedIn
+- Metagraph
+- taostats.io/subnets/11/metagraph
+- Website
+- X account
+- Discord Bittensor SN11
+- discord.com/channels/799672011265015819/1466120711033590034
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

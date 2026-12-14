@@ -17,5 +17,23 @@ NOTICE: Using this software, you must agree to the Terms and Agreements provided
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner: doxxed
+- Github
+- github.com/manifold-inc/targon
+- www.linkedin.com/in/robert-myers-3a8426161/
+- Metagraph
+- taostats.io/subnets/4/metagraph
+- Website
+- Linkedin
+- www.linkedin.com/company/manifoldlabs/posts/
+- X account
+- Discord Bittensor SN4
+- discord.com/channels/799672011265015819/1161765008347254915
+- Discord Manifold
+- discord.gg/manifold
+- Discord Targon
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

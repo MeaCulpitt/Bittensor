@@ -16,5 +16,11 @@
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap)
+- Owner: unknown from map
+- Metagraph
+- taostats.io/subnets/0/metagraph
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

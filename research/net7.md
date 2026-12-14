@@ -17,5 +17,15 @@
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner:  doxxed
+- Github
+- Metagraph
+- taostats.io/subnets/7/metagraph
+- website
+- X account
+- Discord Bittensor SN 7
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

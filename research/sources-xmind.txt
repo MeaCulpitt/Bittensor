@@ -1,0 +1,883 @@
+Magellan
+View only
+Share
+Sign In
+BITTENSOR
+SUBNETS 0-64
+SN0 Root 
+
+Bittensor Developer Documentation
+
+Metagraph
+
+SN1 Apex (Upd 20261129)
+
+Github
+
+Dashboard
+
+Owner doxxed
+
+Metagraph
+
+website
+
+Linkedin
+
+X account Apex
+
+X account Macrocsmos
+
+Discord Bittensor SN1
+
+Discord MacrocosmosAI
+
+Telegram Macrocosmos 
+
+SN2  DaniLabs (Upd 20261129) 
+
+Github
+
+Owner no doxxed
+Metagraph
+
+Website
+
+X account
+
+Discord Bittensor SN2
+
+Discord DaniLabs
+
+SN3 Teutonic (Upd 20261129)
+
+Github
+
+Owner no doxxed
+Metagraph
+
+Website
+
+X account  Lead Dev
+
+Discord Bittensor SN3
+
+SN4 Targon (Upd 20261129)
+
+Github 
+
+Owner doxxed
+
+tao.xyz
+
+App: Sybil
+
+Targon.com
+
+Metagraph
+
+ Website
+
+Linkedin
+
+X account
+
+Discord Bittensor SN4
+
+Discord Manifold
+
+Discord Targon
+
+SN5 Hone  (Upd 20261129)
+Github
+
+Dashboard
+
+Owner no doxxed
+Metagraph
+
+Website
+
+X account
+
+Discord Bittensor SN5
+
+SN6  Numinous (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Manifesto
+
+Metagraph
+
+website
+
+X account 
+
+Discord Bittensor SN6
+
+SN7 Unclaimed (Upd 20261129)
+Github
+Owner  doxxed
+Metagraph
+
+website
+X account 
+Discord Bittensor SN 7
+SN8  Vanta (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph 
+
+The Voice of the Subnets – Article
+
+website
+
+Linkedin
+
+X account
+
+Discord Vanta
+
+Discord Bittensor SN8
+
+SN9 Iota  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph 
+
+The Voice of the Subnets – Article
+
+Linkedin
+
+website
+
+X account
+
+Discord Macrocosmos
+
+Discord Bittensor SN9
+
+Telegram Macrocosmos 
+
+SN10 Pareton  (Upd 20261129)
+
+Github
+
+Owner  doxxed
+Metagraph
+
+Website 
+
+X account
+
+Discord Bittensor SN 10
+
+SN11 TrajectoryRL  (Upd 20261129)
+
+Github
+
+Owner  doxxed
+
+Metagraph
+
+20260223 The Voice of the Subnets – Article
+
+Website
+
+X account
+
+Discord Bittensor SN11
+
+SN12 Compute Horde  (Upd 20261129)
+
+Github
+
+Owner  doxxed
+
+Metagraph 
+
+The Voice of the Subnets – Article
+
+Website
+
+X account
+
+Discord Bittensor SN 12
+
+SN13 Data Universe  (Upd 20261129)
+
+Github
+
+Github dataverse-cli
+
+Owner doxxed
+
+Dashboard
+
+Metagraph
+
+Website
+
+Linkedin
+
+X account
+
+Discord Macrocosmos AI
+
+Discord Bittensor SN13
+
+Telegram Macrocosmos 
+
+SN14 Cacheon (Upd 20261129)
+
+Github  
+
+Owner doxxed
+
+Metagraph
+
+Website
+
+X account
+
+Discord Bittensor SN 14
+
+SN15  Oro  (Upd 20261129)
+
+Github 
+
+Owner doxxed
+
+Metagraph
+
+Website
+
+X account 
+
+Discord Bittensor SN 15
+
+SN16   Unclaimed (Upd 20261129)
+Github 
+Owner  doxxed
+Metagraph
+
+website
+X account
+Discord Bittensor SN 16
+SN17  404- GEN (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+The Voice of the Subnets – Article
+
+website
+
+X account 
+
+Atlas Studio
+
+Discord 404
+
+Discord Bittensor SN 17
+
+SN18 Zeus (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+White paper
+
+Metagraph
+
+The Voice of the Subnets – Article
+
+Website
+
+X account
+
+Discord Bittensor SN18
+
+SN19 Blockmachine  (Upd 20261129)
+
+Github 
+
+current owner doxxed
+
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 19
+
+SN 20 Witness  (Upd 20261129)
+
+Github
+
+Owner doxxed
+Metagraph
+
+Website
+
+X account
+Discord Bittensor SN 20
+
+SN 21 AdTAO (Upd 20261129)
+
+Github
+
+Owner  doxxed
+
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 21
+
+SN 22 Desearch  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+website
+
+X account 
+
+Discord Bittensor SN22
+
+Discord Desearch
+
+SN 23 Trishool  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 23
+
+SN 24 ms.computer (Upd 20261129)
+
+Github
+
+Owner no doxxed
+Metagraph
+
+The Voice of the Subnets – Article
+website
+
+X account 
+
+Discord Bittensor SN 24
+
+Discord Ms.computer
+
+SN 25 UR  (Upd 20261129)
+
+Github 
+
+Owner doxxed
+
+Metagraph
+
+website
+
+X account 
+
+Discord Bittensor SN 25
+
+Discord UR
+
+SN 26 Pocket (Upd 20261129)
+
+Github
+
+Owner  doxxed
+Metagraph
+
+website
+
+X account
+Discord
+
+SN27 Komms (Upd 20261129)
+
+Github
+
+Owner  doxxed
+Metagraph 
+
+Website
+
+X account 
+
+Discord 
+
+SN 28 SayGM  (Upd 20261129)
+
+Github 
+
+owner  doxxed 
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 28
+
+SN 29 Hotfloat (Upd 20261129)
+Github
+Owner no doxxed
+Metagraph
+
+website
+
+X account
+Discord Bittensor SN29
+
+SN 30 Endure Network  (Upd 20261129)
+
+Github
+
+Owner  doxxed
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 30
+
+Discord Endure Network
+
+SN 31 rec4ll   (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph
+
+website
+
+X account 
+Discord Bittensor SN 31
+
+SN 32 Its AI  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Linktree
+
+Metagraph
+
+website
+
+App: It's AI
+
+X account 
+
+Discord Bittensor SN 32
+
+SN 33 ReadyAI   (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+website
+
+X account Ready AI
+
+Discord Bittensor SN 33
+
+SN 34 Yugos   (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+website
+
+X account
+
+Discord Bit Mind
+
+Discord Bittensor SN34
+
+SN 35 TTedu  (Upd 20261129)
+
+Github 
+
+Owner doxxed ?
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 35
+
+SN 36 Weir (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph 
+
+Website 
+
+X account 
+
+Discord Bittensor SN36
+
+SN 37 Aurelius  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+The Voice of the Subnets – Article
+
+Website
+
+X account
+
+Discord Bittensor SN 37
+
+SN 38 ChronoLLM (Upd 20261129)
+
+Github
+
+Owner  doxxed
+
+Metagraph 
+
+Website
+
+X account
+
+Discord Bittensor SN38
+
+SN 39 Kokoah  (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN39
+
+Discord Kokoah
+
+SN 40 Ralph  (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph
+
+website
+
+X account 
+
+Discord Bittensor SN 40
+
+SN 41 Almanac  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+website
+
+X account Almanac
+
+Discord Bittensor 41
+
+Telegram Almanac
+
+SN 42 CADmind  (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph
+
+website
+
+X account
+
+Discord Bittensor SN 42
+
+SN 43 Graphite  (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Dashboard
+
+Metagraph
+
+Website 
+
+X account 
+
+Discord Bittensor SN 43
+
+SN 44 Score  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+White paper
+
+Metagraph
+
+website
+
+X account 
+
+Discord Bittensor SN 44
+
+SN 45 AlphaRidge.ai  (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+Website 
+
+X account
+
+X account Team Rizzo
+
+Discord Bittensor SN 45
+
+SN 46 Instant   (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+Website 
+
+X account
+
+Discord Bittensor SN46
+
+SN 47   Unclaimed (Upd 20261129)
+Github 
+Owner doxxed?
+Metagraph
+
+Website
+X account 
+Doiscord Bittensor
+
+SN 48 Quantum Compute (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+website 
+
+X account
+
+Discord Bittensor SN 48
+
+Discord qBitTensor
+
+SN 49 Nepher AI  (Upd 20261129)
+
+Github 
+
+Owner doxxed
+
+Metagraph
+
+Website 
+
+Linkedin
+
+X account 
+
+Discord Bittensor SN49
+
+Discord Nepher Robotics
+
+SN 50 Synth (Upd 20261129)
+
+Github
+
+Owner doxxed
+
+Metagraph
+
+The Voice of the Subnets – Article
+
+Website
+
+X account
+
+Discord Bittensor SN 50
+
+ SN 51 lium.io (Upd 20261129)
+
+Github
+
+Owner doxxed? 
+Metagraph
+
+Website 
+
+X account
+
+Discord Bittensor SN 51
+
+Discord Lium
+
+SN 52 Unclaimed (Upd 20261129)
+Github
+Owner doxxed
+Metagraph 
+
+Website 
+X account 
+Discord Bittensor SN 52
+
+SN 53 Engy  (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph
+
+The Voice of the Subnets – Article
+
+Website
+
+X account 
+
+Discord Bittensor SN 53
+
+Telegram Hanlin.AI
+
+SN 54 Yanez  (Upd 20261129)
+
+Github 
+
+Owner doxxed
+
+Metagraph
+
+The Voice of the Subnets – Article
+
+Website 
+
+X account
+
+Discord Bittensor SN 54
+
+SN 55 NIOME  (Upd 20261129)
+
+Github
+
+Owner doxxed?
+Metagraph 
+
+Website 
+
+X account 
+
+Discord Bittensor SN55
+
+SN 56 Gradients  (Upd 20261129)
+
+Github 
+
+Owner doxxed?
+Metagraph 
+
+Website 
+
+X account Gradient
+
+Discord Bittensor SN 56
+
+SN 57 ROA (Upd 20261129)
+
+Github 
+
+Owner doxxed?
+Metagraph 
+
+Website 
+
+X account 
+
+Discord Bittensor SN 57
+
+ SN 58 Attune (Upd 20261129)
+
+Github 
+
+Owner doxxed?
+Metagraph 
+
+Website 
+
+X account 
+
+Discord Bittensor SN 58
+
+SN 59  Unclaimed (Upd 20261129)
+Github
+Owner

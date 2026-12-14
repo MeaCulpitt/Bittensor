@@ -18,5 +18,22 @@
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner: doxxed
+- Github
+- github.com/taoshidev/proprietary-trading-network
+- www.linkedin.com/in/arrashyasa/
+- Metagraph
+- taostats.io/subnets/8/metagraph
+- website
+- Linkedin
+- www.linkedin.com/company/vantatrading/
+- X account
+- Discord Vanta
+- discord.gg/vantatrading
+- Discord Bittensor SN8
+- discord.com/channels/799672011265015819/1162384774170677318
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

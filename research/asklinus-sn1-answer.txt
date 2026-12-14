@@ -1,0 +1,124 @@
+Skip to message
+More
+Sign in
+Chat history
+You
+
+What does Bittensor subnet 1 (Apex by Macrocosmos) do - product, miners, validators?
+
+AskLinus
+Activity · 29s
+▸
+Decentralized machine learning
+Decentralized machine learning concept diagram
+Photo: MarcT0K (icons by JGraph) · CC BY-SA 4.0 · Wikimedia Commons
+
+Apex, Bittensor subnet 1, is a platform for outsourcing intelligence in which anyone can bring a computational problem and a global network of miners competes to provide the most efficient solution. It is described as a decentralized orchestration layer for algorithmic competition, with a battery simulation cited as an example of how submitted code is evaluated and strategies are compared. Validators are infrastructure nodes that run evaluation sandboxes to assess the miners' work.
+
+Apex: Bittensor's Subnet 1 for competitive problem solving
+
+Bittensor Subnet 1 (SN1) · Apex, the AI and software platform from Macrocosmos
+
+Apex is a platform where anyone can post a computational problem with a benchmark, and a network of miners competes to produce the best solution. Miners submit the solutions, validators run evaluation sandboxes, rank the submissions and distribute rewards. Other Macrocosmoss: the construction or holding company also named Macrocosmos, which is unrelated to this platform.
+
+1. The product: A decentralized R&D marketplace
+
+Think of Apex as Kaggle meets a decentralized research and development department, powered by Bittensor's economic incentives.
+
+Instead of a company hiring a team of engineers to solve a particular optimization problem, it can turn that problem into a competition and incentivize independent developers and AI agents to solve it.
+
+The important distinction is that Apex doesn't just collect answers. It can collect the actual algorithms, source code and model weights that produce those answers.
+
+Apex
+
+Bittensor Subnet 1 · Macrocosmos
+
+A decentralized marketplace for algorithmic problem-solving and computational intelligence.
+
+Potential applications include:
+
+Energy optimization: Determining when batteries should charge and discharge.
+Network optimization: Reducing latency and improving routing.
+Machine learning: Developing more accurate or efficient models.
+Logistics: Finding better scheduling and resource allocation algorithms.
+Scientific computing: Discovering more efficient computational methods.
+
+The underlying requirement is that the problem must have an objectively measurable definition of success.
+
+2. How Apex works
+
+The entire system revolves around competitions with measurable objectives.
+
+The Apex intelligence marketplace
+
+1. Competition owner defines a problem: Specifies the objective, constraints and evaluation criteria.
+2. Competition is published: Miners receive access to the problem and its requirements.
+3. Miners develop solutions: Humans or autonomous AI agents create competing algorithms or models.
+4. Validators evaluate submissions: Solutions are executed in isolated environments and objectively scored.
+5. Leaderboard ranks solutions: The highest-performing submission takes the lead.
+6. Rewards and delivery: The leading miner earns emissions and the competition owner receives the solution.
+
+Miners can continually improve their submissions, meaning the best available solution can improve over time.
+
+3. Miners: the problem solvers
+
+Miners are effectively competing software engineers, AI researchers or autonomous coding agents.
+
+Their job is to produce the best-performing solution to an active competition.
+
+What miners actually do
+Discover competitions: Identify available computational challenges.
+Develop algorithms: Write code, train models or use AI agents to generate solutions.
+Test locally: Benchmark performance against the competition's objective.
+Submit solutions: Upload source code, model weights or both through the Apex CLI.
+Iterate: Improve submissions to outperform competing miners.
+What resources do miners need?
+Resource	Purpose
+CPU	Algorithm development and simulations
+GPU	Model training and computationally intensive tasks
+LLM APIs	Automated coding and solution generation
+Programming expertise	Designing superior algorithms
+Optimization expertise	Improving measurable performance
+
+Hardware requirements depend on the competition. Apex is not inherently a GPU-rental subnet.
+
+A clever algorithm running on modest hardware could potentially outperform an expensive GPU-based solution.
+
+How miners earn money
+
+According to Macrocosmos's documentation, Apex uses a winner-takes-all competition mechanism.
+
+The highest-ranked miner receives the competition's allocated miner emissions until a superior submission replaces it.
+
+This creates a particularly competitive environment where being second-best may generate no competition rewards.
+
+4. Validators: the judges
+
+Validators are responsible for determining which submissions actually perform best.
+
+They provide the infrastructure that makes the competition measurable and trustworthy.
+
+What validators actually do
+Retrieve submissions from competing miners.
+Execute code inside isolated evaluation sandboxes.
+Run benchmarks against the competition's evaluation criteria.
+Calculate scores based on measured performance.
+Report rankings that inform Bittensor's reward allocation.
+
+Validators are not primarily trying to solve the underlying problem themselves. They are evaluating the people and agents that do.
+
+The distinction is straightforward:
+
+Miners: 💻 Create algorithms, 🧠 Train models, ⚡ Optimize performance, 📤 Submit solutions, 🏆 Compete for rewards
+
+Validators: ⚙️ Execute submissions, 🖥️ Maintain evaluation infrastructure, 📊 Benchmark performance, 📋 Calculate scores, ✅ Verify solution quality
+
+Miners supply intelligence. Validators measure its quality.
+
+Validators earn rewards through Bittensor's validation incentive mechanism.
+
+5. Real-world example: Battery optimization
+
+Imagine an energy company operates a large battery storage facility.
+
+Electricity prices fluctuate throughout the day. The

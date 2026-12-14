@@ -18,5 +18,19 @@ Subnet 2 τ, β !Discord Chathttps://img.shields.io/discord/308323056592486420.s
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner: no doxxed
+- Github
+- github.com/DaniLabsAI/subnet
+- Metagraph
+- taostats.io/subnets/2/metagraph
+- Website
+- X account
+- Discord Bittensor SN2
+- discord.com/channels/799672011265015819/1220504695404236800
+- Discord DaniLabs
+- discord.com/channels/1555079929148866610
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

@@ -17,5 +17,22 @@ Bittensor Subnet 13: Data Universe <!-- omit in toc -- !Discord Chathttps://img.
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap)
+- Owner: doxxed
+- Github
+- github.com/macrocosm-os/data-universe
+- Github dataverse-cli
+- github.com/macrocosm-os/dataverse-cli
+- www.linkedin.com/company/macrocosmosai/
+- Dashboard
+- www.macrocosmos.ai/sn13/dashboard
+- Metagraph
+- taostats.io/subnets/13/metagraph
+- Website
+- Linkedin
+- www.linkedin.com/company/macrocosmosai/
+- X account
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

@@ -1,0 +1,707 @@
+Magellan
+View only
+Share
+Sign In
+BITTENSOR
+SUBNETS 0-64
+SN0 Root 
+The root network is a meta subnet with id 0. This network determines the proportion of the network’s block emission to be distributed to each subnet network. This is currently set to 1 TAO for every block mined. Like other subnetworks, the root network consists of a set of validators that set weights (W). These weights are then processed by Yuma Consensus to determine an emission vector (E). The difference is that the vector E has a length equal to the number of active subnetworks currently running on the chain and each e_i in E is the emission proportion that subnet i receives every block. The root network also doubles as the network senate. This senate is the top 12 keys on this network which have been granted veto power on proposals submitted by the triumvirate.
+Bittensor Developer Documentation
+docs.bittensor.com/
+Metagraph
+taostats.io/subnets/0/metagraph
+SN1 Apex (Upd 20261129)
+Apex is a Bittensor subnet that incentivizes miners to create agentic workflows to reduce hallucinations and increase the quality of inference for varied Large Language Models (LLMs).
+Through continuous, novel, and asymmetric evaluations, validators host an arena where the LLM is outfitted with the best tools and function calls to lay claim to TAO emissions.
+In tandem with the miner ranking, the evaluation pipeline provides a rich and original dataset, with millions of tokens created per day. This data is then utilized as the training dataset for Subnet 37's fine-tuning.
+
+
+
+
+Github
+github.com/macrocosm-os/prompting
+Dashboard
+www.macrocosmos.ai/sn1/dashboard
+Owner doxxed
+www.linkedin.com/in/willsquires/
+ (18) Macrocosmos : Présentation | LinkedIn
+
+(18) Steffen Cruz | LinkedIn
+Metagraph
+taostats.io/subnets/1/metagraph
+website
+apex.macrocosmos.ai/
+Linkedin
+www.linkedin.com/company/macrocosmosai/
+X account Apex
+x.com/Apex_SN1
+X account Macrocsmos
+x.com/MacrocosmosAI
+Discord Bittensor SN1
+discord.com/channels/799672011265015819/1161764867166961704
+Discord MacrocosmosAI
+discord.gg/7A8cdqSDHV
+Telegram Macrocosmos 
+t.me/MacrocosmosAI
+SN2  DaniLabs (Upd 20261129) 
+Intelligence, distributed.
+DaniLabs — Distributed Accelerated Neural Intelligence
+We’re building AI inference on Bittensor around three priorities:
+No data retention — designing for prompts and responses to be processed without being stored after a request.
+Speed — optimizing the time from a request to a useful response.
+Competitive pricing — making inference cost competitive for developers and applications.
+Github
+github.com/DaniLabsAI/subnet
+Owner no doxxed
+Metagraph
+taostats.io/subnets/2/metagraph
+Website
+danilabs.ai/
+X account
+x.com/danilabsai
+Discord Bittensor SN2
+discord.com/channels/799672011265015819/1220504695404236800
+Discord DaniLabs
+discord.com/channels/1555079929148866610
+SN3 Teutonic (Upd 20261129)
+Teutonic is a king-of-the-hill pretraining system for Bittensor subnet 3.
+Miners submit immutable model checkpoints. The validator verifies each submission and sends the challenger and current king to a remote GPU evaluator for paired cross-entropy scoring. A successful challenger becomes the new king, and the validator updates subnet weights and publishes the resulting state.
+The evaluator update samples complete UTF-8 documents deterministically from packed text and byte-offset indexes. Each model scores the same text with its native tokenizer. Reward measures improvement in the byte-weighted loss deficit against the pinned Horizon reference; ordinary token loss remains available for historical charts. The default sampling budget is 60M original MiMo tokens.
+Github
+github.com/unarbos/teutonic
+Owner no doxxed
+Metagraph
+taostats.io/subnets/3/metagraph
+Website
+www.teutonic.ai/
+X account  Lead Dev
+x.com/teutonic_tony
+Discord Bittensor SN3
+discord.com/channels/799672011265015819/1493243812263362660
+SN4 Targon (Upd 20261129)
+Subnet 4 on the Bittensor protocol, which aligns global participants in a competitive environment to deliver high-quality intelligence outputs at quick speeds. Our ongoing refinement of the incentive mechanism ensures that only top-performing LLMs deployed on our network are rewarded. This cultivated intelligence forms the backbone of Sybil, our revolutionary search engine
+Github 
+github.com/manifold-inc/targon
+Owner doxxed
+www.linkedin.com/in/robert-myers-3a8426161/
+tao.xyz
+tao.xyz/
+App: Sybil
+sybil.com/
+Targon.com
+targon.com/
+Metagraph
+taostats.io/subnets/4/metagraph
+ Website
+www.manifold.inc/
+Linkedin
+www.linkedin.com/company/manifoldlabs/posts/
+X account
+x.com/manifoldlabs
+Discord Bittensor SN4
+discord.com/channels/799672011265015819/1161765008347254915
+Discord Manifold
+discord.gg/manifold
+Discord Targon
+discord.gg/targon
+SN5 Hone  (Upd 20261129)
+Github
+github.com/hone-subnet-org/hone-subnet
+Dashboard
+honedashboard.com/
+Owner no doxxed
+Metagraph
+taostats.io/subnets/5/metagraph
+Website
+www.hone.training/
+X account
+x.com/traininghone
+Discord Bittensor SN5
+discord.com/channels/799672011265015819/1368959417936252998
+SN6  Numinous (Upd 20261129)
+Numinous (Subnet 6) is a forecasting protocol whose goal is to aggregate agents into superhuman LLM forecasters. The key principle is that instead of scoring predictions ($f(X)$) the subnet scores the underlying agentic models (X).
+
+
+Miners send forecasting agents which are subsequently evaluated by validators in sandboxes with access to a curated set of tools and data. Agent execution and code are entirely visible to the subnet protocol.
+
+
+The sandbox corresponds to the environment where the agent operates. In a given environment, an agent has access to inference (e.g., reasoning models), a set of tools (e.g., news providers), and context (historical data, baseline reasoning).
+
+
+The key principles of the subnet are:
+
+
+Discoverability: Agents improve by learning from each other’s code. Every forecast traces back to its sources.
+Composability: The best agents become building blocks for meta-models, prediction market resolution, and high-frequency trading systems.
+Github
+github.com/numinouslabs/numinous
+Owner doxxed
+Abel T. | LinkedIn
+
+AbelsAbstracts (d/acc) 👑 (@AbelsAbstracts) / X
+Manifesto
+truth-alpha.notion.site/numinous
+Metagraph
+taostats.io/subnets/6/metagraph
+website
+numinouslabs.io/
+X account 
+x.com/numinous_ai
+Discord Bittensor SN6
+discord.com/channels/799672011265015819/1209554949449457705
+SN7 Unclaimed (Upd 20261129)
+Github
+Owner  doxxed
+Metagraph
+taostats.io/subnets/7/metagraph
+website
+X account 
+Discord Bittensor SN 7
+SN8  Vanta (Upd 20261129)
+PTN receives signals from quant and deep learning machine learning trading systems to deliver the world's most complete trading signals across a variety of asset classes.
+Github
+github.com/taoshidev/proprietary-trading-network
+Owner doxxed
+www.linkedin.com/in/arrashyasa/
+Metagraph 
+taostats.io/subnets/8/metagraph
+The Voice of the Subnets – Article
+x.com/CryptoZPunisher/status/1994392478355480602
+website
+www.vantanetwork.io/
+Linkedin
+www.linkedin.com/company/vantatrading/
+X account
+x.com/VantaTrading
+Discord Vanta
+discord.gg/vantatrading
+Discord Bittensor SN8
+discord.com/channels/799672011265015819/1162384774170677318
+SN9 Iota  (Upd 20261129)
+Incentivized Orchestrated Training Architecture (IOTA) is a framework for pretraining large language models across a network of heterogeneous, unreliable, permissionless and token incentivized machines. IOTA employs a data- and pipeline-parallel architecture to accelerate training and reduce hardware requirements for participants.
+Github
+github.com/macrocosm-os/IOTA
+Owner doxxed
+www.linkedin.com/company/macrocosmosai/
+Metagraph 
+taostats.io/subnets/9/metagraph
+The Voice of the Subnets – Article
+x.com/CryptoZPunisher/status/2002387289616326760
+Linkedin
+www.linkedin.com/company/macrocosmosai/
+website
+www.macrocosmos.ai/sn9
+X account
+x.com/IOTA_SN9
+Discord Macrocosmos
+discord.com/channels/1238450997848707082/1238453047848599562
+Discord Bittensor SN9
+discord.com/channels/799672011265015819/1162768567821930597
+Telegram Macrocosmos 
+t.me/MacrocosmosAI
+SN10 Pareton  (Upd 20261129)
+Inference optimization infrastructure
+
+
+The Intelligence Layer for AI Inference
+
+AI models are converging in quality; cost and latency are the real competitive edge. Pareton continuously discovers, validates, and deploys the optimal serving configuration for your workload.
+Github
+github.com/pareton-ai
+Owner  doxxed
+Metagraph
+taostats.io/subnets/10/metagraph
+Website 
+www.pareton.ai/
+X account
+x.com/Pareton_ai
+Discord Bittensor SN 10
+discord.com/channels/799672011265015819/1466140393199636692
+SN11 TrajectoryRL  (Upd 20261129)
+TrajectoryRL is a Bittensor subnet where miners compete to optimize AI agent policies for real-world tasks. Validators evaluate policy packs using deterministic scenarios, rewarding agents that are safe, efficient, and reliable.
+Github
+github.com/trajectoryRL/trajectoryRL
+Owner  doxxed
+Ning Ren | LinkedIn
+Metagraph
+taostats.io/subnets/11/metagraph
+20260223 The Voice of the Subnets – Article
+x.com/twitter/status/2025877290123448787
+Website
+trajrl.com/
+X account
+x.com/TrajectoryRL
+Discord Bittensor SN11
+discord.com/channels/799672011265015819/1466120711033590034
+SN12 Compute Horde  (Upd 20261129)
+Horde is a cloud platform dedicated to networkless GPU-equipped servers. It implements hardware classes to establish a free market that optimizes for cost-effectiveness over merely the strongest hardware.
+Github
+github.com/backend-developers-ltd/ComputeHorde
+Owner  doxxed
+ Reef Technologies : Présentation | LinkedIn
+ Kordian Kowalski | LinkedIn
+Metagraph 
+taostats.io/subnets/12/metagraph
+The Voice of the Subnets – Article
+x.com/CryptoZPunisher/status/1931685227568451768
+Website
+computehorde.io/
+X account
+x.com/ComputeHorde
+Discord Bittensor SN 12
+discord.com/channels/799672011265015819/1201941624243109888
+SN13 Data Universe  (Upd 20261129)
+SN13 is Bittensor's data scraping and storage subnet
+Developing state of the art intelligence depends disproportionately on the underlying datasets. SN13 provides the Bittensor ecosystem with a diverse, high quality dataset from a diverse array of sources.
+Github
+github.com/macrocosm-os/data-universe
+Github dataverse-cli
+github.com/macrocosm-os/dataverse-cli
+Owner doxxed
+www.linkedin.com/company/macrocosmosai/
+Dashboard
+www.macrocosmos.ai/sn13/dashboard
+Metagraph
+taostats.io/subnets/13/metagraph
+Website
+www.macrocosmos.ai/sn13
+Linkedin
+www.linkedin.com/company/macrocosmosai/
+X account
+x.com/Data_SN13
+BITTENSOR
+100%
+Mindmap
+Like this map? Keep it.
+
+Add it to your own mind maps and organize ideas your way.
+
+Save to my Xmind
+Save to my Xmind
+Sign In
+Back to Files
+Report
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.
+Welcome to Xmind
+Email
+Continue
+or
+Continue with Google
+Continue with Apple
+Single sign-on (SSO)
+Please read the Terms of Service and Privacy Policy carefully. By continuing, you are indicating your agreement.

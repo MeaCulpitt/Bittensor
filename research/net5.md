@@ -18,5 +18,19 @@
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner: no doxxed
+- Github
+- github.com/hone-subnet-org/hone-subnet
+- Dashboard
+- honedashboard.com/
+- Metagraph
+- taostats.io/subnets/5/metagraph
+- Website
+- X account
+- Discord Bittensor SN5
+- discord.com/channels/799672011265015819/1368959417936252998
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes

@@ -18,5 +18,17 @@
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+
+## Socials & governance (Magellan mindmap (source map updated 20261129))
+- Owner: no doxxed
+- Github
+- github.com/unarbos/teutonic
+- Metagraph
+- taostats.io/subnets/3/metagraph
+- Website
+- X account  Lead Dev
+- Discord Bittensor SN3
+- discord.com/channels/799672011265015819/1493243812263362660
+
 ## Sources & confidence
 - live_names.json (chain-derived) | registry: yes
