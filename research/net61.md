@@ -1,7 +1,8 @@
-# Subnet 61: Red Team
+# Subnet 61: RedTeam
 
+> Registry name was `Red Team` — updated to live chain name `RedTeam`.
 ## One-liner
-The RedTeam subnet by Innerworks is a decentralized platform designed to drive innovation in cybersecurity through competitive programming challenges.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ The RedTeam subnet by Innerworks is a decentralized platform designed to drive i
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/RedTeamSubnet/RedTeam
-- Registry description length: 150 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 61
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

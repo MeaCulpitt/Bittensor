@@ -1,7 +1,7 @@
 # Subnet 64: Chutes
 
 ## One-liner
-Serverless AI compute.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ Serverless AI compute.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/rayonlabs/chutes
-- Registry description length: 39 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 64
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

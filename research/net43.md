@@ -1,7 +1,7 @@
 # Subnet 43: Graphite
 
 ## One-liner
-A decentralized network for solving graph optimization problems, built on Bittensor, the foremost decentralised AI network.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ A decentralized network for solving graph optimization problems, built on Bitten
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/GraphiteAI/Graphite-Subnet
-- Registry description length: 123 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 43
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

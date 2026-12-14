@@ -1,7 +1,8 @@
-# Subnet 65: TAO Private Network 
+# Subnet 65: True Performance Network
 
+> Registry name was `TAO Private Network ` — updated to live chain name `True Performance Network`.
 ## One-liner
-TPN is a decentralized subnet designed to empower secure, private, and geographically diverse internet access through a global network of VPN providers.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ TPN is a decentralized subnet designed to empower secure, private, and geographi
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/beyond-stake/tpn-subnet
-- Registry description length: 152 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 65
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

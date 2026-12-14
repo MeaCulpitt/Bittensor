@@ -1,7 +1,8 @@
-# Subnet 49: Hivetrain AutoML
+# Subnet 49: Nepher Robotics
 
+> Registry name was `Hivetrain AutoML` — updated to live chain name `Nepher Robotics`.
 ## One-liner
-A collaborative platform dedicated to revolutionizing deep learning by automating the discovery of improved and novel neural network components.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ A collaborative platform dedicated to revolutionizing deep learning by automatin
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Hivetrain/DistributedAutoML/
-- Registry description length: 144 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 49
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

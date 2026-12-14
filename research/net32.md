@@ -1,7 +1,8 @@
-# Subnet 32: It's AI
+# Subnet 32: ItsAI
 
+> Registry name was `It's AI` — updated to live chain name `ItsAI`.
 ## One-liner
-Our subnet focuses on the detection of AI-generated content.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Our subnet focuses on the detection of AI-generated content.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/It-s-AI/llm-detection
-- Registry description length: 298 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 32
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

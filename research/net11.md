@@ -1,7 +1,8 @@
-# Subnet 11: Dippy Roleplay
+# Subnet 11: TrajectoryRL
 
+> Registry name was `Dippy Roleplay` — updated to live chain name `TrajectoryRL`.
 ## One-liner
-The Dippy Roleplay subnet on Bittensor aims to create the world's best open-source roleplay LLM by leveraging the collective efforts of the open-source community.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ The Dippy Roleplay subnet on Bittensor aims to create the world's best open-sour
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/impel-intelligence/dippy-bittensor-subnet
-- Registry description length: 162 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 11
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

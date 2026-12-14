@@ -1,7 +1,7 @@
 # Subnet 56: Gradients
 
 ## One-liner
-Anyone Can Train on Bittensor - Gradients on Demand.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ Anyone Can Train on Bittensor - Gradients on Demand.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/rayonlabs/G.O.D
-- Registry description length: 52 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 56
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

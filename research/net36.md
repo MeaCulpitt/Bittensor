@@ -1,7 +1,8 @@
-# Subnet 36: Web Agents - Autoppia
+# Subnet 36: Weir
 
+> Registry name was `Web Agents - Autoppia` — updated to live chain name `Weir`.
 ## One-liner
-Web Agents Subnet leverages our Infinite Web Arena (IWA) benchmark to incentivize Bittensor miners to develop SOTA web agents
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Web Agents Subnet leverages our Infinite Web Arena (IWA) benchmark to incentiviz
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/autoppia/autoppia_web_agents_subnet
-- Registry description length: 125 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 36
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

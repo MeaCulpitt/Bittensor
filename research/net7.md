@@ -1,7 +1,8 @@
-# Subnet 7: Subvortex
+# Subnet 7: Tensorader
 
+> Registry name was `Subvortex` — updated to live chain name `Tensorader`.
 ## One-liner
-SubVortex introduces an incentivized and decentralized network of subtensor nodes that are pivotal elements within the Bittensor ecosystem.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ SubVortex introduces an incentivized and decentralized network of subtensor node
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/eclipsevortex/SubVortex
-- Registry description length: 329 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 7
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

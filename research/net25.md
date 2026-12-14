@@ -1,7 +1,8 @@
-# Subnet 25: Protein Folding
+# Subnet 25: UR
 
+> Registry name was `Protein Folding` — updated to live chain name `UR`.
 ## One-liner
-(no description in registry)
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/macrocosm-os/folding
-- Registry description length: 0 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 25
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

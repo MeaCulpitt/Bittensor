@@ -1,7 +1,7 @@
 # Subnet 52: Dojo
 
 ## One-liner
-Crowdsource high-quality human-generated datasets.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ Crowdsource high-quality human-generated datasets.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/tensorplex-labs/dojo
-- Registry description length: 50 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 52
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

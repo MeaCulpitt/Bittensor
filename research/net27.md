@@ -1,7 +1,8 @@
-# Subnet 27: NI Compute
+# Subnet 27: Komms
 
+> Registry name was `NI Compute` — updated to live chain name `Komms`.
 ## One-liner
-Transforming compute power into a digital commodity—unlocking distributed, on-demand GPU cloud resources for AI acceleration.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Transforming compute power into a digital commodity—unlocking distributed, on-
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/neuralinternet/compute-subnet
-- Registry description length: 125 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 27
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

@@ -1,7 +1,7 @@
 # Subnet 44: Score
 
 ## One-liner
-Building the future of sports intelligence: decentralized computer vision turning every frame into valuable insights and predictive analytics.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ Building the future of sports intelligence: decentralized computer vision turnin
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/score-technologies/score-vision
-- Registry description length: 142 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 44
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

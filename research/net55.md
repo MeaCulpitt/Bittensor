@@ -1,7 +1,8 @@
-# Subnet 55: Precog
+# Subnet 55: Root
 
+> Registry name was `Precog` — updated to live chain name `Root`.
 ## One-liner
-Precog is an AI-powered high-frequency $BTC price forecasting subnet underpinned by Coin Metrics’ comprehensive and trusted data.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Precog is an AI-powered high-frequency $BTC price forecasting subnet underpinned
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/coinmetrics/precog
-- Registry description length: 264 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 55
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

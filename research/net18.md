@@ -1,7 +1,8 @@
-# Subnet 18: Cortex.t
+# Subnet 18: Zeus
 
+> Registry name was `Cortex.t` — updated to live chain name `Zeus`.
 ## One-liner
-Cortex.t stands at the forefront of artificial intelligence, offering a dual-purpose solution that caters to the needs of app developers and innovators in the AI space.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Cortex.t stands at the forefront of artificial intelligence, offering a dual-pur
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/corcel-api/cortex.t
-- Registry description length: 539 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 18
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

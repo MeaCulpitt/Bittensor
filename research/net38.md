@@ -1,7 +1,8 @@
-# Subnet 38: Distributed Training Subnet
+# Subnet 38: ChronoLLM
 
+> Registry name was `Distributed Training Subnet` — updated to live chain name `ChronoLLM`.
 ## One-liner
-A bittensor subnetwork that incentivizes miners to provide compute, bandwidth and latency in order to train a single LLM.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ A bittensor subnetwork that incentivizes miners to provide compute, bandwidth an
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/KMFODA/DistributedTraining
-- Registry description length: 121 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 38
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

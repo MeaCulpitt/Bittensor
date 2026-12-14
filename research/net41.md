@@ -1,7 +1,8 @@
-# Subnet 41: Sportstensor
+# Subnet 41: Almanac
 
+> Registry name was `Sportstensor` — updated to live chain name `Almanac`.
 ## One-liner
-Sportstensor is pioneering the world's most accurate decentralized sports prediction algorithm, built on the Bittensor network.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Sportstensor is pioneering the world's most accurate decentralized sports predic
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/sportstensor/sportstensor
-- Registry description length: 127 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 41
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

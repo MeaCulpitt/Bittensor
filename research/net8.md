@@ -1,7 +1,8 @@
-# Subnet 8: Proprietary Trading Network
+# Subnet 8: Vanta
 
+> Registry name was `Proprietary Trading Network` — updated to live chain name `Vanta`.
 ## One-liner
-PTN receives signals from quant and deep learning machine learning trading systems to deliver the world's most complete trading signals across a variety of asset classes.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/taoshidev/proprietary-trading-network README):
@@ -12,12 +13,10 @@ PTN receives signals from quant and deep learning machine learning trading syste
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/taoshidev/proprietary-trading-network
-- Registry description length: 170 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 8
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

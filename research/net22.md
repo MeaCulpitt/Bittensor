@@ -1,7 +1,7 @@
 # Subnet 22: Desearch
 
 ## One-liner
-Welcome to Desearch, the AI-powered search engine built on Bittensor.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ Welcome to Desearch, the AI-powered search engine built on Bittensor.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/datura-ai/smart-scrape
-- Registry description length: 398 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 22
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

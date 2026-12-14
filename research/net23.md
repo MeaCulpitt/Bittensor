@@ -1,7 +1,8 @@
-# Subnet 23: SocialTensor
+# Subnet 23: Trishool
 
+> Registry name was `SocialTensor` — updated to live chain name `Trishool`.
 ## One-liner
-NicheImage is a decentralized network that utilizes the Bittensor protocol to enable distributed image generation.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ NicheImage is a decentralized network that utilizes the Bittensor protocol to en
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/NicheTensor/NicheImage
-- Registry description length: 114 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 23
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

@@ -1,7 +1,7 @@
 # Subnet 13: Data Universe
 
 ## One-liner
-Data Universe is a Bittensor subnet for collecting and storing large amounts of data from across a wide-range of sources, for use by other Subnets.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/macrocosm-os/data-universe/ README):
@@ -12,12 +12,10 @@ Bittensor Subnet 13: Data Universe <!-- omit in toc -- !Discord Chathttps://img.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/macrocosm-os/data-universe/
-- Registry description length: 229 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 13
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

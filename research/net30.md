@@ -1,7 +1,8 @@
-# Subnet 30: Bettensor
+# Subnet 30: Endure Network
 
+> Registry name was `Bettensor` — updated to live chain name `Endure Network`.
 ## One-liner
-Bettensor is a sports prediction subnet.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Bettensor is a sports prediction subnet.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Bettensor/bettensor
-- Registry description length: 295 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 30
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

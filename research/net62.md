@@ -1,7 +1,8 @@
-# Subnet 62: AgenTao
+# Subnet 62: Ridges
 
+> Registry name was `AgenTao` — updated to live chain name `Ridges`.
 ## One-liner
-AgenTao is an initiative to create a decentralized, self-sustaining marketplace of autonomous software engineering agents.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ AgenTao is an initiative to create a decentralized, self-sustaining marketplace 
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/taoagents/agentao
-- Registry description length: 262 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 62
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

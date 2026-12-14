@@ -1,7 +1,8 @@
-# Subnet 6: Infinite Games
+# Subnet 6: Numinous
 
+> Registry name was `Infinite Games` — updated to live chain name `Numinous`.
 ## One-liner
-Incentivizing the prediction of future events.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Incentivizing the prediction of future events.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/amedeo-gigaver/infinite_games
-- Registry description length: 46 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 6
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

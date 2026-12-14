@@ -1,7 +1,8 @@
-# Subnet 15: De-Val
+# Subnet 15: ORO
 
+> Registry name was `De-Val` — updated to live chain name `ORO`.
 ## One-liner
-de_val sets the new benchmark for AI excellence, offering a decentralized evaluation platform designed to enhance LLM performance with unmatched quality.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ de_val sets the new benchmark for AI excellence, offering a decentralized evalua
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/deval-core/De-Val
-- Registry description length: 458 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 15
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

@@ -1,7 +1,8 @@
-# Subnet 14: VectorStore
+# Subnet 14: Cacheon
 
+> Registry name was `VectorStore` — updated to live chain name `Cacheon`.
 ## One-liner
-Bittensor Subnet VectorStore: A decentralized network for storing and retrieving vector data (text) to enhance AI.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Bittensor Subnet VectorStore: A decentralized network for storing and retrieving
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/vector-pool/vector-store
-- Registry description length: 114 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 14
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

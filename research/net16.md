@@ -1,7 +1,8 @@
-# Subnet 16: BitAds
+# Subnet 16: Unknown
 
+> Registry name was `BitAds` — updated to live chain name `Unknown`.
 ## One-liner
-Revolutionizing Online Advertising with Decentralization.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Revolutionizing Online Advertising with Decentralization.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/eseckft/BitAds.ai/
-- Registry description length: 223 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 16
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

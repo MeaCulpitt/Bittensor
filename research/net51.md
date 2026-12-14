@@ -1,7 +1,8 @@
-# Subnet 51: Compute Subnet
+# Subnet 51: lium.io
 
+> Registry name was `Compute Subnet` — updated to live chain name `lium.io`.
 ## One-liner
-This project enables a decentralized, peer-to-peer GPU rental marketplace, connecting miners who contribute GPU resources with users who need computational power.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ This project enables a decentralized, peer-to-peer GPU rental marketplace, conne
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Datura-ai/compute-subnet
-- Registry description length: 162 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 51
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

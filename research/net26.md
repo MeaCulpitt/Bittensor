@@ -1,7 +1,8 @@
-# Subnet 26: Unknown
+# Subnet 26: Pocket
 
+> Registry name was `Unknown` — updated to live chain name `Pocket`.
 ## One-liner
-(no description in registry)
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: (none listed)
-- Registry description length: 0 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 26
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

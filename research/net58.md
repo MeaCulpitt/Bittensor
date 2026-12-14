@@ -1,7 +1,8 @@
-# Subnet 58: Dippy Speech
+# Subnet 58: Attune
 
+> Registry name was `Dippy Speech` — updated to live chain name `Attune`.
 ## One-liner
-Developing the world’s most advanced open-source Speech model for immersive, lifelike interactions.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Developing the world’s most advanced open-source Speech model for immersive, l
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/impel-intelligence/dippy-speech-subnet
-- Registry description length: 99 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 58
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

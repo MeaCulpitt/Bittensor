@@ -1,7 +1,8 @@
-# Subnet 54: WebGenieAI
+# Subnet 54: Yanez
 
+> Registry name was `WebGenieAI` — updated to live chain name `Yanez`.
 ## One-liner
-WebGenieAI Subnet is a pioneering Bittensor-based subnet designed to revolutionize project generation through advanced AI models.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ WebGenieAI Subnet is a pioneering Bittensor-based subnet designed to revolutioni
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/web-genie-ai/web-genie-ai
-- Registry description length: 437 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 54
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

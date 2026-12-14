@@ -1,7 +1,8 @@
-# Subnet 21: Omega Any-to-any
+# Subnet 21: AdTAO
 
+> Registry name was `Omega Any-to-any` — updated to live chain name `AdTAO`.
 ## One-liner
-OMEGA Any-to-Any is a decentralized, open-source AI project built on the Bittensor blockchain by OMEGA Labs.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ OMEGA Any-to-Any is a decentralized, open-source AI project built on the Bittens
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/omegalabsinc/omegalabs-anytoany-bittensor
-- Registry description length: 109 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 21
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

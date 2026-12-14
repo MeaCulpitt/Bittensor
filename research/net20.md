@@ -1,7 +1,8 @@
-# Subnet 20: BitAgent - Rizzo
+# Subnet 20: Witness
 
+> Registry name was `BitAgent - Rizzo` — updated to live chain name `Witness`.
 ## One-liner
-BitAgent revolutionizes how you manage tasks and workflows across platforms, merging the capabilities of large language models (LLMs) with the convenience of your favorite apps such as web browsers, Discord, and custom i
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ BitAgent revolutionizes how you manage tasks and workflows across platforms, mer
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/RogueTensor/bitagent_subnet
-- Registry description length: 366 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 20
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

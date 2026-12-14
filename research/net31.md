@@ -1,7 +1,8 @@
-# Subnet 31: NAS Chain
+# Subnet 31: rec4ll
 
+> Registry name was `NAS Chain` — updated to live chain name `rec4ll`.
 ## One-liner
-Neural Architecture Search (NAS) is a critical field in machine learning that focuses on automating the design of artificial neural network architectures.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Neural Architecture Search (NAS) is a critical field in machine learning that fo
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/neuronlogic/NASChain
-- Registry description length: 154 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 31
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

@@ -1,7 +1,8 @@
-# Subnet 59: Agent Arena by Masa
+# Subnet 59: Unknown
 
+> Registry name was `Agent Arena by Masa` — updated to live chain name `Unknown`.
 ## One-liner
-Welcome to Agent Arena by Masa - the first competitive agent ecosystem where market forces and real engagement drive the evolution of sentient AI agents.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Welcome to Agent Arena by Masa - the first competitive agent ecosystem where mar
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/masa-finance/agent-arena-subnet
-- Registry description length: 153 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 59
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

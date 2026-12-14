@@ -1,7 +1,8 @@
-# Subnet 19: Nineteen
+# Subnet 19: blockmachine
 
+> Registry name was `Nineteen` — updated to live chain name `blockmachine`.
 ## One-liner
-Subnet 19 is a Bittensor subnetwork, focused around inference at scale, with an initial focus on image generation & manipulation models.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Subnet 19 is a Bittensor subnetwork, focused around inference at scale, with an 
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/namoray/nineteen/
-- Registry description length: 136 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 19
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

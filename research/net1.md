@@ -1,7 +1,7 @@
 # Subnet 1: Apex
 
 ## One-liner
-This Subnet defines an incentive mechanism to create a distributed conversational AI.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/macrocosm-os/prompting README):
@@ -12,12 +12,10 @@ Apex A decentralized orchestration layer for intelligence at scale. !Discord Cha
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/macrocosm-os/prompting
-- Registry description length: 85 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 1
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

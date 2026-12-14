@@ -1,7 +1,8 @@
-# Subnet 45: SWE - Rizzo
+# Subnet 45: AlphaRidge.ai
 
+> Registry name was `SWE - Rizzo` — updated to live chain name `AlphaRidge.ai`.
 ## One-liner
-Gen42 leverages the Bittensor network to provide decentralized code generation services.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Gen42 leverages the Bittensor network to provide decentralized code generation s
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/brokespace/code/
-- Registry description length: 89 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 45
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

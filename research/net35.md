@@ -1,7 +1,8 @@
-# Subnet 35: LogicNet
+# Subnet 35: TTedu
 
+> Registry name was `LogicNet` — updated to live chain name `TTedu`.
 ## One-liner
-LogicNet is a decentralized network utilizing the Bittensor protocol for advanced AI/ML model development focused on mathematics, computational thinking, and data analysis.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ LogicNet is a decentralized network utilizing the Bittensor protocol for advance
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/LogicNet-Subnet/LogicNet
-- Registry description length: 173 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 35
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

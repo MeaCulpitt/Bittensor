@@ -1,7 +1,8 @@
-# Subnet 46: Neural3D
+# Subnet 46: Instant
 
+> Registry name was `Neural3D` — updated to live chain name `Instant`.
 ## One-liner
-Neural3D is Decentralized World Building on Bittensor.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Neural3D is Decentralized World Building on Bittensor.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/GoNeuralAI/neural-subnet
-- Registry description length: 281 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 46
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

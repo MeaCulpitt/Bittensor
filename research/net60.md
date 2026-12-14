@@ -1,7 +1,8 @@
-# Subnet 60: Bitsec
+# Subnet 60: Bitsec.ai
 
+> Registry name was `Bitsec` — updated to live chain name `Bitsec.ai`.
 ## One-liner
-Bitsec is an ecosystem for AI-powered code vulnerability detection.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Bitsec is an ecosystem for AI-powered code vulnerability detection.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Bitsec-AI/subnet
-- Registry description length: 67 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 60
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

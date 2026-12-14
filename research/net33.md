@@ -1,7 +1,8 @@
-# Subnet 33: ReadyAI
+# Subnet 33: SN33
 
+> Registry name was `ReadyAI` — updated to live chain name `SN33`.
 ## One-liner
-ReadyAI (readyai.ai) enables structured data processing at scale, democratizing access to the valuable digital commodity of structured data  – the key ingredient for high quality fine tuned models and RAG solutions.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ ReadyAI (readyai.ai) enables structured data processing at scale, democratizing 
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/afterpartyai/bittensor-conversation-genome-project
-- Registry description length: 215 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 33
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

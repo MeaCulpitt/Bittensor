@@ -1,7 +1,8 @@
-# Subnet 53: Efficient Frontier
+# Subnet 53: engy
 
+> Registry name was `Efficient Frontier` — updated to live chain name `engy`.
 ## One-liner
-Our mission is to identify optimal, risk-weighted trading strategies by integrating decentralized machine learning networks with live trading data.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Our mission is to identify optimal, risk-weighted trading strategies by integrat
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/EfficientFrontier-SignalPlus/EfficientFrontier
-- Registry description length: 147 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 53
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

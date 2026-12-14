@@ -1,7 +1,7 @@
 # Subnet 50: Synth
 
 ## One-liner
-Synth is a Bittensor Subnet, developed by Mode, leverages Bittensor’s decentralized intelligence network to create the world's most powerful synthetic data for price forecasting.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +11,10 @@ Synth is a Bittensor Subnet, developed by Mode, leverages Bittensor’s decentra
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/mode-network/synth-subnet
-- Registry description length: 526 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 50
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

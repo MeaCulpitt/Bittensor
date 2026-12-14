@@ -1,7 +1,8 @@
-# Subnet 48: Nextplace AI
+# Subnet 48: Quantum Compute
 
+> Registry name was `Nextplace AI` — updated to live chain name `Quantum Compute`.
 ## One-liner
-Nextplace AI is decentralizing intelligence around housing markets.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Nextplace AI is decentralizing intelligence around housing markets.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Nickel5-Inc/Nextplace
-- Registry description length: 208 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 48
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

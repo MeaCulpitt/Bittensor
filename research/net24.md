@@ -1,7 +1,8 @@
-# Subnet 24: Omega
+# Subnet 24: ms.computer
 
+> Registry name was `Omega` — updated to live chain name `ms.computer`.
 ## One-liner
-Welcome to the OMEGA Labs Bittensor subnet, a groundbreaking initiative that aims to create the world's largest decentralized multimodal dataset for accelerating Artificial General Intelligence (AGI) research and develop
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Welcome to the OMEGA Labs Bittensor subnet, a groundbreaking initiative that aim
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/omegalabsinc/omegalabs-bittensor-subnet
-- Registry description length: 422 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 24
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

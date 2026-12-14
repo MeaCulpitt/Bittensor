@@ -1,7 +1,8 @@
-# Subnet 42: Real-Time Data by Masa
+# Subnet 42: CADmind
 
+> Registry name was `Real-Time Data by Masa` — updated to live chain name `CADmind`.
 ## One-liner
-Subnet 42 by Masa provides real-time, structured, and high-quality data for AI Agents and Application builders.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Subnet 42 by Masa provides real-time, structured, and high-quality data for AI A
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/masa-finance/masa-bittensor
-- Registry description length: 111 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 42
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

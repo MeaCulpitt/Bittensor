@@ -1,7 +1,8 @@
-# Subnet 17: Three Gen
+# Subnet 17: 404—GEN
 
+> Registry name was `Three Gen` — updated to live chain name `404—GEN`.
 ## One-liner
-This subnet aims to kickstart the next revolution in gaming around AI native games, ultimately leveraging the broader Bittensor ecosystem to facilitate experiences in which assets, voice and sound are all generated at ru
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ This subnet aims to kickstart the next revolution in gaming around AI native gam
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/404-Repo/three-gen-subnet
-- Registry description length: 226 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 17
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

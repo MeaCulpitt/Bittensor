@@ -1,7 +1,8 @@
-# Subnet 68: Nova
+# Subnet 68: NOVA
 
+> Registry name was `Nova` — updated to live chain name `NOVA`.
 ## One-liner
-Decentralized ml-powered drug discovery platform incentivizing ai and heuristic innovation to uncover novel therapeutics from massive chemical databases.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Decentralized ml-powered drug discovery platform incentivizing ai and heuristic 
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/metanova-labs/nova/
-- Registry description length: 288 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 68
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

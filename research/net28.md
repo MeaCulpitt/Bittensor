@@ -1,7 +1,8 @@
-# Subnet 28: LOL
+# Subnet 28: SayGM
 
+> Registry name was `LOL` — updated to live chain name `SayGM`.
 ## One-liner
-Funny Meme
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Funny Meme
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Tao-Accumulation-Corporation/lol
-- Registry description length: 10 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 28
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

@@ -1,7 +1,8 @@
-# Subnet 39: EdgeMaxxing
+# Subnet 39: Kokoah
 
+> Registry name was `EdgeMaxxing` — updated to live chain name `Kokoah`.
 ## One-liner
-WOMBO EdgeMaxxing Subnet: Optimizing AI Models for Consumer Devices
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ WOMBO EdgeMaxxing Subnet: Optimizing AI Models for Consumer Devices
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/womboai/edge-optimization-subnet
-- Registry description length: 67 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 39
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

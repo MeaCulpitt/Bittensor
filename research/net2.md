@@ -1,7 +1,8 @@
-# Subnet 2: Omron
+# Subnet 2: DaniLabs
 
+> Registry name was `Omron` — updated to live chain name `DaniLabs`.
 ## One-liner
-Omron subnet, building cryptographically verified efficient and intelligent capital networks.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/inference-labs-inc/omron-subnet README):
@@ -12,12 +13,10 @@ Subnet 2 τ, β !Discord Chathttps://img.shields.io/discord/308323056592486420.s
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/inference-labs-inc/omron-subnet
-- Registry description length: 93 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 2
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

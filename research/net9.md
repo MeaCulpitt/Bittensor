@@ -1,7 +1,8 @@
-# Subnet 9: Pretraining
+# Subnet 9: iota
 
+> Registry name was `Pretraining` — updated to live chain name `iota`.
 ## One-liner
-Bittensor subnet 9 rewards miners for producing pretrained Foundation-Models on the Falcon Refined Web dataset.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/macrocosm-os/pretraining README):
@@ -12,12 +13,10 @@ Bittensor Pretrain Subnet <!-- omit in toc -- !Discord Chathttps://img.shields.i
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/macrocosm-os/pretraining
-- Registry description length: 111 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 9
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

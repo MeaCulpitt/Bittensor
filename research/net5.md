@@ -1,7 +1,8 @@
-# Subnet 5: Open Kaito
+# Subnet 5: Hone
 
+> Registry name was `Open Kaito` — updated to live chain name `Hone`.
 ## One-liner
-Kaito AI is committed to democratizing access to Web3 information through its established platform.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/OpenKaito/openkaito README):
@@ -12,12 +13,10 @@ Kaito AI is committed to democratizing access to Web3 information through its es
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/OpenKaito/openkaito
-- Registry description length: 252 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 5
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

@@ -1,7 +1,8 @@
-# Subnet 10: Sturdy
+# Subnet 10: Pareton
 
+> Registry name was `Sturdy` — updated to live chain name `Pareton`.
 ## One-liner
-The Sturdy Subnet is a Bittensor subnetwork that enables the creation of decentralized, autonomous yield optimizers.
+(from live chain data; description pass pending)
 
 ## Product / service
 (from https://github.com/Sturdy-Subnet/sturdy-subnet/ README):
@@ -12,12 +13,10 @@ The Sturdy Subnet is a Bittensor subnetwork that enables the creation of decentr
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/Sturdy-Subnet/sturdy-subnet/
-- Registry description length: 116 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 10
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

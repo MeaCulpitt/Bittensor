@@ -1,7 +1,8 @@
-# Subnet 66: FakeNews
+# Subnet 66: conjectures
 
+> Registry name was `FakeNews` — updated to live chain name `conjectures`.
 ## One-liner
-FakeNews is subnet, dedicated to combating misinformation by providing real-time fake news detection and advanced fact-checking capabilities.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ FakeNews is subnet, dedicated to combating misinformation by providing real-time
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/gutenberg-team/fakenews-subnet
-- Registry description length: 467 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 66
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

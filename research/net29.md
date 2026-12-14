@@ -1,7 +1,8 @@
-# Subnet 29: Coldint
+# Subnet 29: hoτfloaτ
 
+> Registry name was `Coldint` — updated to live chain name `hoτfloaτ`.
 ## One-liner
-Bittensor COLaborative Destributed INcentivized Training (coldint) Subnet.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Bittensor COLaborative Destributed INcentivized Training (coldint) Subnet.
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/coldint
-- Registry description length: 74 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 29
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

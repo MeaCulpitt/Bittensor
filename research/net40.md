@@ -1,7 +1,8 @@
-# Subnet 40: Chunking
+# Subnet 40: Ralph
 
+> Registry name was `Chunking` — updated to live chain name `Ralph`.
 ## One-liner
-This subnet is designed to advance the field of Retrieval-Augmented Generation (RAG) by incentivizing the development and service of sophisticated chunking solutions.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ This subnet is designed to advance the field of Retrieval-Augmented Generation (
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/VectorChat/chunking_subnet
-- Registry description length: 166 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 40
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes

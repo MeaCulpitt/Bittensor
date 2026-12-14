@@ -1,7 +1,8 @@
-# Subnet 47: Condense AI
+# Subnet 47: Optia
 
+> Registry name was `Condense AI` — updated to live chain name `Optia`.
 ## One-liner
-Accelerating AI inference by compressing long sequences of natural language tokens into soft-tokens, reducing computational cost and inference time.
+(from live chain data; description pass pending)
 
 ## Product / service
 (to fill — read repo README)
@@ -11,12 +12,10 @@ Accelerating AI inference by compressing long sequences of natural language toke
 - Validators score by:
 
 ## Token flow
-(emissions, registration cost)
+(emissions, registration cost — needs taostats key)
 
 ## Maturity signals
-- GitHub: https://github.com/condenses/neural-condense-subnet
-- Registry description length: 148 chars
+- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
 ## Sources & confidence
-- taostat/subnets-infos registry entry netuid 47
-- confidence: REGISTRY-ONLY until README/API pass
+- live_names.json (chain-derived) | registry: yes
