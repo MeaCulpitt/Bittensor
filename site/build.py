@@ -166,7 +166,11 @@ def chrome(title, active, body, extra=""):
   <div class="badge">chain snapshot {SNAPSHOT[:10]} · block {BLOCK:,}</div>
 </header>
 <main>{body}</main>
-<footer class="site">{esc(DATA_NOTE)} · Built from the verified census — see repo for sources and confidence levels.{extra}</footer>
+<footer class="site">{esc(DATA_NOTE)} · Built from the verified census — see repo for sources and confidence levels.
+Official resources: <a href="https://www.bittensor.com/docs">docs</a> ·
+<a href="https://www.bittensor.com/whitepaper">whitepaper</a> ·
+<a href="https://www.bittensor.com/about">The Bittensor Paradigm</a> ·
+<a href="https://www.bittensor.com/explore">endorsed explorers</a>.{extra}</footer>
 </body></html>"""
 
 # ---------------------------------------------------------------- index
