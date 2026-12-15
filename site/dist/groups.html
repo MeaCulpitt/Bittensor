@@ -55,6 +55,9 @@ tr:hover td{background:var(--surface)}
 .tag{display:inline-block;font-family:var(--mono);font-size:10.5px;color:var(--muted);
    border:1px solid var(--border);border-radius:3px;padding:1px 6px;white-space:nowrap}
 .tag.root{color:var(--accent);border-color:var(--accent-dim)}
+.tag.risk{color:var(--bad);border-color:var(--bad);cursor:help}
+td.up{color:var(--good)}
+td.down{color:var(--bad)}
 .controls{display:flex;gap:12px;align-items:center;margin:16px 0;flex-wrap:wrap}
 .controls input,.controls select{background:var(--surface);color:var(--ink);
    border:1px solid var(--border);border-radius:5px;padding:7px 10px;font-size:13px;
@@ -143,7 +146,7 @@ dl.gloss dd{margin:2px 0 0;color:var(--muted);font-size:13px;break-inside:avoid}
  <div class="gnote">Ridges, Gittensor, Ormas — software-engineering agents / coding-work APIs. SN5 Hone adjacent (RLVR training environments).</div></div>
  <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>62</td><td class="l"><b>Ridges</b> <span class="sym">ز</span></td><td class="l"><span class="tag">agents-apps</span></td><td data-v="0.006413543">0.006414</td><td data-v="5730860">$5.7M</td><td data-v="101.090961681">101.1</td><td data-v="0.4461896633589321969683719695">0.44619%</td><td data-v="16.0628256">16.06</td></tr><tr><td>74</td><td class="l"><b>Gittensor</b> <span class="sym">ل</span></td><td class="l"><span class="tag">agents-apps</span></td><td data-v="0.006132755">0.006133</td><td data-v="4608981">$4.6M</td><td data-v="740.97201536">741.0</td><td data-v="0">0%</td><td data-v="0">0</td></tr><tr><td>76</td><td class="l"><b>Ormas</b> <span class="sym">ن</span></td><td class="l"><span class="tag">agents-apps</span></td><td data-v="0.002539353">0.002539</td><td data-v="188585">$189K</td><td data-v="58.930788349">58.9</td><td data-v="0">0%</td><td data-v="0">0</td></tr></tbody></table></div>
 </div><div class="callout"><div class="t">Deliberately not grouped</div>robotics (49,58,80,112,131): different angles (simulation, datasets, open hw) — not direct competitors; search/data (13,22,31): no two do the same thing; security (60,61,78,54,87,90,96): exploit-finding vs red-team comps vs TEE attestation — different products; everything in &#x27;unclassified&#x27;: left as-is</div></main>
-<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. · Built from the verified census — see repo for sources and confidence levels.
+<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. Δ24h and dereg-risk badges: taomarketcap (third-party) harvest 2026-12-15 05:17 UTC — chain data controls. · Built from the verified census — see repo for sources and confidence levels.
 Official resources: <a href="https://www.bittensor.com/docs">docs</a> ·
 <a href="https://www.bittensor.com/whitepaper">whitepaper</a> ·
 <a href="https://www.bittensor.com/about">The Bittensor Paradigm</a> ·

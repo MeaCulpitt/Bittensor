@@ -30,6 +30,14 @@ GROUPS = cats["comparison_groups"]
 ASSIGN = {a["netuid"]: a for a in cats["assignments"]}
 CATS = {c["name"]: c for c in cats["categories"]} if isinstance(cats["categories"], list) else cats["categories"]
 
+# third-party momentum/risk overlay (taomarketcap harvest; chain data still controls)
+TMC_PATH = os.path.join(RESEARCH, "taomarketcap_table_2026-12-15.json")
+TMC, TMC_AT = {}, ""
+if os.path.exists(TMC_PATH):
+    _tmc = json.load(open(TMC_PATH))
+    TMC = {r["subnet"]: r for r in _tmc["table"]}
+    TMC_AT = _tmc.get("harvested_utc", "2026-12-15")[:16].replace("T", " ")
+
 def d(x):
     try: return Decimal(str(x))
     except Exception: return Decimal(0)
@@ -61,7 +69,8 @@ TOTAL_TAO_DAY = sum(d(r["emission_tao_per_day"]) for r in ROWS.values())
 
 DATA_NOTE = (f"Prices and flows: chain snapshot {SNAPSHOT[:19]}Z, block {BLOCK:,} "
              f"(Taostats payload). USD figures estimated at TAO = ${TAO_USD}. "
-             "One-line descriptions are owner-provided claims, not verified fact.")
+             "One-line descriptions are owner-provided claims, not verified fact."
+             + (f" Δ24h and dereg-risk badges: taomarketcap (third-party) harvest {TMC_AT} UTC — chain data controls." if TMC else ""))
 
 # ---------------------------------------------------------------- shared chrome
 CSS = """
@@ -118,6 +127,9 @@ tr:hover td{background:var(--surface)}
 .tag{display:inline-block;font-family:var(--mono);font-size:10.5px;color:var(--muted);
    border:1px solid var(--border);border-radius:3px;padding:1px 6px;white-space:nowrap}
 .tag.root{color:var(--accent);border-color:var(--accent-dim)}
+.tag.risk{color:var(--bad);border-color:var(--bad);cursor:help}
+td.up{color:var(--good)}
+td.down{color:var(--bad)}
 .controls{display:flex;gap:12px;align-items:center;margin:16px 0;flex-wrap:wrap}
 .controls input,.controls select{background:var(--surface);color:var(--ink);
    border:1px solid var(--border);border-radius:5px;padding:7px 10px;font-size:13px;
@@ -247,10 +259,10 @@ def build_subnets():
     catnames = sorted({a["category"] for a in cats["assignments"]})
     opts = '<option value="">All categories</option>' + "".join(
         f'<option value="{esc(c)}">{esc(c)}</option>' for c in catnames)
-    head = ["#","Name","Category","Alpha price (TAO)","Mkt cap (est.)","24h volume (TAO)",
+    head = ["#","Name","Category","Alpha price (TAO)","Δ 24h","Mkt cap (est.)","24h volume (TAO)",
             "Emission share","TAO / day","Pool (TAO)","What it does (owner claim)"]
     ths = "".join(
-        f'<th class="sortable{" l" if i in (0,1,2,9) else ""}" data-k="{i}">{h}</th>'
+        f'<th class="sortable{" l" if i in (0,1,2,10) else ""}" data-k="{i}">{h}</th>'
         for i,h in enumerate(head))
     trs=[]
     for r in sorted(ROWS.values(), key=lambda r:r["netuid"]):
@@ -259,13 +271,24 @@ def build_subnets():
         search=f'{n} {r["name"]} {desc} {a.get("category","")}'.lower()
         catcell=(f'<span class="tag root">root</span>' if a.get("category")=="root"
                  else f'<span class="tag">{esc(a.get("category") or "unclassified")}</span>')
+        t=TMC.get(n,{})
+        risk=(f'<span class="tag risk" title="taomarketcap deregistration-risk flag (third-party, {esc(TMC_AT)} UTC)">dereg risk</span>'
+              if t.get("deregistration_risk") else "")
+        chg=t.get("price_difference_day")
+        if chg is None:
+            chgcell='<td data-v="">—</td>'
+        else:
+            c=d(chg)
+            cls="up" if c>0 else ("down" if c<0 else "")
+            chgcell=f'<td data-v="{c}" class="{cls}">{c:+.1f}%</td>'
         trs.append(
           f'<tr data-cat="{esc(a.get("category") or "")}" data-search="{esc(search)}">'
           f'<td>{n}</td>'
           f'<td class="l"><a href="subnets.html#{n}">{esc(r["name"])}</a>'
-          f'<span class="sym">{esc(r["symbol"])}</span></td>'
+          f'<span class="sym">{esc(r["symbol"])}</span> {risk}</td>'
           f'<td class="l">{catcell}</td>'
           f'<td data-v="{r["alpha_price_tao"]}">{fmt_price(r["alpha_price_tao"])}</td>'
+          f'{chgcell}'
           f'<td data-v="{r["market_cap_usd_est"]}">{fmt_usd(r["market_cap_usd_est"])}</td>'
           f'<td data-v="{r["tao_volume_24h"]}">{fmt_num(r["tao_volume_24h"],1)}</td>'
           f'<td data-v="{r["emission_share_percent"]}">{fmt_num(Decimal(r["emission_share_percent"]),4)}%</td>'
@@ -276,7 +299,8 @@ def build_subnets():
 <h1>Subnet directory</h1>
 <p class="lede">All {len(ROWS)} live subnets from the chain snapshot. Click a column to sort;
 filter by category or search names and descriptions. Alpha = the subnet's own token;
-emission share = its cut of the network's ~{fmt_num(TOTAL_TAO_DAY,0)} TAO/day.</p>
+emission share = its cut of the network's ~{fmt_num(TOTAL_TAO_DAY,0)} TAO/day.
+Δ24h and dereg-risk badges: taomarketcap (third-party), harvested {esc(TMC_AT)} UTC — chain data controls.</p>
 <div class="controls">
   <input id="q" type="search" placeholder="Search name, description…">
   <select id="cat">{opts}</select>

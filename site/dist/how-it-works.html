@@ -55,6 +55,9 @@ tr:hover td{background:var(--surface)}
 .tag{display:inline-block;font-family:var(--mono);font-size:10.5px;color:var(--muted);
    border:1px solid var(--border);border-radius:3px;padding:1px 6px;white-space:nowrap}
 .tag.root{color:var(--accent);border-color:var(--accent-dim)}
+.tag.risk{color:var(--bad);border-color:var(--bad);cursor:help}
+td.up{color:var(--good)}
+td.down{color:var(--bad)}
 .controls{display:flex;gap:12px;align-items:center;margin:16px 0;flex-wrap:wrap}
 .controls input,.controls select{background:var(--surface);color:var(--ink);
    border:1px solid var(--border);border-radius:5px;padding:7px 10px;font-size:13px;
@@ -198,7 +201,7 @@ order size, and the gap between owner claims and verified usage.</p><h2 id="s10"
 <dt>recycling vs burning</dt><dd>Spent TAO re-emitted later vs removed from issuance counting.</dd>
 <dt>buyback</dt><dd>Chain swapping a mature subnet's surplus TAO into its own alpha on its pool.</dd>
 </dl></main>
-<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. · Built from the verified census — see repo for sources and confidence levels.
+<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. Δ24h and dereg-risk badges: taomarketcap (third-party) harvest 2026-12-15 05:17 UTC — chain data controls. · Built from the verified census — see repo for sources and confidence levels.
 Official resources: <a href="https://www.bittensor.com/docs">docs</a> ·
 <a href="https://www.bittensor.com/whitepaper">whitepaper</a> ·
 <a href="https://www.bittensor.com/about">The Bittensor Paradigm</a> ·
