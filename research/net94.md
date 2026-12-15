@@ -1,35 +1,36 @@
 # Subnet 94: Cathedral
 
 ## One-liner
-Owner describes it as: CPU sandboxes powering reinforcement learning on Bittensor. [1]
+CPU sandboxes powering reinforcement learning on Bittensor.
+
 ## Product / service
-> **Owner-published live identity description:** CPU sandboxes powering reinforcement learning on Bittensor. [1]
+Disposable Linux computers by the second — from a penny an hour. Run up to 1,000 at once for agents, code and training rollouts.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Sandboxes — 2 vCPU / 4 GiB machines at $0.0025 per GiB-hour
+- Parallel runs — 1,000 concurrent shards for tests and sweeps
+- Pay as you go — second-by-second billing, $5 free credit
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Cathedral price 0.00355113 TAO/ᚄ; market cap ≈7,202.94 TAO (≈$1,070,765, using TAO/USD $148.6565); pool reserves 2,039.76 TAO + 574,396.67 α; 24h volume 172.45 TAO; emission share <0.0001% (≈<0.001 TAO/day). [1][2]
+- Status: **active** · registered 2025-11-25 (block 6,962,737)
+- Emission share: 0% · miners 3 / validators 7 (chain, block 9,728,476)
+- Market cap: 7,447.60 τ ≈ $1,097,005 (TAO/USD 147.2966) · symbol ᚄ
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 3 active miners · 7 validators (chain, Dec 2026)
+- API live — create sandboxes programmatically (site)
+- Real workloads shown — FFmpeg, Blender, Remotion (site)
 
+## Identity evidence (2026-12-15)
+- Category: compute-infra (CPU sandboxes for RL — training-adjacent).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/cathedralai/cathedral-sandbox
-- Website: https://cathedral.computer/
-- Discord: https://discord.com/channels/799672011265015819/1526241812589711571
+- Website: https://cathedral.computer
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-94); density 280 px (band), facts verified against chain.
+- Confidence: **high**.

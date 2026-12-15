@@ -1,35 +1,36 @@
-# Subnet 91: cascade
+# Subnet 91: Cascade
 
 ## One-liner
-Owner describes it as: SOTA Time Series Foundation Models [1]
+SOTA Time Series Foundation Models
+
 ## Product / service
-> **Owner-published live identity description:** SOTA Time Series Foundation Models [1]
+A shared forecasting model for anything with a timeline — energy, climate, machinery, markets. Entries are judged on real future data the model never trained on.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Synthetic data — generators that create training series for the forecaster
+- Domain experts — trained for a domain, horizon or benchmark suite
+- Open weights — trained anywhere, judged on real tests
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** cascade price 0.00240831 TAO/ᚁ; market cap ≈4,586.57 TAO (≈$681,823, using TAO/USD $148.6565); pool reserves 2,369.33 TAO + 983,813.24 α; 24h volume 409.78 TAO; emission share 0.0014% (≈0.050 TAO/day). [1][2]
+- Status: **active** · registered 2026-02-27 (block 7,633,645)
+- Emission share: 0.001% · miners 4 / validators 8 (chain, block 9,728,476)
+- Market cap: 4,611.51 τ ≈ $679,259 (TAO/USD 147.2966) · symbol ᚁ
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 4 active miners · 8 validators (chain, Dec 2026)
+- Four competition lanes — kings frozen as references (repo)
+- Benchmark gates — GIFT-Eval, BOOM, TIME, FEV (repo)
 
+## Identity evidence (2026-12-15)
+- Category: training (Time-series forecaster competition — synthetic data, experts, fine-tunes, open weights; benchmark gates (repo+site, Dec 2026)).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/TensorLink-AI/cascade
-- Website: https://www.cascade.industries/
-- Discord: https://discord.gg/bittensor
+- Website: https://www.cascade.industries
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-91); density 300 px (band), facts verified against chain.
+- Confidence: **high**.

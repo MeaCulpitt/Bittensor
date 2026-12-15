@@ -1,35 +1,36 @@
 # Subnet 98: NeverPlayAlone
 
 ## One-liner
-Owner describes it as: Living AI Companions that create memories alongside you [1]
+Living AI Companions that create memories alongside you
+
 ## Product / service
-> **Owner-published live identity description:** Living AI Companions that create memories alongside you [1]
+AI companions that live in your Minecraft world. They talk, follow, mine, build and remember — even while you're away.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Eight roles — mining, building, farming, exploring, guarding, hunting, smithing, teaching
+- Any world — hosted Java 1.20+ worlds, no mods, one link to join
+- Custom companions — describe a role and it's created
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** NeverPlayAlone price 0.00143313 TAO/ბ; market cap ≈6,053.98 TAO (≈$899,963, using TAO/USD $148.6565); pool reserves 3,738.88 TAO + 2,608,896.08 α; 24h volume 13.71 TAO; emission share 0.0027% (≈0.096 TAO/day). [1][2]
+- Status: **active** · registered 2025-04-27 (block 5,445,992)
+- Emission share: 0.003% · miners 1 / validators 5 (chain, block 9,728,476)
+- Market cap: 6,056.81 τ ≈ $892,146 (TAO/USD 147.2966) · symbol ბ
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 1 active miner · 5 validators (chain, Dec 2026)
+- Free trial worlds live (site)
+- Minecraft Java 1.20+ supported (site)
 
+## Identity evidence (2026-12-15)
+- Category: agents-apps (AI companions).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/neverplayalone/neverplayalone_subnet
 - Website: https://neverplayalone.ai
-- Discord: https://discord.com/invite/MG3nkhayjh
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-98); density 280 px (band), facts verified against chain.
+- Confidence: **high**.

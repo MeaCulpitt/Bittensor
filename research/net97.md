@@ -1,34 +1,36 @@
 # Subnet 97: Ingot
 
 ## One-liner
-Owner describes it as: Open models, cast small. [1]
+Open models, cast small.
+
 ## Product / service
-> **Owner-published live identity description:** Open models, cast small. [1]
+Open models compressed as small as possible without losing what they know. The copy closest to the original is crowned and published.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Three competitions — 27B, 9B and 35B models, each with own rules
+- Kings — the reigning champion earns a third of emissions
+- Open publication — every winner published on Hugging Face
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Ingot price 0.00871646 TAO/ა; market cap ≈21,145.54 TAO (≈$3,143,423, using TAO/USD $148.6565); pool reserves 9,875.43 TAO + 1,132,963.77 α; 24h volume 28.61 TAO; emission share 0.8069% (≈29.047 TAO/day). [1][2]
+- Status: **active** · registered 2026-03-13 (block 7,735,450)
+- Emission share: 0.833% · miners 3 / validators 3 (chain, block 9,728,476)
+- Market cap: 21,036.71 τ ≈ $3,098,632 (TAO/USD 147.2966) · symbol ა
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 3 active miners · 3 validators (chain, Dec 2026)
+- Live — kings crowned across three competitions (site)
+- Winners mirrored to Hugging Face (site)
 
+## Identity evidence (2026-12-15)
+- Category: training (Small open models — compression-adjacent).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/DendriteLabs/ingot
 - Website: https://theingot.ai
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-97); density 280 px (band), facts verified against chain.
+- Confidence: **high**.

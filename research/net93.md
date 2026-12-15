@@ -1,34 +1,37 @@
 # Subnet 93: Bitcast
 
 ## One-liner
-Owner describes it as: The Decentralized Creators Economy [1]
+The Decentralized Creators Economy
+
 ## Product / service
-> **Owner-published live identity description:** The Decentralized Creators Economy [1]
+Creators get paid to make content for tech brands. Attention is verified — watch time and engagement, not just views.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Creator matching — YouTube and X creators paired with brands
+- Verified attention — payouts follow real watch time and engagement
+- Live stats — public dashboards for every campaign
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Bitcast price 0.01288758 TAO/ᚃ; market cap ≈61,082.77 TAO (≈$9,080,351, using TAO/USD $148.6565); pool reserves 20,967.60 TAO + 1,626,962.14 α; 24h volume 567.12 TAO; emission share 1.3702% (≈49.327 TAO/day). [1][2]
+- Status: **active** · registered 2025-04-17 (block 5,370,681)
+- Emission share: 1.45% · miners 4 / validators 10 (chain, block 9,728,476)
+- Market cap: 61,806.10 τ ≈ $9,103,819 (TAO/USD 147.2966) · symbol ᚃ
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 4 active miners · 10 validators (chain, Dec 2026)
+- Operating since 2024 — Bitcast Labs Ltd (site)
+- Named public team of five (site)
 
+## Identity evidence (2026-12-15)
+- Category: education-social (Creators paid to make content for tech brands; attention verified (site, Dec 2026)).
+- Logo: Logo from chain-pointed brand repo (bitcast-network/brand-assets, multi_logo.png) — verified rendering.
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/bitcast-network/bitcast
-- Website: https://stats.bitcast.network/
+- Website: https://bitcast.network
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-93); density 280 px (band), facts verified against chain.
+- Confidence: **high**.

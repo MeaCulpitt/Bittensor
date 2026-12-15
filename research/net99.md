@@ -1,34 +1,36 @@
 # Subnet 99: Axonry
 
 ## One-liner
-Owner describes it as: New Paradigm of decentralized training [1]
+New Paradigm of decentralized training
+
 ## Product / service
-> **Owner-published live identity description:** New Paradigm of decentralized training [1]
+Teach a model new behaviour by editing it directly. Small patches to its weights — new behaviour without full retraining.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Objective in — describe the behaviour you want
+- Patches out — small, local weight edits
+- Champion checks — every edit re-validated on benchmarks and regressions
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Axonry price 0.00909876 TAO/გ; market cap ≈3,169.30 TAO (≈$471,138, using TAO/USD $148.6565); pool reserves 1,315.72 TAO + 144,604.91 α; 24h volume 58.59 TAO; emission share 0.8616% (≈31.016 TAO/day). [1][2]
+- Status: **immune** · registered 2026-11-06 (block 9,447,220)
+- Emission share: 0.869% · miners 1 / validators 5 (chain, block 9,728,476)
+- Market cap: 3,115.91 τ ≈ $458,962 (TAO/USD 147.2966) · symbol გ
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Immune status · 1 active miner (chain, Dec 2026)
+- Open repo with setup docs (repo)
+- Every edit validated against the current champion (site)
 
+## Identity evidence (2026-12-15)
+- Category: training (Decentralized training).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/AxOrganization/axonry
-- Website: https://axonry.ai/
+- Website: https://axonry.ai
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-99); density 280 px (band), facts verified against chain.
+- Confidence: **high**.

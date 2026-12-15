@@ -1,34 +1,36 @@
 # Subnet 95: Actual
 
 ## One-liner
-Owner describes it as: Heterogeneous inference network by Actual Computer Inc. [1]
+Heterogeneous inference network by Actual Computer Inc.
+
 ## Product / service
-> **Owner-published live identity description:** Heterogeneous inference network by Actual Computer Inc. [1]
+Run open models on your own hardware — Mac, Linux, Windows. One private API with a confidential relay; free to 100M tokens a day.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Own hardware — NVIDIA, Apple or AMD machines you already run
+- Private API — one endpoint, confidential relay, free tier
+- Team hardware — managed setup service for teams
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Actual price 0.01496010 TAO/ᚅ; market cap ≈43,672.14 TAO (≈$6,492,147, using TAO/USD $148.6565); pool reserves 16,249.48 TAO + 1,086,188.15 α; 24h volume 217.49 TAO; emission share 0.0000% (≈0.000 TAO/day). [1][2]
+- Status: **active** · registered 2025-04-22 (block 5,403,674)
+- Emission share: 0% · miners 1 / validators 13 (chain, block 9,728,476)
+- Market cap: 38,682.37 τ ≈ $5,697,776 (TAO/USD 147.2966) · symbol ᚅ
+- Card mcap convention: chain market_cap × 147.2966 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 1 active miner · 13 validators (chain, Dec 2026)
+- actual.inc live — free relay tier to 100M tokens/day (site)
+- Backed by Actual Computer Inc (chain)
 
+## Identity evidence (2026-12-15)
+- Category: compute-infra (Decentralized inference network: miners run machines, validators score latency/hardware/geo (SubnetEdge); consumers buy inference via api.actual.inc. Grouped with compute-networks per user decision 14 Dec.).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/actual-computer/actual-subnet-95
 - Website: https://actual.inc
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,728,476, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-95); density 280 px (band), facts verified against chain.
+- Confidence: **high**.

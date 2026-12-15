@@ -68,3 +68,15 @@ netuids are documented here instead. Chain data as of block 9,726,563 (2026-12-1
 - Chain description is a vague owner description with no product mechanics.
 - Registered 2025-03-05. Market cap small; 0% emission.
 - **Deferred:** zero verifiable product evidence (same class as SN16/SN33/SN59).
+
+---
+*Batch 91–110 additions (chain data block 9,728,476, 2026-12-15).*
+
+## SN109 — name "Unknown"
+- Chain record carries zero identity: name "Unknown", no description, no GitHub repo, no subnet
+  URL, no logo, no Twitter. Symbol ՞. Registered 2026-11-18 (block 9,535,926).
+- 1 miner / 3 validators, **immune**, 0% emission share.
+- Market cap 135.00 τ ≈ $19,886 (TAO/USD 147.2966).
+- Third-party lead (taoscale.com guide) names SN109 "Academia" — unverified; that site never
+  mentions Bittensor and the chain record confirms nothing. Lead noted, not used.
+- **Deferred:** zero verifiable identity — nothing cardable (same class as SN16/SN33/SN59).
