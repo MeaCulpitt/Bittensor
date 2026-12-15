@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Bittensor works</title><style>
+:root{
+  --bg:#0b0e13; --surface:#12161d; --surface2:#171c25; --border:#232a35;
+  --ink:#e6e9ee; --muted:#8b94a3; --accent:#e8b339; --accent-dim:#8a6a1f;
+  --good:#5fbf7f; --bad:#d9705f; --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+  --sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+     font-size:15px;line-height:1.55}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{border-bottom:1px solid var(--border);padding:14px 24px;display:flex;
+     align-items:baseline;gap:22px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);z-index:5}
+header.site .brand{font-weight:700;letter-spacing:.02em;font-size:16px;color:var(--ink)}
+header.site .brand span{color:var(--accent)}
+nav a{color:var(--muted);margin-right:16px;font-size:14px}
+nav a:hover,nav a[aria-current]{color:var(--ink);text-decoration:none}
+.badge{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--muted);
+     border:1px solid var(--border);border-radius:4px;padding:3px 8px}
+main{max-width:1180px;margin:0 auto;padding:28px 24px 64px}
+h1{font-size:26px;letter-spacing:-.01em;margin:0 0 6px}
+h2{font-size:19px;margin:38px 0 10px;letter-spacing:-.01em}
+h2 .no{color:var(--accent);font-family:var(--mono);font-size:14px;margin-right:8px}
+h3{font-size:15px;margin:22px 0 6px}
+p{margin:8px 0;max-width:74ch}
+.lede{color:var(--muted);max-width:74ch}
+footer.site{border-top:1px solid var(--border);color:var(--muted);font-size:12px;
+     padding:18px 24px;max-width:1180px;margin:0 auto}
+.statstrip{display:flex;gap:0;border:1px solid var(--border);border-radius:6px;
+     overflow:hidden;margin:20px 0;flex-wrap:wrap}
+.statstrip .cell{padding:12px 18px;border-right:1px solid var(--border);flex:1;min-width:150px}
+.statstrip .cell:last-child{border-right:none}
+.statstrip .k{font-family:var(--mono);font-size:20px;color:var(--ink)}
+.statstrip .l{font-size:12px;color:var(--muted);margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);
+   text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th.l,td.l{text-align:left}
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{color:var(--ink)}
+th .arrow{color:var(--accent)}
+td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:right;
+   font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+td.l{font-family:var(--sans);font-size:13px}
+td .sym{color:var(--muted);margin-left:4px}
+td .desc{color:var(--muted);max-width:340px;overflow:hidden;text-overflow:ellipsis;
+   display:block;font-family:var(--sans);font-size:12px}
+tr:hover td{background:var(--surface)}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;color:var(--muted);
+   border:1px solid var(--border);border-radius:3px;padding:1px 6px;white-space:nowrap}
+.tag.root{color:var(--accent);border-color:var(--accent-dim)}
+.controls{display:flex;gap:12px;align-items:center;margin:16px 0;flex-wrap:wrap}
+.controls input,.controls select{background:var(--surface);color:var(--ink);
+   border:1px solid var(--border);border-radius:5px;padding:7px 10px;font-size:13px;
+   font-family:var(--sans)}
+.controls input{width:240px}
+.controls .count{color:var(--muted);font-size:12px;font-family:var(--mono);margin-left:auto}
+.groupcard{border:1px solid var(--border);border-radius:8px;background:var(--surface);
+   margin:18px 0;overflow:hidden}
+.groupcard .ghead{padding:14px 18px;border-bottom:1px solid var(--border)}
+.groupcard .gname{font-weight:700;font-size:16px}
+.groupcard .gnote{color:var(--muted);font-size:13px;margin-top:6px;max-width:88ch}
+.groupcard table{margin:0}
+.groupcard td,.groupcard th{padding-left:18px;padding-right:18px}
+.flow{list-style:none;counter-reset:f;padding:0;margin:14px 0;max-width:74ch}
+.flow li{counter-increment:f;position:relative;padding:10px 0 10px 44px;
+   border-bottom:1px dashed var(--border)}
+.flow li::before{content:counter(f);position:absolute;left:0;top:10px;width:26px;height:26px;
+   border:1px solid var(--accent-dim);border-radius:50%;color:var(--accent);
+   font-family:var(--mono);font-size:13px;display:flex;align-items:center;justify-content:center}
+.flow b{color:var(--ink)}
+.callout{border:1px solid var(--accent-dim);border-left:3px solid var(--accent);
+   border-radius:6px;padding:12px 16px;margin:16px 0;background:var(--surface);max-width:74ch}
+.callout .t{font-family:var(--mono);font-size:11px;text-transform:uppercase;
+   letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+dl.gloss{columns:2;column-gap:36px;margin:12px 0}
+dl.gloss dt{font-weight:700;margin-top:10px;font-size:13.5px}
+dl.gloss dd{margin:2px 0 0;color:var(--muted);font-size:13px;break-inside:avoid}
+@media (max-width:760px){dl.gloss{columns:1}.controls input{width:100%}
+  td .desc{max-width:160px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header class="site">
+  <div class="brand">Bittensor <span>Subnet Census</span></div>
+  <nav><a href="index.html">Home</a><a href="how-it-works.html" aria-current=page>How it works</a><a href="subnets.html">Subnets</a><a href="groups.html">Comparison groups</a></nav>
+  <div class="badge">chain snapshot 2026-12-14 · block 9,718,165</div>
+</header>
+<main>
+<h1>How Bittensor works</h1>
+<p class="lede">The machine in plain language — who provides, who pays, what's sold, and how
+the numbers on this site are produced. Mechanics below are from the official Bittensor
+documentation; live values come from the chain snapshot linked in the footer.</p>
+<h2 id="s1"><span class="no">01</span>The one-paragraph version</h2>
+<p>Bittensor is a blockchain (the <b>subtensor</b> chain, one block every ~12 seconds) that
+coordinates and pays for useful work done off-chain. Each <b>subnet</b> is an independent
+incentive market: an owner defines what miners must produce and how validators score it, and
+the chain mints <b>TAO</b> and pays participants in proportion to measured value. Every subnet
+has its own token (<b>alpha</b>) traded against TAO in a protocol-owned pool.</p>
+<ul class="flow">
+<li><b>Owners</b> register a subnet and define its mechanism — the commodity it sells and the scoring rule.</li>
+<li><b>Miners</b> produce the commodity: inference, GPU hours, predictions, data, compression…</li>
+<li><b>Validators</b> score miners on chain and set the weights that decide who gets paid.</li>
+<li><b>Stakers</b> back validators with TAO and earn a share of their emissions.</li>
+<li><b>Consumers</b> sit outside the chain and buy the subnet's service — their payments are the subnet's real revenue, when it has any.</li>
+</ul><h2 id="s2"><span class="no">02</span>TAO: supply, halvings, recycling</h2>
+<p>TAO has a hard cap of <b>21 million</b>. Base emission was 1 TAO per block, halving at
+total-issuance thresholds (10.5M, 15.75M, …) rather than block counts. The <b>first halving
+hit in December 2025</b>, so the network now emits 0.5 TAO per block — about
+<b>3,600 TAO per day</b> across all subnets combined. Every subnet's alpha token has its own
+21M cap and the same halving curve, starting from that subnet's launch.</p>
+<p>Part of the TAO spent on the network (registration burns, fees) is <b>recycled</b>: subtracted
+from issuance and re-emitted later, which pushes halvings out. Truly burned tokens stay counted
+in issuance forever.</p><h2 id="s3"><span class="no">03</span>Subnets are markets, not apps</h2>
+<p>A subnet is a netuid plus an owner plus a mechanism. Owners hold neuron slots
+(default cap 256, never below 64); registering on a full subnet <b>evicts the lowest-ranked
+non-immune neuron</b>, and new neurons get an immunity period before they can be pruned.
+Creating a subnet costs TAO that <b>doubles with each registration</b> and decays back over
+about two weeks; the entire payment is injected into the new subnet's pool as its starting
+liquidity. A subnet must then be explicitly activated before it earns anything.</p><h2 id="s4"><span class="no">04</span>The money flow: two stages</h2>
+<ol class="flow">
+<li><b>Per block — chain to subnet.</b> Minted TAO is split across subnets by each subnet's
+price-EMA demand share, filtered through an <b>emission gate</b> that shrinks weak-demand
+shares. The subnet's TAO enters its pool as liquidity, with a matching amount of alpha
+injected price-neutrally. Young subnets' EMAs start near zero — this blunts launch pumps.</li>
+<li><b>Per tempo — subnet to participants.</b> Each subnet runs an epoch (default
+<b>tempo = 360 blocks ≈ 72 minutes</b>, owner-settable). At the epoch boundary, Yuma Consensus
+turns validator weights into shares, and the subnet's accumulated alpha is split by the
+owner-set emission vector — default <b>18% owner / 41% miners / 41% validators+stakers</b>
+(miner slot ≥ 33%, validator ≤ 50%). Payout lands on whoever holds the neuron at epoch end.</li>
+</ol>
+<p>The root network (netuid 0) has no miners and no alpha: root TAO stake counts toward every
+validator's weight network-wide and earns a baseline dividend taken off the top of each
+subnet's validator slot.</p><h2 id="s5"><span class="no">05</span>Yuma Consensus, in plain English</h2>
+<p>Validators holding permits (they must have enough stake behind them — top-K by stake
+weight, default 128) publish weights over miners each epoch. Per-miner consensus is the
+<b>stake-weighted median</b> of those weights, and any weight above consensus is
+<b>clipped down</b> — no single validator can inflate a miner. Ranks are converted into each
+miner's share of the miner slot. Validators who recognized good miners <b>early</b> earn more
+when consensus catches up: bonds are EMA-smoothed and multiplied by incentive to produce
+dividends. Inactive validators (no weight update for 5,000 blocks) are excluded entirely.</p><h2 id="s6"><span class="no">06</span>Pools and the alpha price</h2>
+<p>Each subnet's token trades against TAO in a <b>weighted pool</b> (Balancer-style, weights
+start 50/50). The pool's liquidity is <b>protocol-owned</b> — there are no external LP
+positions unless a subnet enables them. Staking is a swap: staking TAO buys alpha at the pool
+price; the position is alpha-denominated and floats with price, earning the validator's
+staking emissions minus their take. Unstaking swaps back. <b>No unbonding period.</b></p>
+<p>As a subnet matures, protocol pool injections are capped; the un-injectable TAO is swapped
+for alpha <b>on the subnet's own pool</b> — a chain-driven buyback that accumulates
+protocol-owned alpha.</p>
+<div class="callout"><div class="t">The reflexive loop — the two numbers that matter</div>
+Price (EMA) → emission share → TAO and alpha flow into the pool → deeper pool and buybacks →
+price. This is why <b>emission share</b> and <b>alpha price</b> are the headline figures on
+every page of this site.</div><h2 id="s7"><span class="no">07</span>Miner registration economics</h2>
+<p>Subnets charge a single floating registration price: it <b>decays with a 360-block
+half-life</b>, <b>bumps ×1.26 with every registration</b>, and is clamped between a minimum
+burn and a maximum burn set by the owner. The burned share is swapped into the pool and the
+alpha is <b>removed from supply</b> — a true burn. Owners can lock part of the payment as
+collateral instead, earnable back by mining. The price is the spam throttle: it settles where
+the marginal registrant's expected return meets supply, and an idle subnet rests at its
+minimum.</p><h2 id="s8"><span class="no">08</span>Where a subnet's value comes from</h2>
+<p>Three distinct channels — most subnets mix them, some have only the first:</p>
+<ol class="flow">
+<li><b>Emissions</b> (guaranteed, dilutive): the subnet's share of ~3,600 TAO/day, paid as
+alpha. Value to holders depends on demand absorbing that supply.</li>
+<li><b>Real customer revenue</b> (the differentiator): consumers pay for the service — GPU
+hours, inference, data, signals. Whether that revenue is real, who pays, and what it funds is
+per-subnet research; it is the census's core job.</li>
+<li><b>Protocol mechanics</b>: pool reserves grow with emissions; mature subnets get chain
+buybacks; the owner's default 18% cut depends on the owner — some burn or recycle it.</li>
+</ol><h2 id="s9"><span class="no">09</span>What an investor is actually buying — and the risks</h2>
+<p><b>Alpha exposure</b> — buy and hold the subnet token: a pure price bet on the loop above.
+<b>Staking</b> — delegate to a validator: earn its emission share minus take, and note that
+stake weight decides validator permits, so staking concentrates influence. <b>Root TAO
+staking</b> — dividends across every subnet at once.</p>
+<p>Risks, stated plainly: <b>pruning</b> (eviction at capacity, EMA-zero emission shares),
+<b>gate shrinkage</b> as demand shifts, <b>owner-set parameters</b> (tempo, splits, validator
+take), <b>halvings</b> on the supply side, miner sell pressure from emissions, pool depth vs
+order size, and the gap between owner claims and verified usage.</p><h2 id="s10"><span class="no">10</span>Glossary</h2>
+<dl class="gloss">
+<dt>netuid</dt><dd>A subnet's on-chain ID (0 = root network).</dd>
+<dt>TAO</dt><dd>The root chain's native token; 21M cap, halvings at issuance thresholds.</dd>
+<dt>alpha</dt><dd>A subnet's own token, paired with TAO in a protocol-owned pool.</dd>
+<dt>owner</dt><dd>The coldkey that registered a subnet; defines its mechanism and parameters.</dd>
+<dt>miner / validator / staker</dt><dd>Produce the commodity / score miners / back validators with TAO.</dd>
+<dt>coldkey / hotkey</dt><dd>Key that owns funds / key that operates on subnets.</dd>
+<dt>tempo / epoch</dt><dd>Blocks between payout distributions (default 360 ≈ 72 min).</dd>
+<dt>Yuma Consensus</dt><dd>The stake-weighted median weighting that turns validator scores into pay.</dd>
+<dt>emission share / gate</dt><dd>A subnet's cut of network emissions, filtered by a sigmoid on demand.</dd>
+<dt>take</dt><dd>The share a validator keeps from staker dividends.</dd>
+<dt>bonds</dt><dd>EMA-smoothed credit for validators who score good miners early.</dd>
+<dt>pruning / immunity</dt><dd>Eviction of low-ranked neurons / grace period protecting new ones.</dd>
+<dt>recycling vs burning</dt><dd>Spent TAO re-emitted later vs removed from issuance counting.</dd>
+<dt>buyback</dt><dd>Chain swapping a mature subnet's surplus TAO into its own alpha on its pool.</dd>
+</dl></main>
+<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. · Built from the verified census — see repo for sources and confidence levels.</footer>
+</body></html>

@@ -1,0 +1,959 @@
+{
+  "draft": "2026-12-14",
+  "status": "DRAFT v2 \u2014 user rule (14 Dec): categories are loose descriptive tags only; comparisons limited to obvious direct-competitor groups. Do not force subnets into categories.",
+  "categories": {
+    "compute-infra": "GPU/CPU/cloud marketplaces, tokenized or rented compute, chips, physical infrastructure",
+    "inference": "Model serving, inference marketplaces/gateways, inference optimization & routing",
+    "training": "Training, pretraining, fine-tuning, RL, model compression & dataset improvement",
+    "agents-apps": "AI agents and consumer/enterprise apps (coding, sales, companions, research agents)",
+    "data-retrieval": "Data collection, search, RAG/memory, tagging & structured data",
+    "finance": "Trading, forecasting, prediction, market intelligence, DeFi/liquidity",
+    "science": "Scientific research: weather, math, drug discovery, genomics, simulation",
+    "security-verification": "Cybersecurity, AI detection, attestation/TEE, verified execution",
+    "media-gen": "Generative media: video, audio, 3D, CAD, creator content",
+    "robotics": "Robotics & physical AI (models, datasets, challenges)",
+    "internet-infra": "Decentralized internet: privacy, comms, bandwidth, browsers",
+    "education-social": "Education, social, media/PR",
+    "general-ai": "Foundation/general intelligence research, alignment, NLP, evaluation, solvers",
+    "unclassified": "Not enough verified information \u2014 needs research pass"
+  },
+  "assignments": [
+    {
+      "netuid": 0,
+      "category": "root",
+      "confidence": "-",
+      "note": "Root network \u2014 excluded from categories"
+    },
+    {
+      "netuid": 1,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "Competition/marketplace for algorithmic problem-solving; 'general intelligence platform'"
+    },
+    {
+      "netuid": 2,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "Vague description ('Distributed Accelerated Neural intelligence')"
+    },
+    {
+      "netuid": 3,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "'Coordinated Learning' \u2014 vague"
+    },
+    {
+      "netuid": 4,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Incentivized compute marketplace (TVM)"
+    },
+    {
+      "netuid": 5,
+      "category": "training",
+      "confidence": "mod",
+      "note": "RLVR: miners solve SWE tasks as verifiable-reward environments"
+    },
+    {
+      "netuid": 6,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Forecasting protocol \u2014 forecasting/prediction is finance per user rule (14 Dec), not science"
+    },
+    {
+      "netuid": 7,
+      "category": "finance",
+      "confidence": "high",
+      "note": "AI trading intelligence"
+    },
+    {
+      "netuid": 8,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Liquidity & execution engine"
+    },
+    {
+      "netuid": 9,
+      "category": "training",
+      "confidence": "high",
+      "note": "'Liquid training'"
+    },
+    {
+      "netuid": 10,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Intelligence layer for AI inference"
+    },
+    {
+      "netuid": 11,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Agentic RL as a Service"
+    },
+    {
+      "netuid": 12,
+      "category": "compute-infra",
+      "confidence": "mod",
+      "note": "Dual mechanism: ComputeHorde (validation compute) + FactoryHorde (AI software factories)"
+    },
+    {
+      "netuid": 13,
+      "category": "data-retrieval",
+      "confidence": "high",
+      "note": "Social media scraping"
+    },
+    {
+      "netuid": 14,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Kernel competition for inference speed"
+    },
+    {
+      "netuid": 15,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "AI commerce agents"
+    },
+    {
+      "netuid": 16,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 17,
+      "category": "media-gen",
+      "confidence": "high",
+      "note": "3D content generation"
+    },
+    {
+      "netuid": 18,
+      "category": "science",
+      "confidence": "high",
+      "note": "Weather forecasting"
+    },
+    {
+      "netuid": 19,
+      "category": "compute-infra",
+      "confidence": "low",
+      "note": "'Self-optimizing infrastructure' \u2014 vague"
+    },
+    {
+      "netuid": 20,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "Video understanding models \u2014 media-adjacent"
+    },
+    {
+      "netuid": 21,
+      "category": "finance",
+      "confidence": "mod",
+      "note": "Ad-impact prediction"
+    },
+    {
+      "netuid": 22,
+      "category": "data-retrieval",
+      "confidence": "high",
+      "note": "Decentralized search"
+    },
+    {
+      "netuid": 23,
+      "category": "general-ai",
+      "confidence": "high",
+      "note": "AI alignment protocol"
+    },
+    {
+      "netuid": 24,
+      "category": "compute-infra",
+      "confidence": "low",
+      "note": "'The internet's computer' \u2014 vague"
+    },
+    {
+      "netuid": 25,
+      "category": "internet-infra",
+      "confidence": "high",
+      "note": "Privacy protocol"
+    },
+    {
+      "netuid": 26,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "Personal AI agents with own cloud computer"
+    },
+    {
+      "netuid": 27,
+      "category": "internet-infra",
+      "confidence": "high",
+      "note": "Communication layer"
+    },
+    {
+      "netuid": 28,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Gateway to Claude/GPT/Gemini"
+    },
+    {
+      "netuid": 29,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Inference optimization"
+    },
+    {
+      "netuid": 30,
+      "category": "finance",
+      "confidence": "mod",
+      "note": "Risk intelligence network"
+    },
+    {
+      "netuid": 31,
+      "category": "data-retrieval",
+      "confidence": "high",
+      "note": "RAG & memory API"
+    },
+    {
+      "netuid": 32,
+      "category": "security-verification",
+      "confidence": "mod",
+      "note": "AI text detection"
+    },
+    {
+      "netuid": 33,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 34,
+      "category": "inference",
+      "confidence": "mod",
+      "note": "Fast decision models for inference"
+    },
+    {
+      "netuid": 35,
+      "category": "education-social",
+      "confidence": "high",
+      "note": "Teaching/tutor incentive layer"
+    },
+    {
+      "netuid": 36,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "GPU marketplace with root SSH"
+    },
+    {
+      "netuid": 37,
+      "category": "general-ai",
+      "confidence": "high",
+      "note": "Decentralized AI alignment"
+    },
+    {
+      "netuid": 38,
+      "category": "training",
+      "confidence": "high",
+      "note": "Chronologically consistent LLM training"
+    },
+    {
+      "netuid": 39,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Hyperliquid trading"
+    },
+    {
+      "netuid": 40,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Model compression to GGUF for phones"
+    },
+    {
+      "netuid": 41,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Prediction market research"
+    },
+    {
+      "netuid": 42,
+      "category": "media-gen",
+      "confidence": "mod",
+      "note": "Text-to-CAD functional design"
+    },
+    {
+      "netuid": 43,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 44,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "'Making every camera intelligent' \u2014 CV, vague"
+    },
+    {
+      "netuid": 45,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Real-time market intelligence"
+    },
+    {
+      "netuid": 46,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Fast uncensored inference"
+    },
+    {
+      "netuid": 47,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 48,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Quantum computing"
+    },
+    {
+      "netuid": 49,
+      "category": "robotics",
+      "confidence": "high",
+      "note": "Simulation-first robotics"
+    },
+    {
+      "netuid": 50,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Financial market predictive intelligence"
+    },
+    {
+      "netuid": 51,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Agent-first GPU cloud"
+    },
+    {
+      "netuid": 52,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 53,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Verified inference for frontier OPEN models on consumer GPUs (hanlinai/engy); added to llm-inference-serving group"
+    },
+    {
+      "netuid": 54,
+      "category": "security-verification",
+      "confidence": "mod",
+      "note": "Humanhood/presence detection"
+    },
+    {
+      "netuid": 55,
+      "category": "science",
+      "confidence": "high",
+      "note": "Synthetic genomics"
+    },
+    {
+      "netuid": 56,
+      "category": "training",
+      "confidence": "mod",
+      "note": "AutoML platform"
+    },
+    {
+      "netuid": 57,
+      "category": "agents-apps",
+      "confidence": "low",
+      "note": "'Utopian Republic State of AI agents' \u2014 vague"
+    },
+    {
+      "netuid": 58,
+      "category": "robotics",
+      "confidence": "high",
+      "note": "Adaptive robot intelligence"
+    },
+    {
+      "netuid": 59,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 60,
+      "category": "security-verification",
+      "confidence": "high",
+      "note": "Exploit finding in codebases"
+    },
+    {
+      "netuid": 61,
+      "category": "security-verification",
+      "confidence": "high",
+      "note": "Cybersecurity competitions"
+    },
+    {
+      "netuid": 62,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "Software engineering agents"
+    },
+    {
+      "netuid": 63,
+      "category": "unclassified",
+      "confidence": "low",
+      "note": "'Breaking today to build tomorrow' \u2014 vague"
+    },
+    {
+      "netuid": 64,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Serverless AI compute + confidential compute (Rayon Labs): inference API, container/VM deployment, TEE enclaves (Intel TDX/AMD SEV-SNP), encrypted inference; straddles security-verification; partners incl. SayGM, bitts"
+    },
+    {
+      "netuid": 65,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Model compression & optimization"
+    },
+    {
+      "netuid": 66,
+      "category": "science",
+      "confidence": "high",
+      "note": "Mathematical conjectures"
+    },
+    {
+      "netuid": 67,
+      "category": "agents-apps",
+      "confidence": "mod",
+      "note": "Deep research swarm \u2014 data-adjacent"
+    },
+    {
+      "netuid": 68,
+      "category": "science",
+      "confidence": "high",
+      "note": "Drug discovery"
+    },
+    {
+      "netuid": 69,
+      "category": "education-social",
+      "confidence": "mod",
+      "note": "Mainstream media via PR firms"
+    },
+    {
+      "netuid": 70,
+      "category": "inference",
+      "confidence": "mod",
+      "note": "LLM router competition"
+    },
+    {
+      "netuid": 71,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "AI for sales teams"
+    },
+    {
+      "netuid": 72,
+      "category": "agents-apps",
+      "confidence": "mod",
+      "note": "Collaborative development \u2014 vague"
+    },
+    {
+      "netuid": 73,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "Evaluating visual AI \u2014 verification-adjacent"
+    },
+    {
+      "netuid": 74,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "Autonomous software development"
+    },
+    {
+      "netuid": 75,
+      "category": "compute-infra",
+      "confidence": "mod",
+      "note": "Blockchain-backed cloud: storage/VMs/apps"
+    },
+    {
+      "netuid": 76,
+      "category": "agents-apps",
+      "confidence": "mod",
+      "note": "Outcomes API for coding work"
+    },
+    {
+      "netuid": 77,
+      "category": "finance",
+      "confidence": "high",
+      "note": "External-chain liquidity provision"
+    },
+    {
+      "netuid": 78,
+      "category": "security-verification",
+      "confidence": "high",
+      "note": "TEE-attested MCP servers"
+    },
+    {
+      "netuid": 79,
+      "category": "finance",
+      "confidence": "high",
+      "note": "dTAO exchange"
+    },
+    {
+      "netuid": 80,
+      "category": "robotics",
+      "confidence": "high",
+      "note": "Robotics models + egocentric data"
+    },
+    {
+      "netuid": 81,
+      "category": "training",
+      "confidence": "mod",
+      "note": "'The RL layer of Bittensor' \u2014 vague"
+    },
+    {
+      "netuid": 82,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 83,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "Maximum clique solver \u2014 optimization"
+    },
+    {
+      "netuid": 84,
+      "category": "media-gen",
+      "confidence": "high",
+      "note": "Audio AI: speech, music"
+    },
+    {
+      "netuid": 85,
+      "category": "media-gen",
+      "confidence": "high",
+      "note": "Video processing"
+    },
+    {
+      "netuid": 86,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "Listed for sale on-chain"
+    },
+    {
+      "netuid": 87,
+      "category": "security-verification",
+      "confidence": "mod",
+      "note": "Verified agentic execution / Proof of Assurance"
+    },
+    {
+      "netuid": 88,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Decentralized AUM"
+    },
+    {
+      "netuid": 89,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Trading signals"
+    },
+    {
+      "netuid": 90,
+      "category": "security-verification",
+      "confidence": "mod",
+      "note": "Confidential computing TEE K8s"
+    },
+    {
+      "netuid": 91,
+      "category": "general-ai",
+      "confidence": "low",
+      "note": "Time-series foundation models \u2014 finance-adjacent"
+    },
+    {
+      "netuid": 92,
+      "category": "inference",
+      "confidence": "mod",
+      "note": "Verified decision-model inference"
+    },
+    {
+      "netuid": 93,
+      "category": "media-gen",
+      "confidence": "mod",
+      "note": "Creators economy \u2014 social-adjacent"
+    },
+    {
+      "netuid": 94,
+      "category": "compute-infra",
+      "confidence": "mod",
+      "note": "CPU sandboxes for RL \u2014 training-adjacent"
+    },
+    {
+      "netuid": 95,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Decentralized inference network: miners run machines, validators score latency/hardware/geo (SubnetEdge); consumers buy inference via api.actual.inc. Grouped with compute-networks per user decision 14 Dec."
+    },
+    {
+      "netuid": 96,
+      "category": "security-verification",
+      "confidence": "mod",
+      "note": "Verified AI inference & training"
+    },
+    {
+      "netuid": 97,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Small open models \u2014 compression-adjacent"
+    },
+    {
+      "netuid": 98,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "AI companions"
+    },
+    {
+      "netuid": 99,
+      "category": "training",
+      "confidence": "high",
+      "note": "Decentralized training"
+    },
+    {
+      "netuid": 100,
+      "category": "general-ai",
+      "confidence": "high",
+      "note": "Open frontier AI / autonomous research"
+    },
+    {
+      "netuid": 101,
+      "category": "data-retrieval",
+      "confidence": "mod",
+      "note": "Social post tagging \u2014 data-labeling"
+    },
+    {
+      "netuid": 102,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Expert modules aggregated into systems"
+    },
+    {
+      "netuid": 103,
+      "category": "inference",
+      "confidence": "high",
+      "note": "Inference marketplace"
+    },
+    {
+      "netuid": 104,
+      "category": "finance",
+      "confidence": "mod",
+      "note": "Predictive intelligence for Bittensor"
+    },
+    {
+      "netuid": 105,
+      "category": "internet-infra",
+      "confidence": "high",
+      "note": "Decentralized bandwidth"
+    },
+    {
+      "netuid": 106,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Tokenized AI compute"
+    },
+    {
+      "netuid": 107,
+      "category": "science",
+      "confidence": "high",
+      "note": "Genomics foundation layer"
+    },
+    {
+      "netuid": 108,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Decentralized chip design"
+    },
+    {
+      "netuid": 109,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 110,
+      "category": "compute-infra",
+      "confidence": "mod",
+      "note": "Inference hardware, green energy"
+    },
+    {
+      "netuid": 111,
+      "category": "data-retrieval",
+      "confidence": "mod",
+      "note": "Scientific literature claim-evidence graph \u2014 science-adjacent"
+    },
+    {
+      "netuid": 112,
+      "category": "robotics",
+      "confidence": "high",
+      "note": "Open source robotics"
+    },
+    {
+      "netuid": 113,
+      "category": "internet-infra",
+      "confidence": "mod",
+      "note": "Browser for AI agents \u2014 agents-adjacent"
+    },
+    {
+      "netuid": 114,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "bitts personal AI agent team (researched 14 Dec)"
+    },
+    {
+      "netuid": 115,
+      "category": "media-gen",
+      "confidence": "high",
+      "note": "AIGC harness for creators"
+    },
+    {
+      "netuid": 116,
+      "category": "science",
+      "confidence": "high",
+      "note": "ML for engineering simulations"
+    },
+    {
+      "netuid": 117,
+      "category": "media-gen",
+      "confidence": "high",
+      "note": "Frame-level video craft"
+    },
+    {
+      "netuid": 118,
+      "category": "agents-apps",
+      "confidence": "high",
+      "note": "One agent that runs everything"
+    },
+    {
+      "netuid": 119,
+      "category": "training",
+      "confidence": "high",
+      "note": "Traceable training-data improvements"
+    },
+    {
+      "netuid": 120,
+      "category": "unclassified",
+      "confidence": "low",
+      "note": "'Reason Mining' \u2014 vague"
+    },
+    {
+      "netuid": 121,
+      "category": "agents-apps",
+      "confidence": "mod",
+      "note": "Enterprise AI solutions platform"
+    },
+    {
+      "netuid": 122,
+      "category": "unclassified",
+      "confidence": "low",
+      "note": "'Democratizing Bittensor Mining' \u2014 meta/tooling"
+    },
+    {
+      "netuid": 123,
+      "category": "finance",
+      "confidence": "high",
+      "note": "Prediction/signals subnet: encrypted prediction payloads for price direction, volatility, quantile paths, range breakouts, funding ranking (bittensor.ai, 14 Dec)"
+    },
+    {
+      "netuid": 124,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 125,
+      "category": "training",
+      "confidence": "high",
+      "note": "Pretraining algorithm improvement"
+    },
+    {
+      "netuid": 126,
+      "category": "media-gen",
+      "confidence": "high",
+      "note": "Generative video platform"
+    },
+    {
+      "netuid": 127,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Small decision models \u2014 inference-adjacent"
+    },
+    {
+      "netuid": 128,
+      "category": "compute-infra",
+      "confidence": "low",
+      "note": "'Cloud & Blockchain' \u2014 vague"
+    },
+    {
+      "netuid": 129,
+      "category": "training",
+      "confidence": "mod",
+      "note": "Task-specific fine-tuned models \u2014 inference-adjacent"
+    },
+    {
+      "netuid": 130,
+      "category": "compute-infra",
+      "confidence": "high",
+      "note": "Dedicated-core CPU servers"
+    },
+    {
+      "netuid": 131,
+      "category": "robotics",
+      "confidence": "high",
+      "note": "Robotics datasets + post-training challenges"
+    },
+    {
+      "netuid": 132,
+      "category": "general-ai",
+      "confidence": "mod",
+      "note": "Uncensored language models"
+    },
+    {
+      "netuid": 133,
+      "category": "general-ai",
+      "confidence": "mod",
+      "note": "Translation with nuance \u2014 NLP app"
+    },
+    {
+      "netuid": 134,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 135,
+      "category": "compute-infra",
+      "confidence": "low",
+      "note": "'Physical layer of Bittensor' \u2014 vague"
+    },
+    {
+      "netuid": 136,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    },
+    {
+      "netuid": 137,
+      "category": "inference",
+      "confidence": "mod",
+      "note": "Draft heads for speculative decoding \u2014 training-adjacent"
+    },
+    {
+      "netuid": 138,
+      "category": "unclassified",
+      "confidence": "-",
+      "note": "No description"
+    }
+  ],
+  "comparison_groups": [
+    {
+      "group": "compute-networks",
+      "members": [
+        4,
+        36,
+        51,
+        95,
+        64
+      ],
+      "note": "Two-sided compute businesses: miners provide capacity, consumers buy service. Targon/Weir/lium rent GPU compute; Actual (SN95) sells inference service from miners' machines (validators score latency/hardware/geo \u2014 SubnetEdge); Chutes (SN64, Rayon Labs) is the broadest: OpenAI-compatible inference API for open models (language/image/audio/video), serverless deployment of arbitrary containerized AI code, and confidential compute \u2014 ChutesVMs (containers/VMs in Intel TDX / AMD SEV-SNP enclaves, attestation, audit records) plus end-to-end encrypted TEE inference (chutes.ai docs, 14 Dec). Partners listed on chutes.ai include SayGM (SN28) and bitts (SN114) \u2014 integration-graph edges for a later site feature."
+    },
+    {
+      "group": "llm-inference-serving",
+      "members": [
+        28,
+        53,
+        46,
+        103
+      ],
+      "note": "Competing routes to LLM inference via Bittensor miners. SayGM (SN28): gateway routing prompts to closed frontier models (Claude/GPT/Gemini). engy (SN53): cryptographically verified inference of frontier OPEN models on consumer GPUs. Instant (SN46): fast uncensored inference. Terza (SN103): inference marketplace. Same customer need, different trust models (routing vs verification). SN10 Pareton still a candidate pending verification. SN95 Actual moved to compute-networks group per user (14 Dec): decentralized inference network, miners scored on latency/hardware/geo."
+    },
+    {
+      "group": "inference-efficiency-research",
+      "members": [
+        14,
+        29,
+        137,
+        65,
+        40
+      ],
+      "note": "Cacheon (kernels), ho\u03c4floa\u03c4 (inference optimization), Prexon (speculative decoding), True Performance (compression), Ralph (GGUF compression) \u2014 competing approaches to cheaper/faster inference."
+    },
+    {
+      "group": "small-efficient-models",
+      "members": [
+        34,
+        127,
+        129
+      ],
+      "note": "Yugos, Zils, Microtensor \u2014 all train small/fast models to replace expensive LLM calls. SN97 Ingot adjacent (vague)."
+    },
+    {
+      "group": "trading-signals",
+      "members": [
+        7,
+        45,
+        50,
+        89,
+        123
+      ],
+      "note": "Tensorader, AlphaRidge, Synth, InfiniteQuant, MANTIS \u2014 trading intelligence/signals for markets."
+    },
+    {
+      "group": "prediction-forecasting",
+      "members": [
+        6,
+        41,
+        104
+      ],
+      "note": "Numinous, Almanac, TAOstatus \u2014 forecasting/prediction protocols (finance per user rule)."
+    },
+    {
+      "group": "generative-video",
+      "members": [
+        85,
+        126,
+        117
+      ],
+      "note": "Vidaio, Attelier, everyframe \u2014 generative video platforms."
+    },
+    {
+      "group": "genomics",
+      "members": [
+        55,
+        107
+      ],
+      "note": "NIOME (synthetic genomics), Minos (genomics foundation layer)."
+    },
+    {
+      "group": "ai-alignment",
+      "members": [
+        23,
+        37
+      ],
+      "note": "Trishool, Aurelius \u2014 both decentralized AI alignment protocols."
+    },
+    {
+      "group": "coding-agents",
+      "members": [
+        62,
+        74,
+        76
+      ],
+      "note": "Ridges, Gittensor, Ormas \u2014 software-engineering agents / coding-work APIs. SN5 Hone adjacent (RLVR training environments)."
+    }
+  ],
+  "deliberately_not_grouped": [
+    "robotics (49,58,80,112,131): different angles (simulation, datasets, open hw) \u2014 not direct competitors",
+    "search/data (13,22,31): no two do the same thing",
+    "security (60,61,78,54,87,90,96): exploit-finding vs red-team comps vs TEE attestation \u2014 different products",
+    "everything in 'unclassified': left as-is"
+  ]
+}

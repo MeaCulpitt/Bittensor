@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bittensor Subnet Census</title><style>
+:root{
+  --bg:#0b0e13; --surface:#12161d; --surface2:#171c25; --border:#232a35;
+  --ink:#e6e9ee; --muted:#8b94a3; --accent:#e8b339; --accent-dim:#8a6a1f;
+  --good:#5fbf7f; --bad:#d9705f; --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+  --sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+     font-size:15px;line-height:1.55}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{border-bottom:1px solid var(--border);padding:14px 24px;display:flex;
+     align-items:baseline;gap:22px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);z-index:5}
+header.site .brand{font-weight:700;letter-spacing:.02em;font-size:16px;color:var(--ink)}
+header.site .brand span{color:var(--accent)}
+nav a{color:var(--muted);margin-right:16px;font-size:14px}
+nav a:hover,nav a[aria-current]{color:var(--ink);text-decoration:none}
+.badge{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--muted);
+     border:1px solid var(--border);border-radius:4px;padding:3px 8px}
+main{max-width:1180px;margin:0 auto;padding:28px 24px 64px}
+h1{font-size:26px;letter-spacing:-.01em;margin:0 0 6px}
+h2{font-size:19px;margin:38px 0 10px;letter-spacing:-.01em}
+h2 .no{color:var(--accent);font-family:var(--mono);font-size:14px;margin-right:8px}
+h3{font-size:15px;margin:22px 0 6px}
+p{margin:8px 0;max-width:74ch}
+.lede{color:var(--muted);max-width:74ch}
+footer.site{border-top:1px solid var(--border);color:var(--muted);font-size:12px;
+     padding:18px 24px;max-width:1180px;margin:0 auto}
+.statstrip{display:flex;gap:0;border:1px solid var(--border);border-radius:6px;
+     overflow:hidden;margin:20px 0;flex-wrap:wrap}
+.statstrip .cell{padding:12px 18px;border-right:1px solid var(--border);flex:1;min-width:150px}
+.statstrip .cell:last-child{border-right:none}
+.statstrip .k{font-family:var(--mono);font-size:20px;color:var(--ink)}
+.statstrip .l{font-size:12px;color:var(--muted);margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);
+   text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th.l,td.l{text-align:left}
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{color:var(--ink)}
+th .arrow{color:var(--accent)}
+td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:right;
+   font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+td.l{font-family:var(--sans);font-size:13px}
+td .sym{color:var(--muted);margin-left:4px}
+td .desc{color:var(--muted);max-width:340px;overflow:hidden;text-overflow:ellipsis;
+   display:block;font-family:var(--sans);font-size:12px}
+tr:hover td{background:var(--surface)}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;color:var(--muted);
+   border:1px solid var(--border);border-radius:3px;padding:1px 6px;white-space:nowrap}
+.tag.root{color:var(--accent);border-color:var(--accent-dim)}
+.controls{display:flex;gap:12px;align-items:center;margin:16px 0;flex-wrap:wrap}
+.controls input,.controls select{background:var(--surface);color:var(--ink);
+   border:1px solid var(--border);border-radius:5px;padding:7px 10px;font-size:13px;
+   font-family:var(--sans)}
+.controls input{width:240px}
+.controls .count{color:var(--muted);font-size:12px;font-family:var(--mono);margin-left:auto}
+.groupcard{border:1px solid var(--border);border-radius:8px;background:var(--surface);
+   margin:18px 0;overflow:hidden}
+.groupcard .ghead{padding:14px 18px;border-bottom:1px solid var(--border)}
+.groupcard .gname{font-weight:700;font-size:16px}
+.groupcard .gnote{color:var(--muted);font-size:13px;margin-top:6px;max-width:88ch}
+.groupcard table{margin:0}
+.groupcard td,.groupcard th{padding-left:18px;padding-right:18px}
+.flow{list-style:none;counter-reset:f;padding:0;margin:14px 0;max-width:74ch}
+.flow li{counter-increment:f;position:relative;padding:10px 0 10px 44px;
+   border-bottom:1px dashed var(--border)}
+.flow li::before{content:counter(f);position:absolute;left:0;top:10px;width:26px;height:26px;
+   border:1px solid var(--accent-dim);border-radius:50%;color:var(--accent);
+   font-family:var(--mono);font-size:13px;display:flex;align-items:center;justify-content:center}
+.flow b{color:var(--ink)}
+.callout{border:1px solid var(--accent-dim);border-left:3px solid var(--accent);
+   border-radius:6px;padding:12px 16px;margin:16px 0;background:var(--surface);max-width:74ch}
+.callout .t{font-family:var(--mono);font-size:11px;text-transform:uppercase;
+   letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+dl.gloss{columns:2;column-gap:36px;margin:12px 0}
+dl.gloss dt{font-weight:700;margin-top:10px;font-size:13.5px}
+dl.gloss dd{margin:2px 0 0;color:var(--muted);font-size:13px;break-inside:avoid}
+@media (max-width:760px){dl.gloss{columns:1}.controls input{width:100%}
+  td .desc{max-width:160px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header class="site">
+  <div class="brand">Bittensor <span>Subnet Census</span></div>
+  <nav><a href="index.html" aria-current=page>Home</a><a href="how-it-works.html">How it works</a><a href="subnets.html">Subnets</a><a href="groups.html">Comparison groups</a></nav>
+  <div class="badge">chain snapshot 2026-12-14 · block 9,718,165</div>
+</header>
+<main>
+<h1>What every Bittensor subnet does, what it costs, and how they compare</h1>
+<p class="lede">A census of all 139 live subnets built from chain data: one verified profile per subnet,
+live prices and emission flows, and honest comparisons — only between subnets that are
+obvious direct competitors.</p>
+<div class="statstrip"><div class="cell"><div class="k">139</div><div class="l">live subnets (netuid 0–138)</div></div><div class="cell"><div class="k">3,600</div><div class="l">TAO emitted per day, network-wide</div></div><div class="cell"><div class="k">$148.6565</div><div class="l">TAO/USD at snapshot</div></div><div class="cell"><div class="k">$1.71B</div><div class="l">combined alpha market cap (est.)</div></div><div class="cell"><div class="k">10</div><div class="l">direct-competitor groups</div></div></div>
+<h2>Start here</h2>
+<p><a href="how-it-works.html">How Bittensor works →</a> — the machine in plain language: who provides,
+who pays, what's sold, and how the numbers on this site are produced.</p>
+<p><a href="subnets.html">Subnet directory →</a> — all 139 subnets with price, market cap, volume,
+emission share and TAO/day. Sortable, filterable by category.</p>
+<p><a href="groups.html">Comparison groups →</a> — the 10 sets of subnets that actually
+compete with each other (compute networks, inference serving, trading signals, …). Everything
+else is described and priced, but never ranked against strangers.</p>
+<div class="callout"><div class="t">Trust model</div>
+Chain data (prices, pools, emissions, neuron counts) comes from the subnet chain itself.
+Product descriptions come from subnet owners and are labeled as claims. Nothing on this
+site launders a guess into a fact — confidence levels live in the repo's profiles.</div>
+</main>
+<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. · Built from the verified census — see repo for sources and confidence levels.</footer>
+</body></html>

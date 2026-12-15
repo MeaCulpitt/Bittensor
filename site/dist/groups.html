@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparison groups</title><style>
+:root{
+  --bg:#0b0e13; --surface:#12161d; --surface2:#171c25; --border:#232a35;
+  --ink:#e6e9ee; --muted:#8b94a3; --accent:#e8b339; --accent-dim:#8a6a1f;
+  --good:#5fbf7f; --bad:#d9705f; --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+  --sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+     font-size:15px;line-height:1.55}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header.site{border-bottom:1px solid var(--border);padding:14px 24px;display:flex;
+     align-items:baseline;gap:22px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);z-index:5}
+header.site .brand{font-weight:700;letter-spacing:.02em;font-size:16px;color:var(--ink)}
+header.site .brand span{color:var(--accent)}
+nav a{color:var(--muted);margin-right:16px;font-size:14px}
+nav a:hover,nav a[aria-current]{color:var(--ink);text-decoration:none}
+.badge{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--muted);
+     border:1px solid var(--border);border-radius:4px;padding:3px 8px}
+main{max-width:1180px;margin:0 auto;padding:28px 24px 64px}
+h1{font-size:26px;letter-spacing:-.01em;margin:0 0 6px}
+h2{font-size:19px;margin:38px 0 10px;letter-spacing:-.01em}
+h2 .no{color:var(--accent);font-family:var(--mono);font-size:14px;margin-right:8px}
+h3{font-size:15px;margin:22px 0 6px}
+p{margin:8px 0;max-width:74ch}
+.lede{color:var(--muted);max-width:74ch}
+footer.site{border-top:1px solid var(--border);color:var(--muted);font-size:12px;
+     padding:18px 24px;max-width:1180px;margin:0 auto}
+.statstrip{display:flex;gap:0;border:1px solid var(--border);border-radius:6px;
+     overflow:hidden;margin:20px 0;flex-wrap:wrap}
+.statstrip .cell{padding:12px 18px;border-right:1px solid var(--border);flex:1;min-width:150px}
+.statstrip .cell:last-child{border-right:none}
+.statstrip .k{font-family:var(--mono);font-size:20px;color:var(--ink)}
+.statstrip .l{font-size:12px;color:var(--muted);margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);
+   text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th.l,td.l{text-align:left}
+th.sortable{cursor:pointer;user-select:none}
+th.sortable:hover{color:var(--ink)}
+th .arrow{color:var(--accent)}
+td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:right;
+   font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+td.l{font-family:var(--sans);font-size:13px}
+td .sym{color:var(--muted);margin-left:4px}
+td .desc{color:var(--muted);max-width:340px;overflow:hidden;text-overflow:ellipsis;
+   display:block;font-family:var(--sans);font-size:12px}
+tr:hover td{background:var(--surface)}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;color:var(--muted);
+   border:1px solid var(--border);border-radius:3px;padding:1px 6px;white-space:nowrap}
+.tag.root{color:var(--accent);border-color:var(--accent-dim)}
+.controls{display:flex;gap:12px;align-items:center;margin:16px 0;flex-wrap:wrap}
+.controls input,.controls select{background:var(--surface);color:var(--ink);
+   border:1px solid var(--border);border-radius:5px;padding:7px 10px;font-size:13px;
+   font-family:var(--sans)}
+.controls input{width:240px}
+.controls .count{color:var(--muted);font-size:12px;font-family:var(--mono);margin-left:auto}
+.groupcard{border:1px solid var(--border);border-radius:8px;background:var(--surface);
+   margin:18px 0;overflow:hidden}
+.groupcard .ghead{padding:14px 18px;border-bottom:1px solid var(--border)}
+.groupcard .gname{font-weight:700;font-size:16px}
+.groupcard .gnote{color:var(--muted);font-size:13px;margin-top:6px;max-width:88ch}
+.groupcard table{margin:0}
+.groupcard td,.groupcard th{padding-left:18px;padding-right:18px}
+.flow{list-style:none;counter-reset:f;padding:0;margin:14px 0;max-width:74ch}
+.flow li{counter-increment:f;position:relative;padding:10px 0 10px 44px;
+   border-bottom:1px dashed var(--border)}
+.flow li::before{content:counter(f);position:absolute;left:0;top:10px;width:26px;height:26px;
+   border:1px solid var(--accent-dim);border-radius:50%;color:var(--accent);
+   font-family:var(--mono);font-size:13px;display:flex;align-items:center;justify-content:center}
+.flow b{color:var(--ink)}
+.callout{border:1px solid var(--accent-dim);border-left:3px solid var(--accent);
+   border-radius:6px;padding:12px 16px;margin:16px 0;background:var(--surface);max-width:74ch}
+.callout .t{font-family:var(--mono);font-size:11px;text-transform:uppercase;
+   letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+dl.gloss{columns:2;column-gap:36px;margin:12px 0}
+dl.gloss dt{font-weight:700;margin-top:10px;font-size:13.5px}
+dl.gloss dd{margin:2px 0 0;color:var(--muted);font-size:13px;break-inside:avoid}
+@media (max-width:760px){dl.gloss{columns:1}.controls input{width:100%}
+  td .desc{max-width:160px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header class="site">
+  <div class="brand">Bittensor <span>Subnet Census</span></div>
+  <nav><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="subnets.html">Subnets</a><a href="groups.html" aria-current=page>Comparison groups</a></nav>
+  <div class="badge">chain snapshot 2026-12-14 · block 9,718,165</div>
+</header>
+<main><h1>Comparison groups</h1><p class="lede">Subnets are only compared with obvious direct competitors — same customer need, same structure. Categories are browsing tags; these groups are the ranking sets. A subnet outside a group is described and priced, but never ranked.</p>
+<div class="groupcard" id="compute-networks">
+ <div class="ghead"><div class="gname">compute-networks</div>
+ <div class="gnote">Two-sided compute businesses: miners provide capacity, consumers buy service. Targon/Weir/lium rent GPU compute; Actual (SN95) sells inference service from miners&#x27; machines (validators score latency/hardware/geo — SubnetEdge); Chutes (SN64, Rayon Labs) is the broadest: OpenAI-compatible inference API for open models (language/image/audio/video), serverless deployment of arbitrary containerized AI code, and confidential compute — ChutesVMs (containers/VMs in Intel TDX / AMD SEV-SNP enclaves, attestation, audit records) plus end-to-end encrypted TEE inference (chutes.ai docs, 14 Dec). Partners listed on chutes.ai include SayGM (SN28) and bitts (SN114) — integration-graph edges for a later site feature.</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>4</td><td class="l"><b>Targon</b> <span class="sym">δ</span></td><td class="l"><span class="tag">compute-infra</span></td><td data-v="0.051110858">0.051111</td><td data-v="47161567">$47.2M</td><td data-v="190.603099396">190.6</td><td data-v="6.026398655748609116302494515">6.0264%</td><td data-v="216.9503208">216.95</td></tr><tr><td>36</td><td class="l"><b>Weir</b> <span class="sym">כ</span></td><td class="l"><span class="tag">compute-infra</span></td><td data-v="0.008094245">0.008094</td><td data-v="558739">$559K</td><td data-v="16.94371714">16.9</td><td data-v="0.7209575023759653373870779090">0.720958%</td><td data-v="25.9544664">25.95</td></tr><tr><td>51</td><td class="l"><b>lium.io</b> <span class="sym">ת</span></td><td class="l"><span class="tag">compute-infra</span></td><td data-v="0.104280305">0.10428</td><td data-v="81456541">$81.5M</td><td data-v="4809.709794446">4,810</td><td data-v="12.32567755024621213496212316">12.3257%</td><td data-v="443.7243288">443.72</td></tr><tr><td>95</td><td class="l"><b>Actual</b> <span class="sym">ᚅ</span></td><td class="l"><span class="tag">compute-infra</span></td><td data-v="0.014960099">0.01496</td><td data-v="6492147">$6.5M</td><td data-v="217.485058734">217.5</td><td data-v="0">0%</td><td data-v="0">0</td></tr><tr><td>64</td><td class="l"><b>Chutes</b> <span class="sym">ش</span></td><td class="l"><span class="tag">compute-infra</span></td><td data-v="0.056780653">0.056781</td><td data-v="56141795">$56.1M</td><td data-v="534.180647892">534.2</td><td data-v="6.691256150158373322489011793">6.6913%</td><td data-v="240.8851872">240.89</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="llm-inference-serving">
+ <div class="ghead"><div class="gname">llm-inference-serving</div>
+ <div class="gnote">Competing routes to LLM inference via Bittensor miners. SayGM (SN28): gateway routing prompts to closed frontier models (Claude/GPT/Gemini). engy (SN53): cryptographically verified inference of frontier OPEN models on consumer GPUs. Instant (SN46): fast uncensored inference. Terza (SN103): inference marketplace. Same customer need, different trust models (routing vs verification). SN10 Pareton still a candidate pending verification. SN95 Actual moved to compute-networks group per user (14 Dec): decentralized inference network, miners scored on latency/hardware/geo.</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>28</td><td class="l"><b>SayGM</b> <span class="sym">ד</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.021051526">0.021052</td><td data-v="16763536">$16.8M</td><td data-v="1674.164337406">1,674</td><td data-v="2.445079147201238902575924166">2.4451%</td><td data-v="88.0228368">88.02</td></tr><tr><td>53</td><td class="l"><b>engy</b> <span class="sym">ب</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.031219301">0.031219</td><td data-v="28492568">$28.5M</td><td data-v="3506.26726277">3,506</td><td data-v="3.686800723525702740649789172">3.6868%</td><td data-v="132.7248072">132.72</td></tr><tr><td>46</td><td class="l"><b>Instant</b> <span class="sym">ץ</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.002132995">0.002133</td><td data-v="1672964">$1.7M</td><td data-v="164.412627189">164.4</td><td data-v="0">0%</td><td data-v="0">0</td></tr><tr><td>103</td><td class="l"><b>Terza Inference</b> <span class="sym">Ա</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.001239799">0.00124</td><td data-v="94604">$95K</td><td data-v="5.343770269">5.3</td><td data-v="0.001499600212943230237938693787">0.0015%</td><td data-v="0.0539856">0.053986</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="inference-efficiency-research">
+ <div class="ghead"><div class="gname">inference-efficiency-research</div>
+ <div class="gnote">Cacheon (kernels), hoτfloaτ (inference optimization), Prexon (speculative decoding), True Performance (compression), Ralph (GGUF compression) — competing approaches to cheaper/faster inference.</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>14</td><td class="l"><b>Cacheon</b> <span class="sym">ㄷ</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.008294825">0.008295</td><td data-v="6617496">$6.6M</td><td data-v="62.073816743">62.1</td><td data-v="0.7409863052200553412478584572">0.740986%</td><td data-v="26.6755032">26.68</td></tr><tr><td>29</td><td class="l"><b>hoτfloaτ</b> <span class="sym">ה</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.001978477">0.001978</td><td data-v="1771672">$1.8M</td><td data-v="0.045207431">0.045207</td><td data-v="0.009396201334260589465003704031">0.009396%</td><td data-v="0.3382632">0.338263</td></tr><tr><td>137</td><td class="l"><b>Prexon AI</b> <span class="sym">Ⰳ</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.004283967">0.004284</td><td data-v="22502">$23K</td><td data-v="0">0</td><td data-v="0">0%</td><td data-v="0">0</td></tr><tr><td>65</td><td class="l"><b>True Performance Network</b> <span class="sym">ص</span></td><td class="l"><span class="tag">training</span></td><td data-v="0.001495635">0.001496</td><td data-v="1182939">$1.2M</td><td data-v="75.732034586">75.7</td><td data-v="0.00004880000692960098400333972847">0.000049%</td><td data-v="0.0017568">0.001757</td></tr><tr><td>40</td><td class="l"><b>Ralph</b> <span class="sym">ן</span></td><td class="l"><span class="tag">training</span></td><td data-v="0.001189506">0.00119</td><td data-v="263680">$264K</td><td data-v="37.294758152">37.3</td><td data-v="0.001282200182072425854284471308">0.001282%</td><td data-v="0.0461592">0.046159</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="small-efficient-models">
+ <div class="ghead"><div class="gname">small-efficient-models</div>
+ <div class="gnote">Yugos, Zils, Microtensor — all train small/fast models to replace expensive LLM calls. SN97 Ingot adjacent (vague).</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>34</td><td class="l"><b>Yugos</b> <span class="sym">י</span></td><td class="l"><span class="tag">inference</span></td><td data-v="0.010851239">0.010851</td><td data-v="9696913">$9.7M</td><td data-v="44.847342563">44.8</td><td data-v="1.119972759036131783130713205">1.1200%</td><td data-v="40.3190136">40.32</td></tr><tr><td>127</td><td class="l"><b>Zils</b> <span class="sym">𑀅</span></td><td class="l"><span class="tag">training</span></td><td data-v="0.001930580">0.001931</td><td data-v="963849">$964K</td><td data-v="2.023249327">2.0</td><td data-v="0.000003200000454400064524809162523">0.000003%</td><td data-v="0.0001152">0.000115</td></tr><tr><td>129</td><td class="l"><b>Microtensor</b> <span class="sym">ඳ</span></td><td class="l"><span class="tag">training</span></td><td data-v="0.005337865">0.005338</td><td data-v="132443">$132K</td><td data-v="35.478905129">35.5</td><td data-v="0.2505322355755774517319981459">0.250532%</td><td data-v="9.0191592">9.02</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="trading-signals">
+ <div class="ghead"><div class="gname">trading-signals</div>
+ <div class="gnote">Tensorader, AlphaRidge, Synth, InfiniteQuant, MANTIS — trading intelligence/signals for markets.</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>7</td><td class="l"><b>Tensorader</b> <span class="sym">η</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.002963200">0.002963</td><td data-v="82886">$83K</td><td data-v="7.939813607">7.9</td><td data-v="0.05377560763613628433135237505">0.053776%</td><td data-v="1.9359216">1.94</td></tr><tr><td>45</td><td class="l"><b>AlphaRidge.ai</b> <span class="sym">פ</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.001652972">0.001653</td><td data-v="1257284">$1.3M</td><td data-v="2.757157442">2.8</td><td data-v="0.001060400150576821381908636231">0.00106%</td><td data-v="0.0381744">0.038174</td></tr><tr><td>50</td><td class="l"><b>Synth</b> <span class="sym">ש</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.005700964">0.005701</td><td data-v="4971065">$5.0M</td><td data-v="1411.661044941">1,412</td><td data-v="0.3366262478009271877316606579">0.336626%</td><td data-v="12.1185432">12.12</td></tr><tr><td>89</td><td class="l"><b>InfiniteQuant</b> <span class="sym">ᛒ</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.002596142">0.002596</td><td data-v="1896081">$1.9M</td><td data-v="82.092559605">82.1</td><td data-v="0.02801500397813056489454021502">0.028015%</td><td data-v="1.00854">1.01</td></tr><tr><td>123</td><td class="l"><b>MANTIS</b> <span class="sym">𑀀</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.001415056">0.001415</td><td data-v="960592">$961K</td><td data-v="92.867718689">92.9</td><td data-v="0.0001234000175228024882379533298">0.000123%</td><td data-v="0.0044424">0.004442</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="prediction-forecasting">
+ <div class="ghead"><div class="gname">prediction-forecasting</div>
+ <div class="gnote">Numinous, Almanac, TAOstatus — forecasting/prediction protocols (finance per user rule).</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>6</td><td class="l"><b>Numinous</b> <span class="sym">ζ</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.001950507">0.001951</td><td data-v="1803996">$1.8M</td><td data-v="59.719384751">59.7</td><td data-v="0.008981001275302181092909715193">0.008981%</td><td data-v="0.323316">0.323316</td></tr><tr><td>41</td><td class="l"><b>Almanac</b> <span class="sym">נ</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.007191759">0.007192</td><td data-v="5666221">$5.7M</td><td data-v="559.30738506">559.3</td><td data-v="0.5791362822373520777039950340">0.579136%</td><td data-v="20.8489032">20.85</td></tr><tr><td>104</td><td class="l"><b>TAOstatus</b> <span class="sym">Բ</span></td><td class="l"><span class="tag">finance</span></td><td data-v="0.004418221">0.004418</td><td data-v="3079907">$3.1M</td><td data-v="1.207686739">1.2</td><td data-v="0.1658466235502205441313172666">0.165847%</td><td data-v="5.9704776">5.97</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="generative-video">
+ <div class="ghead"><div class="gname">generative-video</div>
+ <div class="gnote">Vidaio, Attelier, everyframe — generative video platforms.</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>85</td><td class="l"><b>Vidaio</b> <span class="sym">ᚱ</span></td><td class="l"><span class="tag">media-gen</span></td><td data-v="0.003007391">0.003007</td><td data-v="2409852">$2.4M</td><td data-v="84.845474415">84.8</td><td data-v="0.04552720646486331801059115750">0.045527%</td><td data-v="1.6389792">1.64</td></tr><tr><td>126</td><td class="l"><b>Attelier</b> <span class="sym">𑀃</span></td><td class="l"><span class="tag">media-gen</span></td><td data-v="0.003148555">0.003149</td><td data-v="859358">$859K</td><td data-v="1.232670471">1.2</td><td data-v="2.000000284000040328005726577E-7">0%</td><td data-v="0.0000072">0.000007</td></tr><tr><td>117</td><td class="l"><b>everyframe.studio</b> <span class="sym">Ⲁ</span></td><td class="l"><span class="tag">media-gen</span></td><td data-v="0.004501301">0.004501</td><td data-v="2147521">$2.1M</td><td data-v="578.992170088">579.0</td><td data-v="0.1748338248264031253492437996">0.174834%</td><td data-v="6.2940168">6.29</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="genomics">
+ <div class="ghead"><div class="gname">genomics</div>
+ <div class="gnote">NIOME (synthetic genomics), Minos (genomics foundation layer).</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>55</td><td class="l"><b>NIOME</b> <span class="sym">ث</span></td><td class="l"><span class="tag">science</span></td><td data-v="0.001284507">0.001285</td><td data-v="1102069">$1.1M</td><td data-v="153.738275879">153.7</td><td data-v="0.001726200245120434807101742608">0.001726%</td><td data-v="0.0621432">0.062143</td></tr><tr><td>107</td><td class="l"><b>Minos</b> <span class="sym">ミ</span></td><td class="l"><span class="tag">science</span></td><td data-v="0.019845001">0.019845</td><td data-v="7265222">$7.3M</td><td data-v="251.175532619">251.2</td><td data-v="2.284072124338241656030315156">2.2841%</td><td data-v="82.2265848">82.23</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="ai-alignment">
+ <div class="ghead"><div class="gname">ai-alignment</div>
+ <div class="gnote">Trishool, Aurelius — both decentralized AI alignment protocols.</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>23</td><td class="l"><b>Trishool</b> <span class="sym">ψ</span></td><td class="l"><span class="tag">general-ai</span></td><td data-v="0.004396635">0.004397</td><td data-v="3442151">$3.4M</td><td data-v="202.674613329">202.7</td><td data-v="0.1648420234075673238745599902">0.164842%</td><td data-v="5.934312">5.93</td></tr><tr><td>37</td><td class="l"><b>Aurelius</b> <span class="sym">ל</span></td><td class="l"><span class="tag">general-ai</span></td><td data-v="0.002385308">0.002385</td><td data-v="1830218">$1.8M</td><td data-v="0.494095299">0.494095</td><td data-v="0">0%</td><td data-v="0">0</td></tr></tbody></table></div>
+</div>
+<div class="groupcard" id="coding-agents">
+ <div class="ghead"><div class="gname">coding-agents</div>
+ <div class="gnote">Ridges, Gittensor, Ormas — software-engineering agents / coding-work APIs. SN5 Hone adjacent (RLVR training environments).</div></div>
+ <div style="overflow-x:auto"><table><thead><tr><th class='l'>#</th><th class='l'>Subnet</th><th class='l'>Tag</th><th>Alpha (TAO)</th><th>Mkt cap</th><th>Vol 24h (TAO)</th><th>Emission</th><th>TAO/day</th></tr></thead><tbody><tr><td>62</td><td class="l"><b>Ridges</b> <span class="sym">ز</span></td><td class="l"><span class="tag">agents-apps</span></td><td data-v="0.006413543">0.006414</td><td data-v="5730860">$5.7M</td><td data-v="101.090961681">101.1</td><td data-v="0.4461896633589321969683719695">0.44619%</td><td data-v="16.0628256">16.06</td></tr><tr><td>74</td><td class="l"><b>Gittensor</b> <span class="sym">ل</span></td><td class="l"><span class="tag">agents-apps</span></td><td data-v="0.006132755">0.006133</td><td data-v="4608981">$4.6M</td><td data-v="740.97201536">741.0</td><td data-v="0">0%</td><td data-v="0">0</td></tr><tr><td>76</td><td class="l"><b>Ormas</b> <span class="sym">ن</span></td><td class="l"><span class="tag">agents-apps</span></td><td data-v="0.002539353">0.002539</td><td data-v="188585">$189K</td><td data-v="58.930788349">58.9</td><td data-v="0">0%</td><td data-v="0">0</td></tr></tbody></table></div>
+</div><div class="callout"><div class="t">Deliberately not grouped</div>robotics (49,58,80,112,131): different angles (simulation, datasets, open hw) — not direct competitors; search/data (13,22,31): no two do the same thing; security (60,61,78,54,87,90,96): exploit-finding vs red-team comps vs TEE attestation — different products; everything in &#x27;unclassified&#x27;: left as-is</div></main>
+<footer class="site">Prices and flows: chain snapshot 2026-12-14T04:24:48Z, block 9,718,165 (Taostats payload). USD figures estimated at TAO = $148.6565. One-line descriptions are owner-provided claims, not verified fact. · Built from the verified census — see repo for sources and confidence levels.</footer>
+</body></html>

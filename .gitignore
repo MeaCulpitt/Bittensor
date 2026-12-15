@@ -5,3 +5,5 @@
 credentials*
 __pycache__/
 .DS_Store
+# regenerable docs corpus (re-fetch: https://www.bittensor.com/llms-full.txt); curated extracts in notes/docs-sections/ ARE committed
+notes/llms-full.txt
