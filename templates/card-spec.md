@@ -1,4 +1,4 @@
-# Subnet flash-card standard (v1.8 — 15 Dec 2026; v1.1 mcap; v1.2 size + centered footer; v1.3 status first; v1.4 no third-party links; v1.6 tagline gap; v1.7 sections centred between header and footer; v1.8 density band; v1.9 workforce rule; v1.10 plain language; v1.11 rebrand date)
+# Subnet flash-card standard (v1.8 — 15 Dec 2026; v1.1 mcap; v1.2 size + centered footer; v1.3 status first; v1.4 no third-party links; v1.6 tagline gap; v1.7 sections centred between header and footer; v1.8 density band; v1.9 workforce rule; v1.10 plain language; v1.12 no github on cards)
 
 One card per live subnet, built from the same field set and source hierarchy.
 Template: `site/cards/card-44.html` (approved). Card = what the subnet OFFERS.
@@ -16,7 +16,7 @@ Template: `site/cards/card-44.html` (approved). Card = what the subnet OFFERS.
 | 7 | **PRODUCTS** | Operator site / docs / X / repo | 2–3 bullets, "Name — what it does", official product names, user-observed order. Drop products that are company-adjacent but not the subnet (note them in the profile instead). |
 | 8 | **Traction** | Dated, verifiable items | 2–3 bullets: live runs, named partners/deployments, protocol milestones, research, notable people. Every bullet traceable to a source in the profile. Heading is "Traction" (singular) — shipped convention across all cards. |
 | 9 | **Facts line** | see below | `Status · Start · Operator · X% of emissions · $Y mcap` — status FIRST (top of footer), v1.3 |
-| 10 | **Links** | Official surfaces | site · X · github · docs/paper (if any). No paid/promo links. No third-party explorers or data sites (taostats, bittensor.ai, taomarketcap…) — those are profile SOURCES, not card links (v1.4, user ruling). |
+| 10 | **Links** | Official surfaces | site · X · docs/paper (if any). **No github links on cards (v1.12, user ruling)** — the repo stays in the profile/research notes only. No paid/promo links. No third-party explorers or data sites (taostats, bittensor.ai, taomarketcap…) — those are profile SOURCES, not card links (v1.4, user ruling). |
 
 ### Standard size (v1.2)
 Every card is exactly **460 × 660 px** (border-box): `.card{height:660px;display:flex;flex-direction:column}`. The header (logo/name/chip, category, tagline) stays pinned at the top; the **sections (What it does / Products / Traction) are wrapped in `.body{flex:1;display:flex;flex-direction:column;justify-content:center}` so they are vertically centred in the space between header and footer** (v1.7). `.meta{margin-top:auto}` keeps the facts line + links pinned to the bottom. Content must FIT — trim bullets, never change the size. There is a **25px gap** between the tagline and the first section (tagline `margin-bottom:12px` + section `margin-top:13px`, v1.6). The footer (facts line + links) is **centered** (`text-align:center` / `justify-content:center`). The facts line may wrap to two balanced lines (`text-wrap:balance`); no orphaned single word.
