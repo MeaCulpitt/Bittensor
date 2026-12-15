@@ -105,3 +105,10 @@ netuids are documented here instead. Chain data as of block 9,726,563 (2026-12-1
 - Market cap 193.08 τ ≈ $27,887 (TAO/USD 144.43).
 - **Deferred:** a name with no product evidence and zero participation — nothing cardable.
   Re-check when description/repo/URL appear on chain.
+
+---
+*Re-verification 2026-12-15 (block 9,728,756, 15:50 UTC): all 11 deferred chain identities
+unchanged — no descriptions/repos/URLs/logos/Twitter added to SN16/29/33/43/59/72/73/109/134/138/139.
+hotfloat.io (SN29) and elenost.ai (SN73) still unreachable (connection reset / 30 s timeout),
+no Wayback copies. No network-wide change: 140 subnets, last registration still SN139.
+No deferral reversed; no cards added.*
