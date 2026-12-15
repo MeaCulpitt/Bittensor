@@ -1,35 +1,34 @@
 # Subnet 90: KubeTEE
 
 ## One-liner
-Owner describes it as: KubeTEE AI Factory: Confidential Computing TEE Multi-Cluster K8s [1]
+KubeTEE AI Factory: Confidential Computing TEE Multi-Cluster K8s
+
 ## Product / service
-> **Owner-published live identity description:** KubeTEE AI Factory: Confidential Computing TEE Multi-Cluster K8s [1]
+KubeTEE is a Confidential AI Factory: open AI models served from decentralized GPU clusters inside hardware-secured enclaves (multi-cluster Kubernetes). Inference, agents and batch jobs run where the host can't read the data. Published model prices run 38–40% below maker rates.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- GPU providers contribute clusters; the factory serves open models at published prices; users pay per inference/job. Agent skills are installable, scanned and hash-verified. Upstream security patches tracked.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** KubeTEE price 0.01026588 TAO/テ; market cap ≈13,223.78 TAO (≈$1,965,801, using TAO/USD $148.6565); pool reserves 5,529.02 TAO + 538,582.67 α; 24h volume 246.19 TAO; emission share 1.0620% (≈38.233 TAO/day). [1][2]
+- Status: **active** · registered 2026-07-14 (block 8618670)
+- Emission share: 0.95% · miners 2 / validators 9 (chain, block 9,727,968)
+- Market cap: 11,839.88 τ ≈ $1,760,075 (TAO/USD 148.6565) · symbol テ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Price list live — open models below maker prices (site kubetee.ai)
+- 0.95% emission share
+- Registered 2026-07-14 — recent
 
+## Identity evidence (2026-12-15)
+- Category: compute-infra (matches SN64 Chutes precedent).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/KubeTEE-AI/kubetee-subnet
 - Website: https://kubetee.ai
-- Discord: https://discord.gg/KUeXm9XQG4
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-90); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

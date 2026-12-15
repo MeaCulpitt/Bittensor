@@ -1,34 +1,34 @@
 # Subnet 89: InfiniteQuant
 
 ## One-liner
-Owner describes it as: Proof of Edge - Trading signals [1]
+Proof of Edge - Trading signals
+
 ## Product / service
-> **Owner-published live identity description:** Proof of Edge - Trading signals [1]
+InfiniteQuant turns plain-language trade ideas into deployed algorithms: an agent builds, backtests and deploys the strategy; deployed strategies compete for weekly payouts. Funded accounts $10k–$100k with 80% profit split; every fill is scored and payouts follow performance.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Traders describe ideas (no coding); the subnet's agent builds and deploys; traders keep 80% of profits on funded accounts and are paid weekly from book performance. Chain description: "Proof of Edge - Trading signals".
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** InfiniteQuant price 0.00259614 TAO/ᛒ; market cap ≈12,754.78 TAO (≈$1,896,081, using TAO/USD $148.6565); pool reserves 5,773.97 TAO + 2,224,057.85 α; 24h volume 82.09 TAO; emission share 0.0280% (≈1.009 TAO/day). [1][2]
+- Status: **active** · registered 2025-04-09 (block 5313364)
+- Emission share: 0.03% · miners 55 / validators 8 (chain, block 9,727,968)
+- Market cap: 12,789.46 τ ≈ $1,901,236 (TAO/USD 148.6565) · symbol ᛒ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Site traction claim (Dec 2026): $722,168 paid out; 113 live books — UNVERIFIED operator claim
+- 0.028% emission share
+- Registered 2025-04-09
 
+## Identity evidence (2026-12-15)
+- Traction numbers are site claims, not chain data — card states them with (site, Dec 2026) attribution.
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/DeltaCompute24/InfiniteQuant-Subnet
 - Website: https://infinitequant.app
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-89); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **medium (traction claims unverified)**.

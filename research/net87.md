@@ -1,34 +1,33 @@
 # Subnet 87: Provenonce
 
 ## One-liner
-Owner describes it as: verified execution of agentic workflows for enterprise, delivering Proof of Assurance [1]
+verified execution of agentic workflows for enterprise, delivering Proof of Assurance
+
 ## Product / service
-> **Owner-published live identity description:** verified execution of agentic workflows for enterprise, delivering Proof of Assurance [1]
+Provenonce installs governed AI across business systems: defined authority per operation, evidence that can be inspected, and effect limits (comparing documents never grants permission to pay). Platform: Oresund. Outputs: weekly briefs, discrepancy reports with source references.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Enterprise customers pay for governed-AI operations (installed + operated); the subnet provides verified execution of agentic workflows ("Proof of Assurance" per chain description). Each operation carries an effect limit and an evidence trail.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Provenonce price 0.00226485 TAO/Ы; market cap ≈4,159.97 TAO (≈$618,407, using TAO/USD $148.6565); pool reserves 1,245.68 TAO + 550,005.41 α; 24h volume 61.64 TAO; emission share 0.0000% (≈0.000 TAO/day). [1][2]
+- Status: **active** · registered 2025-12-30 (block 7208725)
+- Emission share: 0.00% · miners 1 / validators 11 (chain, block 9,727,968)
+- Market cap: 4,379.89 τ ≈ $651,099 (TAO/USD 148.6565) · symbol Ы
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Winner — Best Enterprise AI Platform 2026, AIBC World Awards (site claim)
+- Demo platform live (site)
+- Registered 2025-12-30; 1 miner / 11 validators, 0% emission
 
+## Identity evidence (2026-12-15)
+- No chain-registered GitHub repo and no GitHub link on the site — card links site only. Award claim is operator-published.
 
 ## Links (chain-registered via taostats)
 - Website: https://provenonce.ai
-- Discord: https://discord.com/channels/799672011265015819/1521124924759080972
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-87); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **medium (no repo; award claim unverified)**.

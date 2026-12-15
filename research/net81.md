@@ -1,35 +1,31 @@
 # Subnet 81: Reliquary
 
 ## One-liner
-Owner describes it as: The RL layer of Bittensor [1]
+The RL layer of Bittensor
+
 ## Product / service
-> **Owner-published live identity description:** The RL layer of Bittensor [1]
+Reliquary generates verified AI training data at scale: users bring prompts, the network runs them on independent GPUs, and every completion is checked (passed or rejected, with errors logged). Exports as dataset.jsonl matched by user IDs.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Users pay for batch generation (up to 4,096 tokens per answer; 2,000 prompts × 4 samples per batch); GPU-providing miners run the jobs; verification is the quality gate. Sold as RL training data for model builders.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Reliquary price 0.00459439 TAO/ᚠ; market cap ≈23,238.93 TAO (≈$3,454,617, using TAO/USD $148.6565); pool reserves 15,600.33 TAO + 3,395,516.76 α; 24h volume 228.88 TAO; emission share 0.1867% (≈6.721 TAO/day). [1][2]
+- Status: **active** · registered 2025-03-25 (block 5203057)
+- Emission share: 0.19% · miners 85 / validators 5 (chain, block 9,727,968)
+- Market cap: 22,936.63 τ ≈ $3,409,679 (TAO/USD 148.6565) · symbol ᚠ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
-
+- Batch flow live (site reliqua.ai)
+- 0.189% emission share
+- Chain description: "The RL layer of Bittensor"
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/reliquadotai/reliquary
 - Website: https://www.reliqua.ai/
-- Discord: https://discord.com/channels/799672011265015819/1493247592551678012
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-81); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

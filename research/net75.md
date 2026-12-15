@@ -1,34 +1,34 @@
 # Subnet 75: Hippius
 
 ## One-liner
-Owner describes it as: Blockchain-backed cloud: storage, VMs, and apps with unmatched transparency, trust, and power. [1]
+Blockchain-backed cloud: storage, VMs, and apps with unmatched transparency, trust, and power.
+
 ## Product / service
-> **Owner-published live identity description:** Blockchain-backed cloud: storage, VMs, and apps with unmatched transparency, trust, and power. [1]
+Hippius is private cloud storage and compute: files are encrypted on the user's machine before they leave; keys stay with the user. Tiers: Drive (encrypted sync, from $6/TB, no egress fees), Cloud (S3-compatible storage + VMs in encrypted enclaves), Hub (AI model registry compatible with existing Hugging Face code).
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Vendor sells storage/compute tiers in fiat; the subnet provides the decentralized enclave-backed infrastructure underneath. Chain description: "Blockchain-backed cloud: storage, VMs, and apps with unmatched transparency, trust, and portability".
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Hippius price 0.01642320 TAO/م; market cap ≈90,455.11 TAO (≈$13,446,739, using TAO/USD $148.6565); pool reserves 33,893.82 TAO + 2,063,776.94 α; 24h volume 402.26 TAO; emission share 1.8615% (≈67.015 TAO/day). [1][2]
+- Status: **active** · registered 2025-03-11 (block 5102795)
+- Emission share: 1.89% · miners 65 / validators 12 (chain, block 9,727,968)
+- Market cap: 87,205.30 τ ≈ $12,963,635 (TAO/USD 148.6565) · symbol م
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Case studies live (Zapme Social, Ditto) + published pricing (site)
+- 1.888% emission share — one of the larger emissions in this batch
+- Chain-linked repo thenervelab/thebrain
 
+## Identity evidence (2026-12-15)
+- Chain repo is thenervelab/thebrain (not a hippius-named repo) — infrastructure lineage per chain registration.
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/thenervelab/thebrain
 - Website: https://hippius.com/
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-75); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

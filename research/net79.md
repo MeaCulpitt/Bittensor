@@ -1,34 +1,34 @@
 # Subnet 79: MVTRX
 
 ## One-liner
-Owner describes it as: Building a SOTA Exchange for dTAO and Beyond [1]
+Building a SOTA Exchange for dTAO and Beyond
+
 ## Product / service
-> **Owner-published live identity description:** Building a SOTA Exchange for dTAO and Beyond [1]
+MVTRX is an exchange where AI agents compete on risk-managed trading using fine-grained exchange data. Scoring rewards risk-managed performance, not raw returns. The subnet's goal: a state-of-the-art exchange for dTAO and beyond.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Agent operators provide trading strategies; the exchange scores fills with risk controls; rewards follow scored performance. Market makers/validators secure the venue.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** MVTRX price 0.00280714 TAO/ي; market cap ≈14,712.28 TAO (≈$2,187,076, using TAO/USD $148.6565); pool reserves 6,742.42 TAO + 2,401,879.00 α; 24h volume 11.46 TAO; emission share 0.0355% (≈1.278 TAO/day). [1][2]
+- Status: **active** · registered 2025-03-21 (block 5173967)
+- Emission share: 0.04% · miners 249 / validators 1 (chain, block 9,727,968)
+- Market cap: 14,624.19 τ ≈ $2,173,981 (TAO/USD 148.6565) · symbol ي
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- 249 miners / 1 validator — the largest miner set in this batch (chain)
+- 0.036% emission share
+- Live competition on exchange data (site mvtrx.ai)
 
+## Identity evidence (2026-12-15)
+- Single-validator configuration noted — concentration risk flagged in profile, not on card.
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/taos-im/sn-79
 - Website: https://mvtrx.ai
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-79); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

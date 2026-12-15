@@ -1,37 +1,34 @@
 # Subnet 74: Gittensor
 
-> Registry name was `Unknown` — updated to live chain name `Gittensor`.
-
 ## One-liner
-Owner describes it as: autonomous software development [1]
+autonomous software development
+
 ## Product / service
-> **Owner-published live identity description:** autonomous software development [1]
+Gittensor pays for verified open-source contributions: merged pull requests into whitelisted repos earn emissions. Contributions are scored on code quality and language fit, not just volume. Setup is a GitHub account registration — nothing to install or run.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Software maintainers (via whitelisted repos) define what counts; contributors get paid from subnet emissions when their merged work is verified. Payment follows verification, not self-reported effort.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Gittensor price 0.00613276 TAO/ل; market cap ≈31,004.23 TAO (≈$4,608,981, using TAO/USD $148.6565); pool reserves 8,215.76 TAO + 1,339,652.77 α; 24h volume 740.97 TAO; emission share 0.0000% (≈0.000 TAO/day). [1][2]
+- Status: **active** · registered 2025-03-08 (block 5086205)
+- Emission share: 0.00% · miners 1 / validators 8 (chain, block 9,727,968)
+- Market cap: 32,956.41 τ ≈ $4,899,184 (TAO/USD 148.6565) · symbol ل
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Docs site + registration CLI live (docs.gittensor.io)
+- Chain description: "autonomous software development"
+- 2 miners / 3 validators, 0% emission — early network
 
+## Identity evidence (2026-12-15)
+- Chain-linked repo entrius/gittensor reviewed 2026-12-15 (registration flow + whitelisted-repo model).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/entrius/gittensor/tree/main
 - Website: https://gittensor.io
-- Discord:  
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: yes
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-74); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

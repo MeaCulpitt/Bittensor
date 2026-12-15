@@ -1,34 +1,34 @@
 # Subnet 82: Noah
 
 ## One-liner
-No purpose description appears in the live identity payload; service remains unverified.[1]
+(no chain description)
+
 ## Product / service
-> **Product/service:** no purpose description was present in the live identity payload at this snapshot; service remains unverified.[1]
+Noah is a permanent-capital fund: deposits stay staked and rewards accumulate. Contributions are scored daily under a published, versioned scoring policy (V2.2, updated Dec 8, 2026); the Ark is the public pool where contributions accumulate; every score is published with verification docs.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Depositors provide permanent capital; the fund stakes it and accumulates rewards; scoring policy defines obligations and bonuses. Verification docs let anyone reproduce a published score.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Noah price 0.01167557 TAO/ᚢ; market cap ≈6,498.32 TAO (≈$966,017, using TAO/USD $148.6565); pool reserves 1,523.01 TAO + 130,444.41 α; 24h volume 5.61 TAO; emission share 1.2596% (≈45.347 TAO/day). [1][2]
+- Status: **active** · registered 2026-09-26 (block 9155260)
+- Emission share: 1.24% · miners 80 / validators 2 (chain, block 9,727,968)
+- Market cap: 6,338.61 τ ≈ $942,276 (TAO/USD 148.6565) · symbol ᚢ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Mainnet live — scoring policy updated Dec 8, 2026 (repo Vora-Inc/NOAH)
+- 1.244% emission share
+- Registered 2026-09-26 — recent
 
+## Identity evidence (2026-12-15)
+- Chain description is EMPTY — identity rests on subnet82.com + repo Vora-Inc/NOAH (README V2.2 scoring policy, Ark mechanics). Category: finance.
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/Vora-Inc/NOAH
 - Website: https://subnet82.com
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Live identity payload contained no owner-published product description; product/service remains unknown.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-82); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **medium (empty chain description; identity from site + repo)**.

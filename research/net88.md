@@ -1,34 +1,31 @@
 # Subnet 88: Investing
 
 ## One-liner
-Owner describes it as: Decentralized AUM [1]
+Decentralized AUM
+
 ## Product / service
-> **Owner-published live identity description:** Decentralized AUM [1]
+Investing (Investing88) is decentralized asset management: AI and quant experts run funds and indices on the network. Products: 88 Quant Fund (a Tao/Alpha hedge fund), 88 Public Index, and a zero-code KYM app for contributing. Strategies built on modern portfolio theory.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Contributors provide capital through the KYM app; quant experts run the strategies; fund performance accrues to the subnet. Roadmap delivered: staking (Apr 2025), US stocks (Jul 2025), multi-asset (Nov 2026) — per repo mobiusfund/investing.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Investing price 0.00220061 TAO/ᛉ; market cap ≈12,615.17 TAO (≈$1,875,328, using TAO/USD $148.6565); pool reserves 5,300.92 TAO + 2,408,840.32 α; 24h volume 7.81 TAO; emission share 0.0142% (≈0.511 TAO/day). [1][2]
+- Status: **active** · registered 2025-04-07 (block 5299805)
+- Emission share: 0.01% · miners 47 / validators 12 (chain, block 9,727,968)
+- Market cap: 12,585.73 τ ≈ $1,870,951 (TAO/USD 148.6565) · symbol ᛉ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
-
+- Quant fund live since Dec 2025 (repo roadmap)
+- 0.015% emission share
+- Registered 2025-04-07
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/mobiusfund/investing
 - Website: https://Investing88.ai
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-88); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

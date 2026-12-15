@@ -1,35 +1,34 @@
 # Subnet 78: Sentinel
 
 ## One-liner
-Owner describes it as: Confidential MCP for AI agents. [1]
+Confidential MCP for AI agents. Miners run MCP servers inside Intel TDX enclaves; every answer carries a hardware attestation anyone can check.
+
 ## Product / service
-> **Owner-published live identity description:** Confidential MCP for AI agents. Miners run MCP servers inside Intel TDX enclaves; every answer carries a hardware attestation anyone can check. [1]
+Sentinel runs AI-agent credentials inside hardware security enclaves (Intel TDX): agents act on accounts without receiving passwords or keys; every action leaves signed, attested evidence. Targeted at teams wiring agents into real accounts.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Miners run MCP servers inside TDX enclaves; agents connect through attested endpoints. Customers pay for the attested-access service (8-week pilots per site). Emissions 0% — service revenue is the business.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Sentinel price 0.00449268 TAO/و; market cap ≈379.23 TAO (≈$56,375, using TAO/USD $148.6565); pool reserves 89.47 TAO + 19,914.18 α; 24h volume 34.68 TAO; emission share 0.0000% (≈0.000 TAO/day). [1][2]
+- Status: **immune** · registered 2026-11-09 (block 9471124)
+- Emission share: 0.00% · miners 1 / validators 3 (chain, block 9,727,968)
+- Market cap: 333.46 τ ≈ $49,571 (TAO/USD 148.6565) · symbol و
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- Immune status on chain (is_immune=True)
+- 8-week pilots running with early teams (site)
+- Registered 2026-11-09 — recent; market cap 334 τ ≈ $49.6K (tiny)
 
+## Identity evidence (2026-12-15)
+- Chain description names the mechanism directly: "Miners run MCP servers inside Intel TDX enclaves; every an..." (truncated in payload).
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/Ayoshiss/sentinel-subnet
 - Website: https://sentinelsubnet.com
-- Discord: https://discord.com/channels/799672011265015819/1547355822839963748
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-78); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

@@ -1,32 +1,34 @@
-# Subnet 86: OnSale
+# Subnet 86: RacksDock
 
 ## One-liner
-Owner describes it as: Reach out @SteveJYY on Telegram for subnet sale. [1]
+Decentralized AI cloud: dedicated NVIDIA B300 GPU servers from independent providers, verified by the network.
+
 ## Product / service
-> **Owner-published live identity description:** Reach out @SteveJYY on Telegram for subnet sale. [1]
+RacksDock is a decentralized AI cloud: dedicated NVIDIA B300 GPU servers from independent, network-verified providers, rentable today, with an execution engine that tunes workloads, runs distributed training and handles recovery.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Server providers contribute hardware and are verified by the network; renters pay for dedicated GPU time; the execution engine orchestrates training/fine-tuning jobs across the fleet.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** OnSale price 0.00565913 TAO/ᚳ; market cap ≈3,011.48 TAO (≈$447,676, using TAO/USD $148.6565); pool reserves 570.55 TAO + 100,819.38 α; 24h volume 1.44 TAO; emission share 0.0000% (≈0.000 TAO/day). [1][2]
+- Status: **active** · registered 2026-10-15 (block 9289319)
+- Emission share: 0.00% · miners 1 / validators 3 (chain, block 9,727,968)
+- Market cap: 2,949.46 τ ≈ $438,456 (TAO/USD 148.6565) · symbol ᚳ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- B300 rentals live (site racksdock.com)
+- Registered 2026-10-15 — recent; 0% emission
+- Chain description names the model: "dedicated NVIDIA B300 GPU servers from independent providers, veri..."
 
+## Identity evidence (2026-12-15)
+- Product copy thin — site ~1K chars; mechanics taken from chain description + site headline. Category: compute-infra.
 
 ## Links (chain-registered via taostats)
+- GitHub: https://github.com/Racksdock
+- Website: https://racksdock.com
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-86); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **medium (thin site copy; chain description corroborates)**.

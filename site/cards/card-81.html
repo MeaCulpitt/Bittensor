@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SN81 — Reliquary</title>
+<style>
+  :root{
+    --bg:#0b0e13; --surface:#12161d; --surface2:#171c25; --border:#232a35;
+    --ink:#e6e9ee; --muted:#8b94a3; --accent:#e8b339; --accent-dim:#8a6a1f;
+    --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:var(--bg);color:var(--ink);font-family:var(--sans);padding:32px 16px}
+
+  .card{width:460px;max-width:94vw;height:660px;display:flex;flex-direction:column;
+        background:var(--surface);border:1px solid var(--border);
+        border-radius:14px;padding:26px 26px 20px}
+
+  .body{flex:1;display:flex;flex-direction:column;justify-content:center}
+
+  /* header */
+  .idrow{display:flex;align-items:center;gap:14px}
+  .logo{width:48px;height:48px;border-radius:10px;border:1px solid var(--border);
+        background:var(--surface2);object-fit:cover;flex:none;
+        display:flex;align-items:center;justify-content:center;
+        font-family:var(--mono);font-size:18px;color:var(--muted)}
+  h1{font-size:26px;font-weight:700;margin:0;letter-spacing:.01em}
+  .chip{font-family:var(--mono);font-size:12px;color:var(--accent);
+        border:1px solid var(--accent-dim);border-radius:5px;padding:3px 8px;
+        margin-left:auto;white-space:nowrap}
+  .cat{margin:12px 0 0;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+  .cat b{color:var(--ink);font-weight:600}
+  .tagline{margin:5px 0 12px;font-size:13.5px;font-style:italic;color:var(--muted)}
+
+  /* sections */
+  .sec{margin-top:13px}
+  .sec h2{font-family:var(--mono);font-size:10px;font-weight:500;text-transform:uppercase;
+          letter-spacing:.1em;color:var(--accent);margin:0 0 7px}
+  .sec ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+  .sec li{font-size:13px;line-height:1.5;color:var(--ink);padding-left:15px;position:relative}
+  .sec li::before{content:"▸";position:absolute;left:0;top:1px;color:var(--accent-dim);font-size:11px}
+  .sec li b{font-weight:650}
+  .sec li .dim{color:var(--muted)}
+
+  /* facts line */
+  .meta{margin-top:auto;padding-top:14px;border-top:1px solid var(--border);
+        font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8;text-wrap:balance;text-align:center}
+  .meta b{color:var(--ink);font-weight:600}
+
+  /* footer links */
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:10px;font-size:12.5px}
+  .links a{color:var(--accent);text-decoration:none}
+  .links a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="idrow">
+    <img class="logo" alt=""
+         src="https://www.reliqua.ai/reliquary-logo.png"
+         onerror="this.outerHTML='<div class=&quot;logo&quot;>R</div>'">
+    <h1>Reliquary</h1>
+    <span class="chip">SN81</span>
+  </div>
+  <p class="cat"><b>training</b></p>
+  <p class="tagline">“AI training data, generated and verified on independent GPUs”</p>
+
+  <div class="body">
+  <div class="sec">
+    <h2>What it does</h2>
+    <ul>
+      <li>Generate verified training examples for AI models at scale</li>
+      <li>You bring the prompts; the network runs them and every answer is checked</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>Products</h2>
+    <ul>
+      <li><b>Batch generation</b> <span class="dim">— your prompts, pinned model revision, up to 4,096 tokens per answer</span></li>
+      <li><b>Verified completions</b> <span class="dim">— each example passed or rejected by checks, with errors logged</span></li>
+      <li><b>Ready datasets</b> <span class="dim">— export as dataset.jsonl, matched by your own IDs</span></li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>Traction</h2>
+    <ul>
+      <li>85 active miners · 5 validators (chain, Dec 2026)</li>
+      <li>Batch flow live — 2,000 prompts × 4 samples per batch <span class="dim">(site)</span></li>
+      <li>Code, math, instruction-following and logic examples</li>
+    </ul>
+  </div>
+  </div>
+
+  <div class="meta">
+    <b>active</b> · <b>Mar 2025</b> · <b>Reliqua</b> · <b>0.19%</b> of emissions · <b>$3.4M</b> mcap
+  </div>
+
+  <div class="links">
+    <a href="https://www.reliqua.ai" target="_blank" rel="noopener">reliqua.ai</a>
+    <a href="https://github.com/reliquadotai/reliquary" target="_blank" rel="noopener">github</a>
+  </div>
+</div>
+
+</body>
+</html>

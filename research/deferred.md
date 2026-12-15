@@ -48,3 +48,23 @@ netuids are documented here instead. Chain data as of block 9,726,563 (2026-12-1
 - **Deferred:** zero identity — nothing verifiable to put on a card (same class as SN16/SN33).
 - Note: SN57 Roa was initially scoped for deferral here (placeholder site) but was carded
   after its repo showed substantive v3 product evidence — see net57.md.
+
+---
+*Batch 71–90 additions (chain data block 9,727,968, 2026-12-15).*
+
+## SN72 — coldev
+- Renamed from "StreetVision by NATIX" (rename announced Dec 1, 2026). Under the spec v1.11
+  rebrand rule, previous business names may not appear on cards — and the only substantive
+  product evidence found belongs to the *previous* NATIX StreetVision business.
+- Chain-linked repo `coldev-io/dtaostats_native`: single-commit boilerplate, 0 stars, no docs,
+  no product statements. Chain description "Collaborative development subnet" is generic.
+- coldev.io org does not match the chain-linked repo; no current-business product page found.
+- Registered 2025-03-05. 2 miners / 11 validators, 0% emission. Market cap 8,502 τ ≈ $1.3M.
+- **Deferred:** no cardable current-business identity — renaming evidence is prior-business only.
+
+## SN73 — Elenost
+- elenost.ai completely unreachable (site down); no GitHub repo discoverable; no independent
+  coverage found (searches returned only the chain description).
+- Chain description is a vague owner description with no product mechanics.
+- Registered 2025-03-05. Market cap small; 0% emission.
+- **Deferred:** zero verifiable product evidence (same class as SN16/SN33/SN59).

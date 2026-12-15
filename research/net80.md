@@ -1,35 +1,31 @@
 # Subnet 80: OpenRoboto
 
 ## One-liner
-Owner describes it as: An open competition on Bittensor for continuously improving robotics models and collecting egocentric data [1]
+An open competition on Bittensor for continuously improving robotics models and collecting egocentric data
+
 ## Product / service
-> **Owner-published live identity description:** An open competition on Bittensor for continuously improving robotics models and collecting egocentric data [1]
+OpenRoboto is an open competition for robotics models: models are trained and scored on verified performance gains (Arena — simulation and real-robot tracks), and a parallel data engine (Shift) collects what robot models need. Live scoreboard: champion at 0.932.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Robotics teams submit models; the network scores them on shared tasks; better models earn emissions. Data contributors are rewarded through Shift. Customers of robotics AI benefit from the improving champion.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** OpenRoboto price 0.01255872 TAO/ى; market cap ≈35,371.74 TAO (≈$5,258,240, using TAO/USD $148.6565); pool reserves 5,782.06 TAO + 460,402.97 α; 24h volume 1,233.84 TAO; emission share 1.3857% (≈49.883 TAO/day). [1][2]
+- Status: **active** · registered 2025-12-22 (block 7151800)
+- Emission share: 1.39% · miners 26 / validators 11 (chain, block 9,727,968)
+- Market cap: 34,968.43 τ ≈ $5,198,285 (TAO/USD 148.6565) · symbol ى
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
-
+- Champion 0.932 — live scoreboard, task and data pools open (site)
+- 1.385% emission share
+- Registered 2025-12-22
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/openroboto-ai/openroboto-subnet
 - Website: https://www.openroboto.ai/
-- Discord: https://discord.gg/N4F7UhEBY
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-80); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.

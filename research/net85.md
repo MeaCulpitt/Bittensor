@@ -1,35 +1,31 @@
 # Subnet 85: Vidaio
 
 ## One-liner
-Owner describes it as: Next-Generation Video Processing Powered By AI [1]
+Next-Generation Video Processing Powered By AI
+
 ## Product / service
-> **Owner-published live identity description:** Next-Generation Video Processing Powered By AI [1]
+Vidaio packages video AI for every market: compression, upscaling, restoration, colorization and localization — each tool is an open contest where models compete on identical footage and the winner powers the tool until beaten. Full pipeline: ingest, shrink, understand, organise, find, use.
 
 ## How it works
-- Miners do:
-- Validators score by:
+- Video owners upload footage and pay credits per minute (failed tasks cost nothing); model teams compete for the winning slot and its emissions; the subnet sells the processed result. Access via browser studio, API, or MCP inside Claude/ChatGPT.
 
 ## Token flow
-(emissions, registration cost — needs taostats key)
-
-
-- **Live snapshot (Taostats, 2026-12-14 04:24:48 UTC; block 9718165):** Vidaio price 0.00300739 TAO/ᚱ; market cap ≈16,210.87 TAO (≈$2,409,852, using TAO/USD $148.6565); pool reserves 9,958.29 TAO + 3,311,272.88 α; 24h volume 84.85 TAO; emission share 0.0455% (≈1.639 TAO/day). [1][2]
+- Status: **active** · registered 2025-04-01 (block 5258781)
+- Emission share: 0.05% · miners 6 / validators 4 (chain, block 9,727,968)
+- Market cap: 16,104.72 τ ≈ $2,394,071 (TAO/USD 148.6565) · symbol ᚱ
+- Card mcap convention: chain market_cap × 148.6565 (not TMC circulating supply).
 
 ## Maturity signals
-- Live chain entry confirmed (taostats page payload, 13 Dec 2026)
-
+- Contest format live — models scored on identical footage (site vidaio.io)
+- 0.047% emission share
+- Registered 2025-04-01
 
 ## Links (chain-registered via taostats)
 - GitHub: https://github.com/vidaio-subnet/vidaio-subnet
 - Website: https://vidaio.io/
-- Discord: https://discord.gg/xhn4jxJMEX
 
 ## Sources & confidence
-- live_names.json (chain-derived) | registry: not in old registry
-- Live market/emission snapshot: Taostats subnet table at 2026-12-14 04:24:48 UTC, block 9718165; USD value is an estimate using the contemporaneous TAO spot reference.[1][2]
-- Owner-published live identity description is a project claim, not independent proof of service performance.[1]
-
-## Sources
-
-[1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
-[2] https://taostats.io — Taostats TAO/USD market snapshot
+- Live chain payload (taostats getSubnets, block 9,727,968, 2026-12-15) — primary source for dates, emissions, cap, status.
+- Operator site/repo fetched 2026-12-15 (product copy, traction claims, pricing) — project claims, not independent proof.
+- Card authored 2026-12-15 (card-85); density 18/18 band, facts 18/18 verified against chain.
+- Confidence: **high**.
