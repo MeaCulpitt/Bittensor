@@ -19,6 +19,7 @@ Owner describes it as: The incentive layer for teaching. [1]
 
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
+- **⚠ Emissions disabled 14→15 Dec 2026 — CHAIN-VERIFIED**: the 14 Dec chain snapshot showed a 3.8742% emission share (≈139.47 TAO/day). taomarketcap (third-party explorer, 15 Dec ~05:17 UTC) reported emission 0.0 with `emission_enabled=false`; taostats MCP live pull 15 Dec 05:19 UTC (block 9,725,610) confirms on chain: `emission_share_percent: 0`, `emission_tao_per_day: 0`, subnet still active (10 miners / 3 validators), `is_immune: true`, `root_prop: 0.7651`, price −8.45% in 24h. Registration burn on SN35 currently at the floor: 0.1 TAO (min 0.1, max 100, half-life 1.2 h). [3][4]
 
 
 ## Links (chain-registered via taostats)
@@ -35,3 +36,5 @@ Owner describes it as: The incentive layer for teaching. [1]
 
 [1] https://taostats.io/subnets — Taostats live subnet table and on-chain payload
 [2] https://taostats.io — Taostats TAO/USD market snapshot
+[3] https://taomarketcap.com — third-party explorer API harvest 2026-12-15 (see notes/taomarketcap-recon.md); flagged, then chain-verified
+[4] taostats MCP getSubnets/getSubnetParams live pull 2026-12-15 05:19 UTC, block 9,725,610 — emission_share_percent 0, emission_tao_per_day 0, registration burn_tao 0.1
