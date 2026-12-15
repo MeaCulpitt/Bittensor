@@ -15,6 +15,7 @@
     "internet-infra": "Decentralized internet: privacy, comms, bandwidth, browsers",
     "education-social": "Education, social, media/PR",
     "general-ai": "Foundation/general intelligence research, alignment, NLP, evaluation, solvers",
+    "computer-vision": "Computer-vision model training and CV products (detection, segmentation, tracking)",
     "unclassified": "Not enough verified information \u2014 needs research pass"
   },
   "assignments": [
@@ -284,9 +285,9 @@
     },
     {
       "netuid": 44,
-      "category": "general-ai",
-      "confidence": "low",
-      "note": "'Making every camera intelligent' \u2014 CV, vague"
+      "category": "computer-vision",
+      "confidence": "high",
+      "note": "Verified 15 Dec 2026: vision-AI research company (Score Studio, Manako, yuBot); miners train CV models via open competitions"
     },
     {
       "netuid": 45,
@@ -740,9 +741,9 @@
     },
     {
       "netuid": 120,
-      "category": "unclassified",
-      "confidence": "low",
-      "note": "'Reason Mining' \u2014 vague"
+      "category": "training",
+      "confidence": "medium",
+      "note": "Reason mining \u2014 crowdsourced GRPO training tournament for a shared open model (Affine-I-9B); verified 15 Dec 2026 via affine.io + repo README. Not a direct SN9 competitor (different mechanics)"
     },
     {
       "netuid": 121,

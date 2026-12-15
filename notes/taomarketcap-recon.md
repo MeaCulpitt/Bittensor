@@ -20,6 +20,7 @@ for most paths once the correct host was used. Endpoints found via browser resou
 |---|---|
 | `/internal/v1/subnets/table/` | **all 139 subnets**: price, mcap, rank, circulating supply, volume, price_difference_hour/day/week/month, emission %, emission_enabled, is_active, immune, deregistration_risk, subnet_owner (coldkey), miners_tao_per_day, root_prop, adr, chain_buys_per_block, tao_liquidity, alpha_liquidity, fdv, excess_tao, subnet_ema_tao_flow, logo_url, subsidized flag |
 | `/internal/v1/subnets/decentralisation/` | netuid → name, symbol, logo image_url, **logo_source_url** (often points at the owner's own site — identity corroboration) |
+| `/internal/v1/subnets/:netuid/` | **per-subnet detail**: exact `registered_at` date, `first_emission_block_number`, owner coldkey + hotkey, full on-chain identity v3 (name, description, contact email, GitHub, logo), mechanism/emission split, params (tempo, kappa, burn, max uids/validators). Verified SN44: registered 2024-08-06T19:54:12Z, first emission block 5,228,683, contact hello@wearescore.com. Block time 12.00s re-verified from two chain anchors (15 Dec). |
 | `/internal/v1/market/market-data/` | TAO spot, mcap, network_lock_cost (registration cost, live), volume |
 | `/internal/v1/subnets/weights/:netuid/` | validator weights per subnet (uid → weight), with block height |
 | `/internal/v1/subnets/neurons/` + `/:netuid/` | registration blocks, emission-enabled flags, snapshot data |
