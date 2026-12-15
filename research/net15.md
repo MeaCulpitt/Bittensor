@@ -2,6 +2,8 @@
 
 > Registry name was `De-Val` — updated to live chain name `ORO`.
 
+> **Start date (card footer): 2026-01** — current incarnation registered on chain (block 7,366,897, taostats 2026-12-15). Prior slot name not referenced on the card (spec v1.11).
+
 ## One-liner
 Owner describes it as: AI commerce agents [1]
 ## Product / service

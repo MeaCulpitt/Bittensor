@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SN13 — Data Universe</title>
+<style>
+  :root{
+    --bg:#0b0e13; --surface:#12161d; --surface2:#171c25; --border:#232a35;
+    --ink:#e6e9ee; --muted:#8b94a3; --accent:#e8b339; --accent-dim:#8a6a1f;
+    --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:var(--bg);color:var(--ink);font-family:var(--sans);padding:32px 16px}
+
+  .card{width:460px;max-width:94vw;height:660px;display:flex;flex-direction:column;
+        background:var(--surface);border:1px solid var(--border);
+        border-radius:14px;padding:26px 26px 20px}
+
+  .body{flex:1;display:flex;flex-direction:column;justify-content:center}
+
+  /* header */
+  .idrow{display:flex;align-items:center;gap:14px}
+  .logo{width:48px;height:48px;border-radius:10px;border:1px solid var(--border);
+        background:var(--surface2);object-fit:cover;flex:none;
+        display:flex;align-items:center;justify-content:center;
+        font-family:var(--mono);font-size:18px;color:var(--muted)}
+  h1{font-size:26px;font-weight:700;margin:0;letter-spacing:.01em}
+  .chip{font-family:var(--mono);font-size:12px;color:var(--accent);
+        border:1px solid var(--accent-dim);border-radius:5px;padding:3px 8px;
+        margin-left:auto;white-space:nowrap}
+  .cat{margin:12px 0 0;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+  .cat b{color:var(--ink);font-weight:600}
+  .tagline{margin:5px 0 12px;font-size:13.5px;font-style:italic;color:var(--muted)}
+
+  /* sections */
+  .sec{margin-top:13px}
+  .sec h2{font-family:var(--mono);font-size:10px;font-weight:500;text-transform:uppercase;
+          letter-spacing:.1em;color:var(--accent);margin:0 0 7px}
+  .sec ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+  .sec li{font-size:13px;line-height:1.5;color:var(--ink);padding-left:15px;position:relative}
+  .sec li::before{content:"▸";position:absolute;left:0;top:1px;color:var(--accent-dim);font-size:11px}
+  .sec li b{font-weight:650}
+  .sec li .dim{color:var(--muted)}
+
+  /* facts line */
+  .meta{margin-top:auto;padding-top:14px;border-top:1px solid var(--border);
+        font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8;text-wrap:balance;text-align:center}
+  .meta b{color:var(--ink);font-weight:600}
+
+  /* footer links */
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:10px;font-size:12.5px}
+  .links a{color:var(--accent);text-decoration:none}
+  .links a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="idrow">
+    <img class="logo" alt=""
+         src="https://www.macrocosmos.ai/images/mc_logo_black.png"
+         onerror="this.outerHTML='<div class=&quot;logo&quot;>D</div>'">
+    <h1>Data Universe</h1>
+    <span class="chip">SN13</span>
+  </div>
+  <p class="cat"><b>data-retrieval</b></p>
+  <p class="tagline">“Scraping the world's social media data”</p>
+
+  <div class="body">
+  <div class="sec">
+    <h2>What it does</h2>
+    <ul>
+      <li>Macrocosmos's social data pipeline: 55B+ rows from X, Reddit and YouTube — up to 80M new rows a day</li>
+      <li>Delivered as .csv or parquet, visualised in Nebula, sold through a dataset marketplace</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>Products</h2>
+    <ul>
+      <li><b>Dataset marketplace</b> <span class="dim">— 55B+ rows of social data</span></li>
+      <li><b>Nebula</b> <span class="dim">— interactive visualisation engine</span></li>
+      <li><b>API access</b> <span class="dim">— from $0.05/1K records; Astronaut $99/month</span></li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>Traction</h2>
+    <ul>
+      <li>55B+ rows · up to 80M new rows/day <span class="dim">(site, Dec 2026)</span></li>
+      <li>Pay-as-you-go live — API from $0.05/1K records</li>
+      <li>230 active miners · 8 validators (chain, Dec 2026)</li>
+    </ul>
+  </div>
+  </div>
+
+  <div class="meta">
+    <b>active</b> · <b>Dec 2023</b> · <b>Macrocosmos</b> · <b>0.00%</b> of emissions · <b>$2.8M</b> mcap
+  </div>
+
+  <div class="links">
+    <a href="https://datauniverse.macrocosmos.ai/" target="_blank" rel="noopener">datauniverse.macrocosmos.ai</a>
+    <a href="https://github.com/macrocosm-os/data-universe" target="_blank" rel="noopener">github</a>
+  </div>
+</div>
+
+</body>
+</html>

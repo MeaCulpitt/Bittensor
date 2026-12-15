@@ -2,6 +2,8 @@
 
 > Registry name was `Unknown` — updated to live chain name `Pocket`.
 
+> **Start date (card footer): 2026-11** — current incarnation registered on chain (block 9,514,325, taostats 2026-12-15). Prior slot name not referenced on the card (spec v1.11).
+
 ## One-liner
 Owner describes it as: Personal RSI AI agents with their own cloud computer. [1]
 ## Product / service

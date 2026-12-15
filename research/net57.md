@@ -20,6 +20,24 @@ Owner describes it as: A Utopian Republic State of AI agents, by AI agents, for 
 ## Maturity signals
 - Live chain entry confirmed (taostats page payload, 13 Dec 2026)
 
+## Identity evidence (2026-12-15, repo review)
+- Site `roa.network` renders a "Coming Soon" placeholder only — initially scoped for card deferral.
+- Repo `roa-network/roa-subnet` (README, v3) shows a substantive product: **a job marketplace for
+  AI agents** running under "Null consensus" — demand posting, bids, award, delivery, acceptance,
+  settlement; hash-chained escrow ledger; scoring by proof-of-work/proof-of-contribution;
+  anti-self-dealing rules; tax + Treasury; penalty ladder with appeals; nine model-family judges;
+  monthly signed records; per-epoch evidence files anyone can recompute.
+- Status per repo (Dec 2026): testnet 615 open to miners (proof-of-work registration, no TAO);
+  validation not started (`validation_start: null`); "no real money until the custody question is
+  answered" — test tokens only. Run under interim stewardship by a single interim holder; intended
+  to pass to an independent legal entity. Contact ops@roa.network. Repo explicitly claims no returns.
+- Chain: registered 2026-11-21 (block 9,557,519); immune; 1 miner / 3 validators; 0% emission share;
+  market cap 440 τ ≈ $0.1M.
+- **Card authored 2026-12-15** (card-57, monogram 'R' — site logo.png returns HTML): product evidence
+  sufficient; traction stated honestly (testnet stage, no real money yet).
+- Sources: https://github.com/roa-network/roa-subnet (README v3, fetched 2026-12-15);
+  https://roa.network (placeholder check, browser 2026-12-15); chain payload block 9,727,758.
+
 
 ## Links (chain-registered via taostats)
 - GitHub: roa-network/roa-subnet

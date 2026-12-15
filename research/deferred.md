@@ -1,0 +1,50 @@
+# Deferred subnets — no verifiable product evidence
+
+Per card-spec edge-case rule: no card is authored without product evidence. These two
+netuids are documented here instead. Chain data as of block 9,726,563 (2026-12-15).
+
+## SN16 — name Unknown
+- Chain name: "Unknown" (taostats); TMC detail payload carries no name and no description.
+- No operator site found; `last_commit_at` = None; no GitHub repo discoverable.
+- Registered 2024-04-15 (TMC); chain re-registered 2026-10-29. Symbol π. 1 mechanism.
+- Market cap ~368 τ ≈ $0.05M; price rank 138/139.
+- **Deferred:** nothing verifiable to put on a card.
+
+## SN29 — hoτfloaτ (chain name)
+- Chain identity description: "Inference optimization". 2 mechanisms. Registered 2024-06 (TMC).
+- Symbol ϑ. Market cap ~5,935 τ ≈ $0.9M. Active.
+- `hotfloat.io` unreachable; no Wayback copy found.
+- Chain-declared repo `coldint/hotfloat`: README is 100% Cacheon (SN14) marketing — zero
+  mentions of hotfloat/SN29. Repo identity drift; the slot previously hosted Coldint (learning subnet)
+  per third-party search results.
+- **Deferred:** identity unverifiable; card would be fabricated.
+
+---
+*Batch 31–50 additions (chain data block 9,727,092, 2026-12-15).*
+
+## SN33 — name "SN33" (placeholder)
+- Chain name is the literal placeholder "SN33". No identity description, no GitHub repo,
+  no subnet URL, no logo. 1 miner / 6 validators, 0% emission share.
+- Market cap 18,552 τ ≈ $2.8M (TMC rank 50) — capital exists, but zero product evidence.
+- **Deferred:** nothing verifiable to put on a card.
+
+## SN43 — Graphite
+- Chain description: "A decentralized network for solving graph optimization problems, built
+  on Bittensor." That single line is the entire product statement.
+- Repo `GraphiteAI/Graphite-Subnet` (★14) is README boilerplate only: badges, philosophy
+  sections (Accessibility / Innovation / Communication), version 0.0.0; last pushed 2025-10-12.
+- No operator site, no docs, no metrics, no traction evidence. 5 miners / 7 validators, 0% emission.
+- Market cap 21,016 τ ≈ $3.1M (TMC rank 45).
+- **Deferred:** one unverifiable self-declared line + a stale boilerplate repo is not product evidence.
+
+---
+*Batch 50–70 additions (chain data block 9,727,758, 2026-12-15).*
+
+## SN59 — name "Unknown"
+- Chain name "Unknown". No identity description, no subnet URL, no GitHub repo, no logo,
+  no Twitter. Symbol د. Registered 2026-08-27 (block 8,938,771).
+- 1 miner / 5 validators, not immune, 0.08% emission share.
+- Market cap 1,946 τ ≈ $0.3M.
+- **Deferred:** zero identity — nothing verifiable to put on a card (same class as SN16/SN33).
+- Note: SN57 Roa was initially scoped for deferral here (placeholder site) but was carded
+  after its repo showed substantive v3 product evidence — see net57.md.
