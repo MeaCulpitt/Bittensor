@@ -80,3 +80,28 @@ netuids are documented here instead. Chain data as of block 9,726,563 (2026-12-1
 - Third-party lead (taoscale.com guide) names SN109 "Academia" — unverified; that site never
   mentions Bittensor and the chain record confirms nothing. Lead noted, not used.
 - **Deferred:** zero verifiable identity — nothing cardable (same class as SN16/SN33/SN59).
+
+---
+*Batch 111–139 additions (chain data block 9,728,603, 2026-12-15).*
+
+## SN134 — name "Unknown"
+- Chain record carries zero identity: name "Unknown", no description, no GitHub repo, no subnet
+  URL, no logo, no Twitter. Symbol Ⰰ. Registered 2026-12-06 (block 9,660,010).
+- 1 miner / 3 validators, **immune**, 0% emission share.
+- Market cap 163.27 τ ≈ $23,582 (TAO/USD 144.43).
+- **Deferred:** zero verifiable identity — nothing cardable (same class as SN16/SN33/SN59/SN109).
+
+## SN138 — name "Unknown"
+- Chain record carries zero identity: name "Unknown", no description, no GitHub repo, no subnet
+  URL, no logo, no Twitter. Symbol Ⰴ. Registered 2026-12-13 (block 9,714,795).
+- 1 miner / 2 validators, **immune**, 0% emission share.
+- Market cap 183.26 τ ≈ $26,469 (TAO/USD 144.43).
+- **Deferred:** zero verifiable identity — nothing cardable (same class as SN16/SN33/SN59/SN109).
+
+## SN139 — Tisney
+- Chain name "Tisney" only: no description, no GitHub repo, no subnet URL, no logo, no Twitter.
+  Symbol Ⰵ. Registered 2026-12-15 (block 9,728,335) — hours before the batch pull.
+- **0 miners / 0 validators**, **immune**, 0% emission share.
+- Market cap 193.08 τ ≈ $27,887 (TAO/USD 144.43).
+- **Deferred:** a name with no product evidence and zero participation — nothing cardable.
+  Re-check when description/repo/URL appear on chain.

@@ -2,9 +2,11 @@
 
 One structured profile per live Bittensor subnet: product/service, mechanics, token flow, maturity signals, and source confidence. Profiles live at `research/net<N>.md` and follow `templates/subnet-template.md`.
 
-## Status — 14 Dec 2026
-- **139/139 live netuids (0–138)** have profile files.
-- A Taostats live snapshot was added to all 139 profiles at **2026-12-14 04:24:48 UTC, block 9,718,165**: alpha price, TAO/USD-estimated market cap, pool reserves, 24-hour volume, emission share, and estimated TAO/day.
+## Status — 15 Dec 2026
+- **140/140 live netuids (0–139)** have profile files. SN139 registered 15 Dec 2026.
+- Card deck: **128 cards** at `site/cards/` — every live subnet except root (SN0) and the 11 deferred (zero-identity or no product evidence): SN16, SN29, SN33, SN43, SN59, SN72, SN73, SN109, SN134, SN138, SN139 — see `research/deferred.md`. Spec v1.11, 460×660.
+- Latest chain pull: block **9,728,603** (2026-12-15), TAO/USD **144.43**. Batch artifacts: `research/chain_table_91_110_2026-12-15.json`, `research/chain_table_111_139_2026-12-15.json`.
+- A Taostats live snapshot was added to all profiles at **2026-12-14 04:24:48 UTC, block 9,718,165**: alpha price, TAO/USD-estimated market cap, pool reserves, 24-hour volume, emission share, and estimated TAO/day.
 - The row-level snapshot and calculation notes are in `research/live_token_flow_2026-12-14.json`.
 - Re-parsed live on-chain identity descriptions: **126 of 138 non-root subnets** had a description. Missing descriptions remain explicitly unknown; present descriptions are marked owner-published, not independently validated. The map is `research/live_descs.json`.
 - Existing richer product research was preserved; 126 placeholder product sections and owner-description one-liners were filled from live identity text where available. Missing live descriptions remain explicitly unknown. This does not replace implementation/documentation review.
