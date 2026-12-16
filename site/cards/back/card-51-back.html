@@ -46,8 +46,8 @@
   .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
            border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:4px 13px}
 
-  .tl{position:relative;margin:14px 4px 18px 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
-      display:flex;flex-direction:column;gap:11px}
+   .tl{position:relative;margin:8px 4px 0 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
+      display:flex;flex-direction:column;gap:5px}
   .ev{position:relative}
   .ev::before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;
               background:#131b30;border:2px solid var(--violet)}
@@ -55,39 +55,56 @@
   .when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.05em}
   .what{font-size:11.8px;line-height:1.42;margin-top:2px;color:var(--ink)}
   .what b{font-weight:650}
-  .sec{margin-top:26px}
 </style></head><body>
 <div class="card">
   <div class="idrow">
-    <img class="logo" src="https://lium.io/web-app-manifest-512x512.png" alt="">
+    <img class="logo" src="https://lium.io/favicon.svg" alt=""
+         onerror="this.outerHTML='<div class=&quot;logo&quot; style=&quot;font-family:var(--mono);display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--muted)&quot;>L</div>'">
     <h1>lium.io</h1>
     <span class="chip">SN51 · REVERSE</span>
   </div>
   <p class="cat">identity &amp; history</p>
+
   <div class="tl">
-    <div class="ev ">
+    <div class="ev">
       <div class="when">Early 2024</div>
-      <div class="what">Platform takes shape pre-launch: public rental web UI (Jan), confidential VMs (Feb), REST API + Python SDK.</div>
+      <div class="what">Platform takes shape pre-launch: public GPU-rental web interface (Jan),
+      confidential-VM support (Feb), full <b>REST API + Python SDK</b> (Feb).</div>
     </div>
-    <div class="ev ">
+
+    <div class="ev">
       <div class="when">Nov 2024</div>
-      <div class="what">Launches on SN51 as <b>Celium</b>; onboards ≈500 H100s in month one.</div>
+      <div class="what">Launches on SN51 as <b>Celium</b>; onboards ≈<b>500 H100s</b> in the
+      first month — one of the first compute-focused subnets.</div>
     </div>
-    <div class="ev ">
+
+    <div class="ev">
       <div class="when">Feb 13, 2025</div>
-      <div class="what">Mainnet: first validator-checked GPU nodes.</div>
+      <div class="what">Mainnet: first GPU nodes connected and validator-checked.</div>
     </div>
-    <div class="ev ">
+
+    <div class="ev">
       <div class="when">Q2 2025</div>
-      <div class="what"><b>lium CLI</b> + docs ship; registry lineage Compute Subnet → Celium → lium.io.</div>
+      <div class="what"><b>lium CLI</b> + docs released; rentals open to the public.
+      Same-team lineage shows three registry names: Compute Subnet → Celium → lium.io.</div>
     </div>
-    <div class="ev ">
+
+    <div class="ev">
       <div class="when">Late 2025</div>
-      <div class="what">Peaks at ~6–7% of all Bittensor emissions; burns 174,210 α ≈ $4.4M in one event.</div>
+      <div class="what">Grows to <b>~6–7% of all Bittensor emissions</b>; burns
+      <b>174,210 α tokens ≈ $4.4M</b> in a single burn event.</div>
     </div>
-    <div class="ev ">
-      <div class="when">Sep 2026</div>
-      <div class="what">Overtakes Chutes to become the #1 subnet by price and mcap ($964k billed monthly revenue, record 14,499 tok/s B200).</div>
+
+    <div class="ev">
+      <div class="when">Q1 2026</div>
+      <div class="what">Rental revenue passes incentive value: <b>~$432k/month</b> (~$600/hr),
+      the highest of any Bittensor subnet.</div>
+    </div>
+
+    <div class="ev now">
+      <div class="when">NOW<span class="tier"> · CURRENT</span></div>
+      <div class="what"><b>254 GPU pods</b> listed (H100→B200), per-second billing,
+      agent-first CLI/API stack — the largest compute subnet by mcap.</div>
     </div>
   </div>
 
@@ -97,5 +114,5 @@
     <p class="lead" style="font-style:italic">&ldquo;Time is money.&rdquo;</p>
     <p class="note">— Benjamin Franklin</p>
   </div>
-  <div class="meta"><b>active</b> · <b>Oct 2024</b> · <b>Datura</b> · <b>11.96%</b> of emissions · <b>$75.1M</b> mcap</div>
+  <div class="meta"><b>active</b> · <b>Oct 2024</b> · <b>Datura AI Corp</b> · <b>$75.1M</b>&nbsp;mcap</div>
 </div></body></html>
