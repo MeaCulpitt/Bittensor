@@ -1,78 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SN136 — Livedreams</title>
 <style>
-  :root{
-    --bg:#0b0e13; --surface:#12161d; --surface2:#171c25; --border:#232a35;
-    --ink:#e6e9ee; --muted:#8b94a3; --accent:#e8b339; --accent-dim:#8a6a1f;
-    --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-  }
+  :root{--ink:#f3f5fb;--muted:rgba(226,232,250,.72);--glass:rgba(255,255,255,.08);
+        --glass-line:rgba(255,255,255,.16);--mint:#7ef0c9;--violet:#a78bfa;
+        --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Helvetica,Arial,sans-serif;
+        --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
   *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
-       background:var(--bg);color:var(--ink);font-family:var(--sans);padding:32px 16px}
-
-  .card{width:460px;max-width:94vw;height:660px;display:flex;flex-direction:column;
-        background:var(--surface);border:1px solid var(--border);
-        border-radius:14px;padding:26px 26px 20px}
-
-  .body{flex:1;display:flex;flex-direction:column;justify-content:center}
-
-  /* header */
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;
+       font-family:var(--sans);
+       background:#0d1220}
+  .card{width:460px;height:660px;border-radius:26px;color:var(--ink);padding:30px 28px 20px;
+        display:flex;flex-direction:column;position:relative;overflow:hidden;
+        background:
+          radial-gradient(90% 70% at 85% -10%, rgba(167,139,250,.55) 0%, transparent 55%),
+          radial-gradient(80% 60% at 0% 100%, rgba(126,240,201,.38) 0%, transparent 50%),
+          radial-gradient(120% 100% at 50% 40%, #131b30 0%, #0d1220 75%);
+        border:1px solid var(--glass-line);
+        box-shadow:0 30px 80px -24px rgba(120,110,255,.35)}
   .idrow{display:flex;align-items:center;gap:14px}
-  .logo{width:48px;height:48px;border-radius:10px;border:1px solid var(--border);
-        background:var(--surface2);object-fit:cover;flex:none;
-        display:flex;align-items:center;justify-content:center;
-        font-family:var(--mono);font-size:18px;color:var(--muted)}
-  h1{font-size:26px;font-weight:700;margin:0;letter-spacing:.01em}
-  .chip{font-family:var(--mono);font-size:12px;color:var(--accent);
-        border:1px solid var(--accent-dim);border-radius:5px;padding:3px 8px;
-        margin-left:auto;white-space:nowrap}
-  .cat{margin:12px 0 0;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
-  .cat b{color:var(--ink);font-weight:600}
-  .tagline{margin:5px 0 12px;font-size:13.5px;font-style:italic;color:var(--muted)}
-
-  /* sections */
-  .sec{margin-top:13px}
-  .sec h2{font-family:var(--mono);font-size:10px;font-weight:500;text-transform:uppercase;
-          letter-spacing:.1em;color:var(--accent);margin:0 0 7px}
-  .sec ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
-  .sec li{font-size:13px;line-height:1.5;color:var(--ink);padding-left:15px;position:relative}
-  .sec li::before{content:"▸";position:absolute;left:0;top:1px;color:var(--accent-dim);font-size:11px}
-  .sec li b{font-weight:650}
-  .sec li .dim{color:var(--muted)}
-
-  /* facts line */
-  .meta{margin-top:auto;padding-top:14px;border-top:1px solid var(--border);
-        font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8;text-wrap:balance;text-align:center}
-  .meta b{color:var(--ink);font-weight:600}
-
-  /* footer links */
-  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:10px;font-size:12.5px}
-  .links a{color:var(--accent);text-decoration:none}
-  .links a:hover{text-decoration:underline}
-</style>
-</head>
-<body>
-
+  .logo{width:52px;height:52px;border-radius:15px;object-fit:cover;background:rgba(255,255,255,.1);
+        border:1px solid var(--glass-line)}
+  h1{font-size:27px;font-weight:750;margin:0;letter-spacing:-.02em}
+  .chip{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--mint);
+        background:rgba(126,240,201,.12);border:1px solid rgba(126,240,201,.4);border-radius:999px;padding:5px 12px}
+  .cat{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:10px}
+  .cat b{color:var(--violet);font-weight:600}
+  .sec{margin-top:12px;background:var(--glass);border:1px solid var(--glass-line);
+       border-radius:14px;padding:11px 15px}
+  .sec h2{font-family:var(--mono);font-size:9.5px;font-weight:600;text-transform:uppercase;
+          letter-spacing:.14em;color:var(--mint);margin:0 0 7px;display:flex;align-items:center;gap:6px}
+  .sec h2::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--violet)}
+  p.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
+  ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+  li{font-size:12.5px;line-height:1.5;padding-left:16px;position:relative;color:var(--ink)}
+  li::before{content:"›";position:absolute;left:2px;top:-1px;color:var(--violet);font-weight:700}
+  li b{font-weight:650}
+  .dim{color:var(--muted)}
+  .note{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:7px}
+  .meta{margin-top:auto;padding-top:10px;text-align:center;font-family:var(--mono);font-size:10.5px;
+        color:var(--muted);line-height:1.7}
+  .meta b{color:var(--ink)}
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 14px;margin-top:4px;font-size:12px}
+  .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
+           border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:3px 11px}
+</style></head><body>
 <div class="card">
   <div class="idrow">
-    <img class="logo" alt=""
-         src="https://livedreams.ai/brand/logo-mark-on-black.png"
-         onerror="this.outerHTML='<div class=&quot;logo&quot;>L</div>'">
+    <img class="logo" src="https://livedreams.ai/brand/logo-mark-on-black.png" alt="">
     <h1>Livedreams</h1>
     <span class="chip">SN136</span>
   </div>
-  <p class="cat"><b>media-gen</b></p>
-  <p class="tagline">“Your dreams, made real — uncensored AI studio for adults”</p>
+  <p class="cat">category · <b>media-gen</b> · “Your dreams, made real — uncensored AI studio for adults”</p>
 
-  <div class="body">
   <div class="sec">
     <h2>What it does</h2>
-    <ul>
+<ul>
       <li>Uncensored AI image and video studio — one sentence or one photo in, generated content out</li>
       <li>AI companions and real-time avatars, with real product demand</li>
       <li>One account across image, video, companion and avatar modes — no separate apps</li>
@@ -81,7 +65,7 @@
 
   <div class="sec">
     <h2>Products</h2>
-    <ul>
+<ul>
       <li><b>Image + video generation</b> <span class="dim">— uncensored studio for adults (18+)</span></li>
       <li><b>Companions + avatars</b> <span class="dim">— AI companions and real-time avatars</span></li>
       <li><b>Card + crypto billing</b> <span class="dim">— pay by card through Telegram or crypto</span></li>
@@ -90,21 +74,16 @@
 
   <div class="sec">
     <h2>Traction</h2>
-    <ul>
+<ul>
       <li>Immune status · 1 active miner (chain, Dec 2026)</li>
       <li>Studio live with age gate <span class="dim">(site)</span></li>
       <li>Decentralised model supply behind the product <span class="dim">(chain)</span></li>
     </ul>
   </div>
-  </div>
 
-  <div class="meta">
-    <b>immune</b> · <b>Dec 2026</b> · <b>Livedreams</b> · <b>0.00%</b> of emissions · <b>$0.1M</b> mcap
-  </div>
-
+  <div class="meta"><b>immune</b> · <b>Dec 2026</b> · <b>Livedreams</b> · <b>0.00%</b> of emissions · <b>$0.1M</b> mcap</div>
   <div class="links">
     <a href="https://livedreams.ai" target="_blank" rel="noopener">livedreams.ai</a>
-  </div></div>
-
-</body>
-</html>
+  </div>
+</div>
+</body></html>

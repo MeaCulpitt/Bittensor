@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SN2 look 5 — Swiss Red</title>
+<style>
+  :root{--bg:#eef0f2;--card:#ffffff;--ink:#101114;--muted:#74787f;--red:#e0281e;
+    --sans:"Helvetica Neue",Helvetica,-apple-system,BlinkMacSystemFont,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);font-family:var(--sans);padding:20px}
+  .card{width:460px;height:660px;background:var(--card);color:var(--ink);padding:0;
+        display:flex;flex-direction:column;border-radius:2px;overflow:hidden;
+        box-shadow:0 18px 50px -18px rgba(16,17,20,.35)}
+  .top{background:var(--red);color:#fff;padding:22px 26px 18px}
+  .idrow{display:flex;align-items:flex-start;gap:12px}
+  .logo{width:46px;height:46px;object-fit:cover;background:#fff;border-radius:3px;padding:2px}
+  h1{font-size:34px;font-weight:800;margin:0;line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
+  .chip{margin-left:auto;font-family:var(--mono);font-weight:700;font-size:12px;color:var(--red);
+        background:#fff;padding:4px 9px;border-radius:2px;height:fit-content}
+  .cat{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;opacity:.92}
+  .body{flex:1;padding:20px 26px 14px;display:flex;flex-direction:column}
+  h2{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin:0 0 6px;color:var(--red)}
+  p{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
+  ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px}
+  li{font-size:12.5px;line-height:1.5;display:flex;gap:9px}
+  li .n{font-family:var(--mono);font-size:10.5px;color:var(--muted);padding-top:1px;min-width:16px}
+  li b{font-weight:700}
+  li .dim{color:var(--muted)}
+  .divider{border:none;border-top:1px solid #dcdee2;margin:15px 0}
+  .note{font-size:10.5px;color:var(--muted);margin-top:7px}
+  .meta{margin-top:auto;padding:14px 26px;border-top:1px solid #dcdee2;display:flex;
+        justify-content:space-between;align-items:center;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+  .meta b{color:var(--ink)}
+  .links a{color:var(--ink);text-decoration:none;font-weight:600;margin-left:13px;
+           border-bottom:2px solid var(--red);padding-bottom:1px}
+</style></head><body>
+<div class="card">
+  <div class="top">
+    <div class="idrow">
+      <img class="logo" src="https://danilabs.ai/assets/avatar.png" alt="">
+      <h1>Dani<br>Labs</h1>
+      <span class="chip">SN2</span>
+    </div>
+    <p class="cat">inference — “fast, affordable ai”</p>
+  </div>
+
+  <div class="body">
+    <h2>What it does</h2>
+    <p>Runs open AI models behind one fast, cost-efficient API — serving is scored on speed and quality, and the best gets rewarded on-chain.</p>
+
+    <hr class="divider">
+
+    <h2>Models served via the DANI API</h2>
+    <ul>
+      <li><span class="n">01</span><span><b>GLM-5.3-Flash</b> <span class="dim">— Zhipu model · text &amp; reasoning; Regular &amp; Batch</span></span></li>
+      <li><span class="n">02</span><span><b>GPT-OSS-20B</b> <span class="dim">— OpenAI model · fast text generation</span></span></li>
+      <li><span class="n">03</span><span><b>MiniMax H3</b> <span class="dim">— MiniMax model · short video generation</span></span></li>
+    </ul>
+    <p class="note">Third-party foundation models hosted and scored by the subnet’s own gateway.</p>
+
+    <hr class="divider">
+
+    <h2>Traction</h2>
+    <ul>
+      <li><span class="n">01</span><span><b>Public speed benchmark</b> <span class="dim">(Nov 28, 2026) — median 1.31 s to first token, 50 long prompts, JSON report published</span></span></li>
+      <li><span class="n">02</span><span>Batch mode, streaming &amp; playground live</span></li>
+      <li><span class="n">03</span><span><b>Scoring code open source</b> <span class="dim">(Dec 11, 2026)</span></span></li>
+    </ul>
+
+    <div class="meta">
+      <span><b>active</b> · Apr 2024 · <b>0.00%</b> emissions · <b>$2.2M</b> mcap</span>
+      <span class="links"><a href="https://danilabs.ai/">site</a><a href="https://github.com/DaniLabsAI/subnet">github</a></span>
+    </div>
+  </div>
+</div>
+</body></html>

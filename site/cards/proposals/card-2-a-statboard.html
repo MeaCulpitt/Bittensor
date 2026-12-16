@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SN2 DaniLabs — stat board</title>
+<style>
+  :root{--bg:#0b0e13;--surface:#12161d;--surface2:#171c25;--border:#232a35;
+    --ink:#e6e9ee;--muted:#8b94a3;--accent:#e8b339;--accent-dim:#8a6a1f;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans)}
+  .card{width:460px;height:660px;display:flex;flex-direction:column;background:var(--surface);
+       border:1px solid var(--border);border-radius:14px;padding:24px 24px 18px}
+  .idrow{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .logo{width:44px;height:44px;border-radius:10px;border:1px solid var(--border);object-fit:cover;background:var(--surface2)}
+  h1{font-size:24px;font-weight:700;margin:0}
+  .chip{font-family:var(--mono);font-size:12px;color:var(--accent);border:1px solid var(--accent-dim);
+        border-radius:5px;padding:3px 8px;margin-left:auto}
+  .stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--border);
+         border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:16px}
+  .stat{background:var(--surface2);padding:12px 10px;text-align:center}
+  .stat .v{font-family:var(--mono);font-size:17px;font-weight:650;color:var(--ink)}
+  .stat .k{font-family:var(--mono);font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:4px}
+  .stat.hero .v{color:var(--accent)}
+  .sec h2{font-family:var(--mono);font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;
+          color:var(--accent);margin:0 0 7px}
+  .sec{margin-top:14px}
+  .sec ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+  .sec li{font-size:12.5px;line-height:1.45;padding-left:15px;position:relative}
+  .sec li::before{content:"▸";position:absolute;left:0;top:1px;color:var(--accent-dim)}
+  .dim{color:var(--muted)}
+  .lead{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink)}
+  .meta{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);font-family:var(--mono);
+        font-size:11px;color:var(--muted);text-align:center;line-height:1.8}
+  .meta b{color:var(--ink)}
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:9px;font-size:12.5px}
+  .links a{color:var(--accent);text-decoration:none}
+</style></head><body>
+<div class="card">
+  <div class="idrow">
+    <img class="logo" src="https://danilabs.ai/assets/avatar.png" alt="">
+    <h1>DaniLabs</h1><span class="chip">SN2</span>
+  </div>
+
+  <div class="stats">
+    <div class="stat hero"><div class="v">$2.2M</div><div class="k">mcap</div></div>
+    <div class="stat"><div class="v">β · 0.00%</div><div class="k">emissions</div></div>
+    <div class="stat"><div class="v">Apr ’24</div><div class="k">live since</div></div>
+  </div>
+
+  <div class="sec">
+    <h2>What it does</h2>
+    <p class="lead">Runs open AI models behind one fast, cost-efficient API — serving is scored on speed and quality, best gets rewarded on-chain.</p>
+  </div>
+
+  <div class="sec">
+    <h2>Models served via the DANI API</h2>
+    <ul>
+      <li><b>GLM-5.3-Flash</b> <span class="dim">— Zhipu · text &amp; reasoning</span></li>
+      <li><b>GPT-OSS-20B</b> <span class="dim">— OpenAI · fast text</span></li>
+      <li><b>MiniMax H3</b> <span class="dim">— MiniMax · short video</span></li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>Proof it works</h2>
+    <ul>
+      <li><b>1.31 s</b> median to first token <span class="dim">— public benchmark of 50 long prompts, Nov 28 2026</span></li>
+      <li>Benchmark report published as JSON · scoring code open-source Dec 11 2026</li>
+    </ul>
+  </div>
+
+  <div class="meta"><b>active</b> · inference · registered Apr 2024 · block-verified</div>
+  <div class="links">
+    <a href="https://danilabs.ai/">danilabs.ai</a>
+    <a href="https://danilabs.ai/passage/docs/">docs</a>
+    <a href="https://github.com/DaniLabsAI/subnet">github</a>
+  </div>
+</div>
+</body></html>

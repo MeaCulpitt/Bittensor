@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SN2 look 2 — Neo-brutal</title>
+<style>
+  :root{--bg:#e9e4d8;--card:#fdfbf5;--ink:#141414;--yellow:#ffd400;--blue:#2f5bff;
+    --sans:"Arial Black","Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);font-family:var(--sans);padding:20px}
+  .card{width:460px;height:660px;background:var(--card);color:var(--ink);
+        border:3px solid var(--ink);border-radius:0;box-shadow:10px 10px 0 var(--ink);
+        padding:0;display:flex;flex-direction:column}
+  .band{background:var(--yellow);border-bottom:3px solid var(--ink);padding:14px 22px;
+        display:flex;align-items:center;gap:12px}
+  .logo{width:44px;height:44px;border-radius:50%;object-fit:cover;border:3px solid var(--ink);background:#fff}
+  h1{font-size:26px;font-weight:900;margin:0;letter-spacing:-.02em;text-transform:uppercase}
+  .chip{margin-left:auto;font-family:var(--mono);font-weight:700;font-size:13px;background:var(--ink);color:var(--yellow);padding:5px 10px}
+  .inner{flex:1;padding:20px 22px 16px;display:flex;flex-direction:column;gap:16px}
+  .sec{border:2.5px solid var(--ink);padding:12px 14px;background:#fff}
+  .sec h2{margin:-24px 0 8px -4px;display:inline-block;font-size:11px;font-weight:900;text-transform:uppercase;
+          letter-spacing:.06em;background:var(--blue);color:#fff;padding:3px 10px;border:2.5px solid var(--ink)}
+  .sec p{margin:6px 0 0;font-size:12.5px;line-height:1.55;font-family:Helvetica,Arial,sans-serif}
+  ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+  li{font-size:12.5px;line-height:1.5;font-family:Helvetica,Arial,sans-serif;padding-left:18px;position:relative}
+  li::before{content:"■";position:absolute;left:0;top:1px;color:var(--blue);font-size:10px}
+  li b{font-weight:800;font-family:var(--mono)}
+  li .dim{color:#666}
+  .note{font-size:10.5px;color:#666;margin-top:8px;font-family:var(--mono)}
+  .stats{display:flex;gap:10px}
+  .stat{flex:1;border:2.5px solid var(--ink);padding:8px 6px;text-align:center;background:#fff}
+  .stat .v{font-family:var(--mono);font-weight:700;font-size:15px}
+  .stat .k{font-size:9px;font-weight:900;text-transform:uppercase;margin-top:3px;color:#666}
+  .meta{padding-top:12px;border-top:3px solid var(--ink);display:flex;justify-content:space-between;
+        align-items:center;font-family:var(--mono);font-size:10.5px}
+  .links a{color:var(--ink);text-decoration:none;font-weight:700;border-bottom:2px solid var(--yellow)}
+</style></head><body>
+<div class="card">
+  <div class="band">
+    <img class="logo" src="https://danilabs.ai/assets/avatar.png" alt="">
+    <h1>DaniLabs</h1>
+    <span class="chip">SN2</span>
+  </div>
+
+  <div class="inner">
+    <div class="stats">
+      <div class="stat"><div class="v">$2.2M</div><div class="k">mcap</div></div>
+      <div class="stat"><div class="v">0.00%</div><div class="k">emissions</div></div>
+      <div class="stat"><div class="v">1.31s</div><div class="k">median TTFT</div></div>
+    </div>
+
+    <div class="sec"><h2>What it does</h2>
+      <p>Runs open AI models behind one fast, cost-efficient API — serving is scored on speed and quality, and the best gets rewarded on-chain.</p>
+    </div>
+
+    <div class="sec"><h2>Models served · DANI API</h2>
+      <ul>
+        <li><b>GLM-5.3-Flash</b> — Zhipu model · text &amp; reasoning</li>
+        <li><b>GPT-OSS-20B</b> — OpenAI model · fast text generation</li>
+        <li><b>MiniMax H3</b> — MiniMax model · short video generation</li>
+      </ul>
+      <p class="note">// third-party foundation models hosted &amp; scored by DANI’s gateway</p>
+    </div>
+
+    <div class="sec"><h2>Traction</h2>
+      <ul>
+        <li>Public speed benchmark Nov 28 ’26 <span class="dim">— report published as JSON</span></li>
+        <li>Batch, streaming &amp; playground live</li>
+        <li>Scoring code open source Dec 11 ’26</li>
+      </ul>
+    </div>
+
+    <div class="meta">
+      <span>active · inference · since Apr 2024</span>
+      <span class="links"><a href="https://danilabs.ai/">danilabs.ai</a> · <a href="https://github.com/DaniLabsAI/subnet">github</a></span>
+    </div>
+  </div>
+</div>
+</body></html>

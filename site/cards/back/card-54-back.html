@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SN54 — Yanez — history (back)</title>
+<style>
+  :root{--ink:#f3f5fb;--muted:rgba(226,232,250,.72);--glass:rgba(255,255,255,.08);
+        --glass-line:rgba(255,255,255,.16);--mint:#7ef0c9;--violet:#a78bfa;
+        --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Helvetica,Arial,sans-serif;
+        --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;
+       font-family:var(--sans);
+       background:#0d1220}
+  .card{width:460px;height:660px;border-radius:26px;color:var(--ink);padding:30px 28px 20px;
+        display:flex;flex-direction:column;position:relative;overflow:hidden;
+        background:
+          radial-gradient(90% 70% at 85% -10%, rgba(167,139,250,.55) 0%, transparent 55%),
+          radial-gradient(80% 60% at 0% 100%, rgba(126,240,201,.38) 0%, transparent 50%),
+          radial-gradient(120% 100% at 50% 40%, #131b30 0%, #0d1220 75%);
+        border:1px solid var(--glass-line);
+        box-shadow:0 30px 80px -24px rgba(120,110,255,.35)}
+  .idrow{display:flex;align-items:center;gap:14px}
+  .logo{width:52px;height:52px;border-radius:15px;object-fit:cover;background:rgba(255,255,255,.1);
+        border:1px solid var(--glass-line)}
+  h1{font-size:27px;font-weight:750;margin:0;letter-spacing:-.02em}
+  .chip{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--mint);
+        background:rgba(126,240,201,.12);border:1px solid rgba(126,240,201,.4);border-radius:999px;padding:5px 12px}
+  .cat{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:10px}
+  .cat b{color:var(--violet);font-weight:600}
+  .sec{margin-top:16px;background:var(--glass);border:1px solid var(--glass-line);
+       border-radius:16px;padding:13px 16px}
+  .sec h2{font-family:var(--mono);font-size:9.5px;font-weight:600;text-transform:uppercase;
+          letter-spacing:.14em;color:var(--mint);margin:0 0 7px;display:flex;align-items:center;gap:6px}
+  .sec h2::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--violet)}
+  p.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
+  ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+  li{font-size:12.5px;line-height:1.5;padding-left:16px;position:relative;color:var(--ink)}
+  li::before{content:"›";position:absolute;left:2px;top:-1px;color:var(--violet);font-weight:700}
+  li b{font-weight:650}
+  .dim{color:var(--muted)}
+  .note{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:7px}
+  .meta{margin-top:auto;padding-top:14px;text-align:center;font-family:var(--mono);font-size:10.5px;
+        color:var(--muted);line-height:1.8}
+  .meta b{color:var(--ink)}
+  .links{display:flex;justify-content:center;gap:18px;margin-top:6px;font-size:12.5px}
+  .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
+           border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:4px 13px}
+
+  /* back-face additions */
+  .tl{position:relative;margin:16px 4px 0 8px;padding-left:24px;border-left:2px solid rgba(255,255,255,.14);
+      display:flex;flex-direction:column;gap:14px}
+  .ev{position:relative}
+  .ev::before{content:"";position:absolute;left:-31px;top:5px;width:11px;height:11px;border-radius:50%;
+              background:#131b30;border:2px solid var(--violet)}
+  .ev.now::before{background:var(--mint);border-color:var(--mint)}
+  .when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.06em}
+  .what{font-size:12.5px;line-height:1.5;margin-top:3px;color:var(--ink)}
+  .tier{font-family:var(--mono);font-size:9px;color:var(--muted);border:1px solid var(--glass-line);
+        border-radius:4px;padding:1px 6px;margin-left:7px;vertical-align:1px}
+</style></head><body>
+<div class="card">
+  <div class="idrow">
+    <img class="logo" src="https://raw.githubusercontent.com/yanez-compliance/MIID-subnet/main/Yanez%20AI%20Logo%20-%20Icon%20-%20Outline%20Glow.png" alt="">
+    <h1>Yanez</h1>
+    <span class="chip">SN54 · REVERSE</span>
+  </div>
+  <p class="cat">identity &amp; ownership history · as verified Dec 2026</p>
+
+  <div class="tl">
+    <div class="ev">
+      <div class="when">—<span class="tier">REGISTRY</span></div>
+      <div class="what">Prior incarnation: <b>WebGenieAI</b> → <b>Yanez</b> compliance</div>
+    </div>
+    <div class="ev now">
+      <div class="when">— — NOW<span class="tier">CURRENT</span></div>
+      <div class="what">Live as <b>Yanez</b></div>
+    </div>
+  </div>
+
+  <div class="meta"><b>active</b> · <b>Jan 2025</b> · <b>Yanez</b> · <b>0.07%</b> of emissions · <b>$2.9M</b> mcap</div>
+</div></body></html>
