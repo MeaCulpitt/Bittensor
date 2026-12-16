@@ -11,7 +11,7 @@
   body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;
        font-family:var(--sans);
        background:#0d1220}
-  .card{width:460px;height:740px;border-radius:26px;color:var(--ink);padding:30px 28px 20px;
+  .card{width:460px;height:660px;border-radius:26px;color:var(--ink);padding:30px 28px 20px;
         display:flex;flex-direction:column;position:relative;overflow:hidden;
         background:
           radial-gradient(90% 70% at 85% -10%, rgba(167,139,250,.55) 0%, transparent 55%),
@@ -46,17 +46,16 @@
   .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
            border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:4px 13px}
 
-  .tl{position:relative;margin:12px 4px 0 8px;padding-left:22px;border-left:2px solid rgba(255,255,255,.14);
-      display:flex;flex-direction:column;gap:6px}
+  .tl{position:relative;margin:14px 4px 18px 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
+      display:flex;flex-direction:column;gap:11px}
   .ev{position:relative}
-  .ev::before{content:"";position:absolute;left:-29px;top:4px;width:9px;height:9px;border-radius:50%;
+  .ev::before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;
               background:#131b30;border:2px solid var(--violet)}
   .ev.now::before{background:var(--mint);border-color:var(--mint)}
-  .when{font-family:var(--mono);font-size:10px;color:var(--mint);letter-spacing:.04em}
-  .what{font-size:11.5px;line-height:1.35;margin-top:1px;color:var(--ink)}
-  .rowline{display:flex;gap:7px;align-items:baseline;flex-wrap:wrap}
-  .tier{font-family:var(--mono);font-size:8.5px;color:var(--muted);border:1px solid var(--glass-line);
-        border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
+  .when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.05em}
+  .what{font-size:11.8px;line-height:1.42;margin-top:2px;color:var(--ink)}
+  .what b{font-weight:650}
+  .sec{margin-top:26px}
 </style></head><body>
 <div class="card">
   <div class="idrow">
@@ -64,17 +63,19 @@
     <h1>Refinery</h1>
     <span class="chip">SN125 · REVERSE</span>
   </div>
-  <p class="cat">identity &amp; ownership history</p>
+  <p class="cat">identity &amp; history</p>
   <div class="tl">
-    <div class="ev ">
-      <div class="rowline"><span class="when">Jun 22, 2025 – now</span></div>
-      <div class="what"><b>Refinery</b> held the slot · blk 5834408–now</div>
+    <div class="ev">
+      <div class="when">Jun 22, 2025</div>
+      <div class="what"><b>Refinery</b> holds the slot · blk 5834408</div>
     </div>
-    <div class="ev"><div class="rowline"><span class="when">2025-11-17</span><span class="what" style="margin-top:0"><b>(first observed)</b> → <b>8 Ball</b></span></div></div>
-    <div class="ev"><div class="rowline"><span class="when">2026-10-19</span><span class="what" style="margin-top:0"><b>8 Ball</b> → <b>Refinery</b></span></div></div>
-    <div class="ev now">
-      <div class="rowline"><span class="when">Jun 2025 — NOW</span></div>
-      <div class="what">Live as <b>Refinery</b> <span class="dim">(renamed in place)</span></div>
+    <div class="ev">
+      <div class="when">2025-11-17</div>
+      <div class="what">Archive observes: <b>(first observed)</b> → <b>8 Ball</b></div>
+    </div>
+    <div class="ev">
+      <div class="when">2026-10-19</div>
+      <div class="what">Archive observes: <b>8 Ball</b> → <b>Refinery</b></div>
     </div>
   </div>
 
