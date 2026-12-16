@@ -77,9 +77,10 @@ def build(nu):
     for w in wayb:
         # single-line rename
         when=w['when']
+        frm=w.get('from') or '(first observed)'
         parts.append(f'    <div class="ev">'
                      f'<div class="rowline"><span class="when">{H.escape(when)}</span><span class="tier">WAYBACK</span>'
-                     f'<span class="what" style="margin-top:0"><b>{H.escape(w["from"])}</b> → <b>{H.escape(w["to"])}</b></span></div>'
+                     f'<span class="what" style="margin-top:0"><b>{H.escape(frm)}</b> → <b>{H.escape(w["to"])}</b></span></div>'
                      f'</div>')
     if not evs:
         parts.append(node('', since or '—', 'NO PRIOR CHANGES ON RECORD',
