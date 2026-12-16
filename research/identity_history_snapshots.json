@@ -1,0 +1,1446 @@
+{
+ "2": [
+  {
+   "when": "2026-02-08",
+   "name": "omron",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "omron"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "DSperse",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "dsperse"
+  },
+  {
+   "when": "live",
+   "name": "DaniLabs",
+   "src": "LIVE",
+   "norm": "danilabs"
+  }
+ ],
+ "3": [
+  {
+   "when": "2026-02-08",
+   "name": "\u03c4emplar",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "emplar"
+  },
+  {
+   "when": "live",
+   "name": "Teutonic",
+   "src": "LIVE",
+   "norm": "teutonic"
+  }
+ ],
+ "6": [
+  {
+   "when": "2026-02-08",
+   "name": "Infinite Games",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "infinitegames"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Numinous",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "numinous"
+  }
+ ],
+ "7": [
+  {
+   "when": "2026-02-08",
+   "name": "SubVortex",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "subvortex"
+  },
+  {
+   "when": "live",
+   "name": "Tensorader",
+   "src": "LIVE",
+   "norm": "tensorader"
+  }
+ ],
+ "8": [
+  {
+   "when": "2026-02-08",
+   "name": "Proprietary Trading Network",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "proprietarytradingnetwork"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Vanta",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "vanta"
+  }
+ ],
+ "10": [
+  {
+   "when": "2026-02-08",
+   "name": "Swap",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "swap"
+  },
+  {
+   "when": "live",
+   "name": "Pareton",
+   "src": "LIVE",
+   "norm": "pareton"
+  }
+ ],
+ "11": [
+  {
+   "when": "2026-02-08",
+   "name": "Dippy",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "dippy"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "TrajectoryRL",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "trajectoryrl"
+  }
+ ],
+ "12": [
+  {
+   "when": "2026-02-08",
+   "name": "Compute Horde",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "computehorde"
+  },
+  {
+   "when": "live",
+   "name": "Horde",
+   "src": "LIVE",
+   "norm": "horde"
+  }
+ ],
+ "14": [
+  {
+   "when": "2026-02-08",
+   "name": "TAOHash",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "taohash"
+  },
+  {
+   "when": "live",
+   "name": "Cacheon",
+   "src": "LIVE",
+   "norm": "cacheon"
+  }
+ ],
+ "15": [
+  {
+   "when": "2026-02-08",
+   "name": "BitQuant",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bitquant"
+  },
+  {
+   "when": "live",
+   "name": "ORO",
+   "src": "LIVE",
+   "norm": "oro"
+  }
+ ],
+ "16": [
+  {
+   "when": "2026-02-08",
+   "name": "BitKoop",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bitkoop"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "BitAds",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "bitads"
+  }
+ ],
+ "19": [
+  {
+   "when": "2026-02-08",
+   "name": "Nineteen.ai",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "nineteenai"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Blockmachine",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "blockmachine"
+  }
+ ],
+ "20": [
+  {
+   "when": "2026-02-08",
+   "name": "Bounty Hunter",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bountyhunter"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "GroundLayer",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "groundlayer"
+  },
+  {
+   "when": "live",
+   "name": "Witness",
+   "src": "LIVE",
+   "norm": "witness"
+  }
+ ],
+ "21": [
+  {
+   "when": "2026-02-08",
+   "name": "OMEGA Any-to-Any",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "omegaanytoany"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "OMEGA.inc: The Awakening",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "omegainctheawakening"
+  },
+  {
+   "when": "live",
+   "name": "AdTAO",
+   "src": "LIVE",
+   "norm": "adtao"
+  }
+ ],
+ "23": [
+  {
+   "when": "2026-02-08",
+   "name": "Nuance",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "nuance"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Trishool",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "trishool"
+  }
+ ],
+ "24": [
+  {
+   "when": "2026-02-08",
+   "name": "OMEGA Labs",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "omegalabs"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Quasar",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "quasar"
+  },
+  {
+   "when": "live",
+   "name": "ms.computer",
+   "src": "LIVE",
+   "norm": "mscomputer"
+  }
+ ],
+ "25": [
+  {
+   "when": "2026-02-08",
+   "name": "Mainframe",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "mainframe"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Mainframe (sold to Keith Singery)",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "mainframesoldtokeithsingery"
+  },
+  {
+   "when": "live",
+   "name": "UR",
+   "src": "LIVE",
+   "norm": "ur"
+  }
+ ],
+ "26": [
+  {
+   "when": "2026-02-08",
+   "name": "Kinitro",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "kinitro"
+  },
+  {
+   "when": "live",
+   "name": "Pocket",
+   "src": "LIVE",
+   "norm": "pocket"
+  }
+ ],
+ "27": [
+  {
+   "when": "2026-02-08",
+   "name": "Neural Internet",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "neuralinternet"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Nodexo",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "nodexo"
+  },
+  {
+   "when": "live",
+   "name": "Komms",
+   "src": "LIVE",
+   "norm": "komms"
+  }
+ ],
+ "29": [
+  {
+   "when": "2026-02-08",
+   "name": "Coldint",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "coldint"
+  },
+  {
+   "when": "live",
+   "name": "ho\u03c4floa\u03c4",
+   "src": "LIVE",
+   "norm": "hofloa"
+  }
+ ],
+ "30": [
+  {
+   "when": "2026-02-08",
+   "name": "Bettensor",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bettensor"
+  },
+  {
+   "when": "live",
+   "name": "Endure Network",
+   "src": "LIVE",
+   "norm": "endurenetwork"
+  }
+ ],
+ "31": [
+  {
+   "when": "2026-02-08",
+   "name": "CANDLES",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "candles"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Halftime",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "halftime"
+  },
+  {
+   "when": "live",
+   "name": "rec4ll",
+   "src": "LIVE",
+   "norm": "rec4ll"
+  }
+ ],
+ "33": [
+  {
+   "when": "2026-02-08",
+   "name": "ReadyAI",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "readyai"
+  },
+  {
+   "when": "live",
+   "name": "SN33",
+   "src": "LIVE",
+   "norm": "sn33"
+  }
+ ],
+ "34": [
+  {
+   "when": "2026-02-08",
+   "name": "BitMind",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bitmind"
+  },
+  {
+   "when": "live",
+   "name": "Yugos",
+   "src": "LIVE",
+   "norm": "yugos"
+  }
+ ],
+ "35": [
+  {
+   "when": "2026-02-08",
+   "name": "Cartha",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "cartha"
+  },
+  {
+   "when": "live",
+   "name": "TTedu",
+   "src": "LIVE",
+   "norm": "ttedu"
+  }
+ ],
+ "36": [
+  {
+   "when": "2026-02-08",
+   "name": "Web Agents-Autoppia",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "webagentsautoppia"
+  },
+  {
+   "when": "live",
+   "name": "Weir",
+   "src": "LIVE",
+   "norm": "weir"
+  }
+ ],
+ "38": [
+  {
+   "when": "2026-02-08",
+   "name": "Distributed Training",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "distributedtraining"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Colosseum",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "colosseum"
+  },
+  {
+   "when": "live",
+   "name": "ChronoLLM",
+   "src": "LIVE",
+   "norm": "chronollm"
+  }
+ ],
+ "39": [
+  {
+   "when": "2026-02-08",
+   "name": "basilica",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "basilica"
+  },
+  {
+   "when": "live",
+   "name": "Kokoah",
+   "src": "LIVE",
+   "norm": "kokoah"
+  }
+ ],
+ "40": [
+  {
+   "when": "2026-02-08",
+   "name": "Chunking",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "chunking"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Chunking (for sale)",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "chunkingforsale"
+  },
+  {
+   "when": "live",
+   "name": "Ralph",
+   "src": "LIVE",
+   "norm": "ralph"
+  }
+ ],
+ "41": [
+  {
+   "when": "2026-02-08",
+   "name": "Sportstensor",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "sportstensor"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Almanac",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "almanac"
+  }
+ ],
+ "42": [
+  {
+   "when": "2026-02-08",
+   "name": "Gopher",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "gopher"
+  },
+  {
+   "when": "live",
+   "name": "CADmind",
+   "src": "LIVE",
+   "norm": "cadmind"
+  }
+ ],
+ "45": [
+  {
+   "when": "2026-02-08",
+   "name": "Talisman AI",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "talismanai"
+  },
+  {
+   "when": "live",
+   "name": "AlphaRidge.ai",
+   "src": "LIVE",
+   "norm": "alpharidgeai"
+  }
+ ],
+ "46": [
+  {
+   "when": "2026-02-08",
+   "name": "Resi Labs",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "resilabs"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "RESI",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "resi"
+  },
+  {
+   "when": "live",
+   "name": "Instant",
+   "src": "LIVE",
+   "norm": "instant"
+  }
+ ],
+ "47": [
+  {
+   "when": "2026-02-08",
+   "name": "Reboot",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "reboot"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Evol AI",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "evolai"
+  },
+  {
+   "when": "live",
+   "name": "Optia",
+   "src": "LIVE",
+   "norm": "optia"
+  }
+ ],
+ "49": [
+  {
+   "when": "2026-02-08",
+   "name": "polariscloud.ai",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "polariscloudai"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Nepher Robotics",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "nepherrobotics"
+  }
+ ],
+ "53": [
+  {
+   "when": "2026-02-08",
+   "name": "EfficientFrontier",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "efficientfrontier"
+  },
+  {
+   "when": "live",
+   "name": "engy",
+   "src": "LIVE",
+   "norm": "engy"
+  }
+ ],
+ "54": [
+  {
+   "when": "2026-02-08",
+   "name": "Yanez MIID",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "yanezmiid"
+  },
+  {
+   "when": "live",
+   "name": "Yanez",
+   "src": "LIVE",
+   "norm": "yanez"
+  }
+ ],
+ "55": [
+  {
+   "when": "2026-02-08",
+   "name": "Precog",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "precog"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "NIOME",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "niome"
+  }
+ ],
+ "57": [
+  {
+   "when": "2026-02-08",
+   "name": "Gaia",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "gaia"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Sparket AI",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "sparketai"
+  },
+  {
+   "when": "live",
+   "name": "Roa",
+   "src": "LIVE",
+   "norm": "roa"
+  }
+ ],
+ "58": [
+  {
+   "when": "2026-03-19",
+   "name": "Handshake",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "handshake"
+  },
+  {
+   "when": "live",
+   "name": "Attune",
+   "src": "LIVE",
+   "norm": "attune"
+  }
+ ],
+ "62": [
+  {
+   "when": "2026-02-08",
+   "name": "Ridges AI",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "ridgesai"
+  },
+  {
+   "when": "live",
+   "name": "Ridges",
+   "src": "LIVE",
+   "norm": "ridges"
+  }
+ ],
+ "63": [
+  {
+   "when": "2026-02-08",
+   "name": "Quantum Innovation",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "quantuminnovation"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Quantum Innovate",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "quantuminnovate"
+  },
+  {
+   "when": "live",
+   "name": "Enigma",
+   "src": "LIVE",
+   "norm": "enigma"
+  }
+ ],
+ "65": [
+  {
+   "when": "2026-02-08",
+   "name": "TAO Private Network",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "taoprivatenetwork"
+  },
+  {
+   "when": "live",
+   "name": "True Performance Network",
+   "src": "LIVE",
+   "norm": "trueperformancenetwork"
+  }
+ ],
+ "66": [
+  {
+   "when": "2026-02-08",
+   "name": "Oceans",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "oceans"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Alphacore (sold to const)",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "alphacoresoldtoconst"
+  },
+  {
+   "when": "live",
+   "name": "conjectures",
+   "src": "LIVE",
+   "norm": "conjectures"
+  }
+ ],
+ "67": [
+  {
+   "when": "2026-02-08",
+   "name": "\u03c4enex",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "enex"
+  },
+  {
+   "when": "live",
+   "name": "Harnyx",
+   "src": "LIVE",
+   "norm": "harnyx"
+  }
+ ],
+ "70": [
+  {
+   "when": "2026-02-08",
+   "name": "Vericore",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "vericore"
+  },
+  {
+   "when": "live",
+   "name": "Fugal",
+   "src": "LIVE",
+   "norm": "fugal"
+  }
+ ],
+ "72": [
+  {
+   "when": "2026-02-08",
+   "name": "StreetVision by NATIX",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "streetvisionbynatix"
+  },
+  {
+   "when": "live",
+   "name": "coldev",
+   "src": "LIVE",
+   "norm": "coldev"
+  }
+ ],
+ "73": [
+  {
+   "when": "2026-02-08",
+   "name": "MetaHash",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "metahash"
+  },
+  {
+   "when": "live",
+   "name": "Elenost",
+   "src": "LIVE",
+   "norm": "elenost"
+  }
+ ],
+ "76": [
+  {
+   "when": "2026-02-08",
+   "name": "Safe Scan",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "safescan"
+  },
+  {
+   "when": "live",
+   "name": "Ormas",
+   "src": "LIVE",
+   "norm": "ormas"
+  }
+ ],
+ "78": [
+  {
+   "when": "2026-03-19",
+   "name": "Loosh",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "loosh"
+  },
+  {
+   "when": "live",
+   "name": "Sentinel",
+   "src": "LIVE",
+   "norm": "sentinel"
+  }
+ ],
+ "79": [
+  {
+   "when": "2026-02-08",
+   "name": "\u03c4aos",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "aos"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "MVTRX",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "mvtrx"
+  }
+ ],
+ "80": [
+  {
+   "when": "2026-02-08",
+   "name": "TaoQuant",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "taoquant"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Dogelayer",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "dogelayer"
+  },
+  {
+   "when": "live",
+   "name": "OpenRoboto",
+   "src": "LIVE",
+   "norm": "openroboto"
+  }
+ ],
+ "81": [
+  {
+   "when": "2026-02-08",
+   "name": "Grail",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "grail"
+  },
+  {
+   "when": "live",
+   "name": "Reliquary",
+   "src": "LIVE",
+   "norm": "reliquary"
+  }
+ ],
+ "82": [
+  {
+   "when": "2026-03-19",
+   "name": "Hermes",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "hermes"
+  },
+  {
+   "when": "live",
+   "name": "Noah",
+   "src": "LIVE",
+   "norm": "noah"
+  }
+ ],
+ "84": [
+  {
+   "when": "2026-02-08",
+   "name": "ChipForge (Tatsu)",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "chipforgetatsu"
+  },
+  {
+   "when": "live",
+   "name": "Soren",
+   "src": "LIVE",
+   "norm": "soren"
+  }
+ ],
+ "86": [
+  {
+   "when": "2026-02-08",
+   "name": "The Alpha Arena",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "thealphaarena"
+  },
+  {
+   "when": "live",
+   "name": "OnSale",
+   "src": "LIVE",
+   "norm": "onsale"
+  }
+ ],
+ "87": [
+  {
+   "when": "2026-02-08",
+   "name": "CheckerChain",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "checkerchain"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Luminar Network",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "luminarnetwork"
+  },
+  {
+   "when": "live",
+   "name": "Provenonce",
+   "src": "LIVE",
+   "norm": "provenonce"
+  }
+ ],
+ "88": [
+  {
+   "when": "2026-02-08",
+   "name": "Staking",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "staking"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Investing",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "investing"
+  }
+ ],
+ "89": [
+  {
+   "when": "2026-02-08",
+   "name": "InfiniteHash",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "infinitehash"
+  },
+  {
+   "when": "live",
+   "name": "InfiniteQuant",
+   "src": "LIVE",
+   "norm": "infinitequant"
+  }
+ ],
+ "90": [
+  {
+   "when": "2026-02-08",
+   "name": "brain",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "brain"
+  },
+  {
+   "when": "live",
+   "name": "KubeTEE",
+   "src": "LIVE",
+   "norm": "kubetee"
+  }
+ ],
+ "91": [
+  {
+   "when": "2026-02-08",
+   "name": "tensorprox",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "tensorprox"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Bitstarter #1",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "bitstarter1"
+  },
+  {
+   "when": "live",
+   "name": "cascade",
+   "src": "LIVE",
+   "norm": "cascade"
+  }
+ ],
+ "92": [
+  {
+   "when": "2026-02-08",
+   "name": "ReinforcedAI",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "reinforcedai"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "LUCID",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "lucid"
+  },
+  {
+   "when": "live",
+   "name": "REAX",
+   "src": "LIVE",
+   "norm": "reax"
+  }
+ ],
+ "94": [
+  {
+   "when": "2026-02-08",
+   "name": "Eastworld",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "eastworld"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Bitsota",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "bitsota"
+  },
+  {
+   "when": "live",
+   "name": "Cathedral",
+   "src": "LIVE",
+   "norm": "cathedral"
+  }
+ ],
+ "95": [
+  {
+   "when": "2026-02-08",
+   "name": "Actual Computer",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "actualcomputer"
+  },
+  {
+   "when": "live",
+   "name": "Actual",
+   "src": "LIVE",
+   "norm": "actual"
+  }
+ ],
+ "96": [
+  {
+   "when": "2026-02-08",
+   "name": "FLock OFF",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "flockoff"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "X",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "x"
+  },
+  {
+   "when": "live",
+   "name": "Verathos",
+   "src": "LIVE",
+   "norm": "verathos"
+  }
+ ],
+ "97": [
+  {
+   "when": "2026-02-08",
+   "name": "FlameWire",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "flamewire"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Constantinople",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "constantinople"
+  },
+  {
+   "when": "live",
+   "name": "Ingot",
+   "src": "LIVE",
+   "norm": "ingot"
+  }
+ ],
+ "98": [
+  {
+   "when": "2026-02-08",
+   "name": "Creator",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "creator"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Forever Money",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "forevermoney"
+  },
+  {
+   "when": "live",
+   "name": "NeverPlayAlone",
+   "src": "LIVE",
+   "norm": "neverplayalone"
+  }
+ ],
+ "99": [
+  {
+   "when": "2026-02-08",
+   "name": "Neza",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "neza"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Leoma",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "leoma"
+  },
+  {
+   "when": "live",
+   "name": "Axonry",
+   "src": "LIVE",
+   "norm": "axonry"
+  }
+ ],
+ "100": [
+  {
+   "when": "2026-02-08",
+   "name": "Signal",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "signal"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Pla\u03c4form",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "plaform"
+  },
+  {
+   "when": "live",
+   "name": "Cortex",
+   "src": "LIVE",
+   "norm": "cortex"
+  }
+ ],
+ "102": [
+  {
+   "when": "2026-02-08",
+   "name": "BetterTherapy",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bettertherapy"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Vocence",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "vocence"
+  },
+  {
+   "when": "live",
+   "name": "ConnitoAI",
+   "src": "LIVE",
+   "norm": "connitoai"
+  }
+ ],
+ "103": [
+  {
+   "when": "2026-02-08",
+   "name": "HappyAI",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "happyai"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Djinn",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "djinn"
+  },
+  {
+   "when": "live",
+   "name": "Terza Inference",
+   "src": "LIVE",
+   "norm": "terzainference"
+  }
+ ],
+ "105": [
+  {
+   "when": "2026-02-08",
+   "name": "SoundsRight",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "soundsright"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Beam",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "beam"
+  }
+ ],
+ "106": [
+  {
+   "when": "2026-02-08",
+   "name": "VoidAI",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "voidai"
+  },
+  {
+   "when": "live",
+   "name": "Nodexo",
+   "src": "LIVE",
+   "norm": "nodexo"
+  }
+ ],
+ "107": [
+  {
+   "when": "2026-02-08",
+   "name": "Tiger Alpha",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "tigeralpha"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Minos",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "minos"
+  }
+ ],
+ "108": [
+  {
+   "when": "2026-02-08",
+   "name": "Internet of Intelligence",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "internetofintelligence"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "TalkHead",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "talkhead"
+  },
+  {
+   "when": "live",
+   "name": "ChipForge",
+   "src": "LIVE",
+   "norm": "chipforge"
+  }
+ ],
+ "110": [
+  {
+   "when": "2026-02-08",
+   "name": "Rich Kids of TAO",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "richkidsoftao"
+  },
+  {
+   "when": "live",
+   "name": "Green Compute",
+   "src": "LIVE",
+   "norm": "greencompute"
+  }
+ ],
+ "111": [
+  {
+   "when": "2026-02-08",
+   "name": "OneOneOne",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "oneoneone"
+  },
+  {
+   "when": "live",
+   "name": "Claims",
+   "src": "LIVE",
+   "norm": "claims"
+  }
+ ],
+ "112": [
+  {
+   "when": "2026-02-08",
+   "name": "minotaur",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "minotaur"
+  },
+  {
+   "when": "live",
+   "name": "THOR",
+   "src": "LIVE",
+   "norm": "thor"
+  }
+ ],
+ "113": [
+  {
+   "when": "2026-02-08",
+   "name": "Taonado",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "taonado"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Tao Trader",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "taotrader"
+  },
+  {
+   "when": "live",
+   "name": "Elo",
+   "src": "LIVE",
+   "norm": "elo"
+  }
+ ],
+ "114": [
+  {
+   "when": "2026-02-08",
+   "name": "Level 114",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "level114"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "SOMA",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "soma"
+  },
+  {
+   "when": "live",
+   "name": "bitts.io",
+   "src": "LIVE",
+   "norm": "bittsio"
+  }
+ ],
+ "115": [
+  {
+   "when": "2026-02-08",
+   "name": "SoulX",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "soulx"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "HashiChain",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "hashichain"
+  },
+  {
+   "when": "live",
+   "name": "MoirAI",
+   "src": "LIVE",
+   "norm": "moirai"
+  }
+ ],
+ "116": [
+  {
+   "when": "2026-02-08",
+   "name": "TaoLend",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "taolend"
+  },
+  {
+   "when": "live",
+   "name": "Carbon",
+   "src": "LIVE",
+   "norm": "carbon"
+  }
+ ],
+ "117": [
+  {
+   "when": "2026-02-08",
+   "name": "BrainPlay",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "brainplay"
+  },
+  {
+   "when": "live",
+   "name": "everyframe.studio",
+   "src": "LIVE",
+   "norm": "everyframestudio"
+  }
+ ],
+ "118": [
+  {
+   "when": "2026-02-08",
+   "name": "HODL ETF",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "hodletf"
+  },
+  {
+   "when": "live",
+   "name": "HeyDitto",
+   "src": "LIVE",
+   "norm": "heyditto"
+  }
+ ],
+ "119": [
+  {
+   "when": "2026-02-08",
+   "name": "Akihabara",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "akihabara"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Satori",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "satori"
+  },
+  {
+   "when": "live",
+   "name": "CapabilityForge Next",
+   "src": "LIVE",
+   "norm": "capabilityforgenext"
+  }
+ ],
+ "122": [
+  {
+   "when": "2026-02-08",
+   "name": "Bitrecs",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "bitrecs"
+  },
+  {
+   "when": "live",
+   "name": "CookingTAO",
+   "src": "LIVE",
+   "norm": "cookingtao"
+  }
+ ],
+ "125": [
+  {
+   "when": "2026-02-08",
+   "name": "8 Ball",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "8ball"
+  },
+  {
+   "when": "live",
+   "name": "Refinery",
+   "src": "LIVE",
+   "norm": "refinery"
+  }
+ ],
+ "126": [
+  {
+   "when": "2026-02-08",
+   "name": "Tiger Beta",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "tigerbeta"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Poker44",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "poker44"
+  },
+  {
+   "when": "live",
+   "name": "Attelier",
+   "src": "LIVE",
+   "norm": "attelier"
+  }
+ ],
+ "127": [
+  {
+   "when": "2026-02-08",
+   "name": "Astrid Intelligence",
+   "src": "SNAPSHOT-8FEB",
+   "norm": "astridintelligence"
+  },
+  {
+   "when": "2026-03-19",
+   "name": "Astrid",
+   "src": "SNAPSHOT-19MAR",
+   "norm": "astrid"
+  },
+  {
+   "when": "live",
+   "name": "Zils",
+   "src": "LIVE",
+   "norm": "zils"
+  }
+ ]
+}
