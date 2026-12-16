@@ -1,4 +1,15 @@
 {
+ "0": {
+  "events": [
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Root"
+   }
+  ]
+ },
  "1": {
   "events": [
    {
@@ -26,6 +37,13 @@
     "start_block": "2734060",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Omron"
    },
    {
     "tier": "WAYBACK",
@@ -65,6 +83,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Templar"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "Templar",
@@ -99,6 +124,13 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Open Kaito"
    }
   ]
  },
@@ -114,6 +146,20 @@
     "start_block": "3219949",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Infinite Games"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-12-09",
+    "from": "Infinite Games",
+    "to": "Numinous"
    }
   ]
  },
@@ -140,6 +186,20 @@
     "start_block": "9568319",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Subvortex"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Allways",
+    "to": "Tensorader"
    }
   ]
  },
@@ -155,6 +215,20 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Proprietary Trading Network"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-12-09",
+    "from": "Proprietary Trading Network",
+    "to": "Vanta"
    }
   ]
  },
@@ -170,6 +244,13 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Pretraining"
    },
    {
     "tier": "WAYBACK",
@@ -195,10 +276,31 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Sturdy"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-08-03",
     "from": "Sturdy",
     "to": "SN10"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Swap"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Swap",
+    "to": "Pareton"
    }
   ]
  },
@@ -217,10 +319,24 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Dippy Roleplay"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "Dippy Roleplay",
     "to": "Dippy"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Dippy Studio"
    }
   ]
  },
@@ -265,6 +381,20 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Dataverse"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-03-05",
+    "from": "Dataverse",
+    "to": "Data Universe"
    }
   ]
  },
@@ -280,6 +410,13 @@
     "start_block": "4848444",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "VectorStore"
    },
    {
     "tier": "WAYBACK",
@@ -313,6 +450,13 @@
     "start_block": "7366897",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "De-Val"
    }
   ]
  },
@@ -339,6 +483,48 @@
     "start_block": "8460646",
     "end_block": "9392847",
     "status": "Deregistered"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "HashTensor"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "BitAds",
+    "to": "Wait for 3 days"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "Wait for 3 days",
+    "to": "Fast Thinker"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Fast Thinker",
+    "to": "unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "unknown",
+    "to": "Zero Hour"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Zero Hour",
+    "to": "Unknown"
    }
   ]
  },
@@ -354,6 +540,20 @@
     "start_block": "2840556",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Three Gen"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Three Gen",
+    "to": "404\u2014GEN"
    }
   ]
  },
@@ -369,6 +569,20 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Cortex.t"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Cortex.t",
+    "to": "Zeus"
    }
   ]
  },
@@ -384,6 +598,13 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Nineteen"
    },
    {
     "tier": "WAYBACK",
@@ -406,6 +627,27 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "BitAgent - Rizzo"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Bounty Hunter"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "GroundLayer"
    },
    {
     "tier": "WAYBACK",
@@ -435,6 +677,13 @@
     "start_block": "3156578",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Omega Any-to-any"
    }
   ]
  },
@@ -468,6 +717,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "SocialTensor"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "SocialTensor",
@@ -487,6 +743,13 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Omega"
    },
    {
     "tier": "WAYBACK",
@@ -526,10 +789,31 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Protein Folding"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "Protein Folding",
     "to": "Folding"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Mainframe"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Mainframe",
+    "to": "UR"
    }
   ]
  },
@@ -567,6 +851,27 @@
     "start_block": "9514325",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Unknown",
+    "to": "Storb"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Kinitro"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Perturb",
+    "to": "Pocket"
    }
   ]
  },
@@ -582,6 +887,20 @@
     "start_block": "",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "NI Compute"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Neural Internet"
    },
    {
     "tier": "WAYBACK",
@@ -625,6 +944,34 @@
     "start_block": "4878363",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-03-05",
+    "from": "Unknown",
+    "to": "LOL"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "LOL",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "gm"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "gm",
+    "to": "SayGM"
    }
   ]
  },
@@ -640,6 +987,20 @@
     "start_block": "3379782",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Coldint"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "Coldint",
+    "to": "ho\u03c4floa\u03c4"
    }
   ]
  },
@@ -655,6 +1016,13 @@
     "start_block": "3250216",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Bettensor"
    },
    {
     "tier": "WAYBACK",
@@ -691,6 +1059,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "NAS Chain"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "NAS Chain",
@@ -702,6 +1077,20 @@
     "when": "2026-01-12",
     "from": "CANDLES",
     "to": "Halftime"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Recall"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "Recall",
+    "to": "rec4ll"
    }
   ]
  },
@@ -732,6 +1121,20 @@
     "start_block": "2943950",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "ReadyAI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-16",
+    "from": "ReadyAI",
+    "to": "SN33"
    }
   ]
  },
@@ -747,6 +1150,20 @@
     "start_block": "3493948",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "BitMind"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "BitMind",
+    "to": "Yugos"
    }
   ]
  },
@@ -784,6 +1201,34 @@
     "start_block": "9485521",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "LogicNet"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Cartha"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "OxMarkets",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Unknown",
+    "to": "TTedu"
    }
   ]
  },
@@ -842,6 +1287,20 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Eirel"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Eirel",
+    "to": "Leoma"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2026-10-19",
     "from": "Leoma",
@@ -868,6 +1327,13 @@
     "start_block": "3212175",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Finetuning"
    }
   ]
  },
@@ -894,6 +1360,41 @@
     "start_block": "7284230",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Distributed Training Subnet"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Distributed Training Subnet",
+    "to": "Distributed Training"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-01-12",
+    "from": "Distributed Training",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "colosseum"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "colosseum",
+    "to": "ChronoLLM"
    }
   ]
  },
@@ -912,10 +1413,24 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "EdgeMaxxing"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "EdgeMaxxing",
     "to": "w.ai (Parked)"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "\ud808\udd9c\u1d21.\u1d00\u026a\u23ab\ud808\udc2d\ua66e\ud808\udc2d\u23a7\u0299\u1d00\ua731\u026a\u029f\u026a\u1d04\u1d00\ud808\udd9c"
    },
    {
     "tier": "WAYBACK",
@@ -949,6 +1464,13 @@
     "start_block": "8409860",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "Chunking",
+    "to": "Ralph"
    }
   ]
  },
@@ -964,6 +1486,13 @@
     "start_block": "3394182",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Sportstensor"
    }
   ]
  },
@@ -979,6 +1508,20 @@
     "start_block": "3613591",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Real-Time Data by Masa"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Gopher"
    }
   ]
  },
@@ -1027,10 +1570,31 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Gen42 - Rizzo"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-03-05",
     "from": "Gen42 - Rizzo",
     "to": "SWE - Rizzo"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Talisman AI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "Talisman AI",
+    "to": "AlphaRidge.ai"
    }
   ]
  },
@@ -1049,6 +1613,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "NeuralAI"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-03-05",
     "from": "NeuralAI",
@@ -1060,6 +1631,27 @@
     "when": "2025-08-03",
     "from": "Neural3D",
     "to": "Charity Auction"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "RESI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Zipcode"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Zipcode",
+    "to": "Instant"
    }
   ]
  },
@@ -1100,10 +1692,45 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Condense AI"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "Condense AI",
     "to": "Condenses.ai"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "EvolAI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "EvolAI",
+    "to": "wait (reproduce paper)"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "wait (reproduce paper)",
+    "to": "GPUForge"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "GPUForge",
+    "to": "Optia"
    }
   ]
  },
@@ -1119,6 +1746,13 @@
     "start_block": "3856677",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Nextplace AI"
    },
    {
     "tier": "WAYBACK",
@@ -1155,10 +1789,24 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Hivetrain AutoML"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "Hivetrain AutoML",
     "to": "polariscloud.ai"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Nepher"
    }
   ]
  },
@@ -1189,6 +1837,13 @@
     "start_block": "3966206",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Compute Subnet"
    },
    {
     "tier": "WAYBACK",
@@ -1233,6 +1888,20 @@
     "start_block": "4203869",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Efficient Frontier"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "EfficientFrontier",
+    "to": "engy"
    }
   ]
  },
@@ -1248,6 +1917,27 @@
     "start_block": "4742549",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "WebGenieAI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Yanez MIID"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Yanez MIID",
+    "to": "Yanez"
    }
   ]
  },
@@ -1263,6 +1953,13 @@
     "start_block": "4703386",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Precog"
    }
   ]
  },
@@ -1304,6 +2001,13 @@
     "start_block": "9557519",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Gaia"
    }
   ]
  },
@@ -1330,6 +2034,27 @@
     "start_block": "8511017",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Dippy Speech"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "Pending",
+    "to": "greevils"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "greevils",
+    "to": "Attune"
    }
   ]
  },
@@ -1345,6 +2070,20 @@
     "start_block": "4401833",
     "end_block": "8938751",
     "status": "Deregistered"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Agent Arena by Masa"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Babelbit",
+    "to": "Unknown"
    }
   ]
  },
@@ -1360,6 +2099,20 @@
     "start_block": "4796992",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "Bitsec"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Bitsec",
+    "to": "Bitsec.ai"
    }
   ]
  },
@@ -1390,6 +2143,20 @@
     "start_block": "4474225",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-02-14",
+    "from": "(first observed)",
+    "to": "AgenTao"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Ridges AI"
    }
   ]
  },
@@ -1405,6 +2172,27 @@
     "start_block": "4885578",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Unknown",
+    "to": "Alpha Trader Exchange (ATX)"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Quantum"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Quantum Innovate"
    }
   ]
  },
@@ -1438,10 +2226,24 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-03-05",
+    "from": "(first observed)",
+    "to": "TAO Private Network"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-04-27",
     "from": "TAO Private Network",
     "to": "Tensor Private Network (TPN)"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "TAO Private Network",
+    "to": "True Performance Network"
    }
   ]
  },
@@ -1460,6 +2262,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-03-05",
+    "from": "(first observed)",
+    "to": "FakeNews"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-08-03",
     "from": "FakeNews",
@@ -1471,6 +2280,20 @@
     "when": "2025-12-09",
     "from": "Oceans",
     "to": "AlphaCore"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "ninja"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "ninja",
+    "to": "conjectures"
    }
   ]
  },
@@ -1497,6 +2320,13 @@
     "start_block": "7236936",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-01-12",
+    "from": "\u03c4enex",
+    "to": "Unknown"
    }
   ]
  },
@@ -1575,6 +2405,34 @@
     "start_block": "9364303",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-04-27",
+    "from": "Unknown",
+    "to": "Vericore"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "NexisGen",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Unknown",
+    "to": "Consted 2.0"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Consted 2.0",
+    "to": "Fugal"
    }
   ]
  },
@@ -1590,6 +2448,13 @@
     "start_block": "5048438",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-08-03",
+    "from": "Unknown",
+    "to": "Kora"
    }
   ]
  },
@@ -1605,6 +2470,20 @@
     "start_block": "5064327",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "StreetVision by NATIX"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "StreetVision by NATIX",
+    "to": "coldev"
    }
   ]
  },
@@ -1620,6 +2499,13 @@
     "start_block": "5160047",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "merit"
    },
    {
     "tier": "WAYBACK",
@@ -1697,6 +2583,20 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Byzantium"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Byzantium",
+    "to": "Phylax"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2026-10-19",
     "from": "Phylax",
@@ -1756,6 +2656,20 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Vocence"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Vocence",
+    "to": "Umi"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2026-12-07",
     "from": "Umi",
@@ -1775,6 +2689,13 @@
     "start_block": "5173967",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "\u03c4aos"
    }
   ]
  },
@@ -1804,10 +2725,38 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "AI Factory"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Agent Builder"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2026-01-12",
     "from": "Agent Builder",
     "to": "dogelayer"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "dogelayer",
+    "to": "unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "unknown",
+    "to": "OpenRoboto"
    }
   ]
  },
@@ -1823,6 +2772,20 @@
     "start_block": "5203057",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "Patrol (TAO.com)"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "grail"
    }
   ]
  },
@@ -1860,6 +2823,13 @@
     "start_block": "9155260",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Compelle",
+    "to": "Noah"
    }
   ]
  },
@@ -1901,6 +2871,13 @@
     "start_block": "9546723",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "Docs-Insights (Ta\u03c4su)"
    }
   ]
  },
@@ -1953,6 +2930,48 @@
     "start_block": "9289319",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "MIAO"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-12-09",
+    "from": "The Alpha Arena",
+    "to": "____________"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-01-12",
+    "from": "____________",
+    "to": "\u2692"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "\u2692",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Unknown",
+    "to": "OnSale"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-16",
+    "from": "OnSale",
+    "to": "RacksDock"
    }
   ]
  },
@@ -1982,10 +3001,31 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "CheckerChain"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2026-01-12",
     "from": "CheckerChain",
     "to": "Luminar Network"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "Luminar Network",
+    "to": "unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "unknown",
+    "to": "Provenonce"
    }
   ]
  },
@@ -2001,6 +3041,13 @@
     "start_block": "5299805",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "S\u03c4\u03b1king"
    }
   ]
  },
@@ -2016,6 +3063,13 @@
     "start_block": "5313364",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "InfiniteVibe.ai"
    },
    {
     "tier": "WAYBACK",
@@ -2045,6 +3099,27 @@
     "start_block": "8618670",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "brain"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-01-12",
+    "from": "brain",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Unknown",
+    "to": "KubeTEE"
    }
   ]
  },
@@ -2071,6 +3146,27 @@
     "start_block": "7633645",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-04-27",
+    "from": "(first observed)",
+    "to": "tensorprox"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Bitstarter #1"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "Bitstarter #1",
+    "to": "cascade"
    }
   ]
  },
@@ -2202,6 +3298,20 @@
     "when": "2025-12-09",
     "from": "Eastworld",
     "to": "Bitsota"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "Bitsota",
+    "to": "pending..."
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "pending...",
+    "to": "Cathedral"
    }
   ]
  },
@@ -2269,6 +3379,20 @@
     "start_block": "7735450",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Albedo"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Albedo",
+    "to": "Ingot"
    }
   ]
  },
@@ -2284,6 +3408,27 @@
     "start_block": "5445992",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Creator"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "ForeverMoney \u4e5d\u516b"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "ForeverMoney",
+    "to": "NeverPlayAlone"
    }
   ]
  },
@@ -2332,6 +3477,41 @@
     "start_block": "9447220",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Algo"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2025-07-11",
+    "from": "Algo",
+    "to": "Neza"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "Leoma",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-08-15",
+    "from": "Unknown",
+    "to": "Thirty Spokes"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Thirty Spokes",
+    "to": "Axonry"
    }
   ]
  },
@@ -2347,6 +3527,20 @@
     "start_block": "6693448",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Signal"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Pla\u03c4form"
    },
    {
     "tier": "WAYBACK",
@@ -2406,6 +3600,13 @@
    {
     "tier": "WAYBACK",
     "kind": "rename",
+    "when": "2025-07-11",
+    "from": "for sale",
+    "to": "Get Help: 1-800-TAO-HOPE"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
     "when": "2025-08-03",
     "from": "Get Help: 1-800-TAO-HOPE",
     "to": "BetterTherapy"
@@ -2457,6 +3658,13 @@
    {
     "tier": "WAYBACK",
     "kind": "rename",
+    "when": "2025-07-11",
+    "from": "Unknown",
+    "to": "HappyAI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
     "when": "2026-08-15",
     "from": "Djinn",
     "to": "Capcomp"
@@ -2489,6 +3697,20 @@
     "start_block": "5528520",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "for sale (burn to uid1)",
+    "to": "Masx.ai"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Masx.ai",
+    "to": "TAOstatus"
    }
   ]
  },
@@ -2530,6 +3752,20 @@
     "start_block": "5558480",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "VoidAI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "VoidAI",
+    "to": "Nodexo"
    }
   ]
  },
@@ -2556,6 +3792,20 @@
     "start_block": "7457580",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Tiger Alpha"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-01-12",
+    "from": "Tiger ALPHA",
+    "to": "KDN-1"
    }
   ]
  },
@@ -2643,6 +3893,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Si"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2025-08-03",
     "from": "Si",
@@ -2658,6 +3915,20 @@
    {
     "tier": "WAYBACK",
     "kind": "rename",
+    "when": "2026-01-12",
+    "from": "dogelayer",
+    "to": "Reserved"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Academia"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
     "when": "2026-07-12",
     "from": "Academia",
     "to": "GuardArena"
@@ -2668,6 +3939,13 @@
     "when": "2026-08-15",
     "from": "GuardArena",
     "to": "Finsight"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Finsight",
+    "to": "Unknown"
    }
   ]
  },
@@ -2683,6 +3961,13 @@
     "start_block": "5606062",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Rich Kids of TAO"
    }
   ]
  },
@@ -2698,6 +3983,20 @@
     "start_block": "5615562",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "oneoneone"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-06-27",
+    "from": "oneoneone",
+    "to": "Claims"
    }
   ]
  },
@@ -2713,6 +4012,27 @@
     "start_block": "5633022",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "TopSecret"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "minotaur"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "minotaur",
+    "to": "THOR"
    }
   ]
  },
@@ -2746,6 +4066,20 @@
     "when": "2026-01-12",
     "from": "taonado",
     "to": "TensorUSD"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "TensorUSD",
+    "to": "Unknown"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "Unknown",
+    "to": "Elo"
    }
   ]
  },
@@ -2772,6 +4106,27 @@
     "start_block": "7312241",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "\u0404clipse Project"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "SOMA"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-07",
+    "from": "SOMA",
+    "to": "bitts.io"
    }
   ]
  },
@@ -2787,6 +4142,13 @@
     "start_block": "5683635",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Cognify"
    },
    {
     "tier": "WAYBACK",
@@ -2848,6 +4210,13 @@
    },
    {
     "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "SolMev"
+   },
+   {
+    "tier": "WAYBACK",
     "kind": "rename",
     "when": "2026-06-27",
     "from": "TaoLend",
@@ -2874,6 +4243,34 @@
     "start_block": "5710859",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "RNA"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "BrainPlay"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-07-12",
+    "from": "Unknown",
+    "to": "glyph"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "glyph",
+    "to": "everyframe.studio"
    }
   ]
  },
@@ -2889,6 +4286,27 @@
     "start_block": "5724794",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "HODL ETF"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Ditto"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-12-16",
+    "from": "Ditto",
+    "to": "HeyDitto"
    }
   ]
  },
@@ -2904,6 +4322,13 @@
     "start_block": "5740660",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "Akihabara"
    },
    {
     "tier": "WAYBACK",
@@ -3019,6 +4444,20 @@
     "start_block": "5834408",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "8 Ball"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "8 Ball",
+    "to": "Refinery"
    }
   ]
  },
@@ -3045,6 +4484,20 @@
     "start_block": "7525773",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-05-28",
+    "from": "(first observed)",
+    "to": "Poker44"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "rename",
+    "when": "2026-10-19",
+    "from": "Poker44",
+    "to": "Attelier"
    }
   ]
  },
@@ -3060,6 +4513,20 @@
     "start_block": "5848837",
     "end_block": "now",
     "status": "Current"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-06-28",
+    "from": "(first observed)",
+    "to": "Cel AI"
+   },
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2025-11-17",
+    "from": "(first observed)",
+    "to": "SigmaArena"
    },
    {
     "tier": "WAYBACK",
@@ -3239,6 +4706,17 @@
     "start_block": "",
     "end_block": "",
     "status": ""
+   }
+  ]
+ },
+ "139": {
+  "events": [
+   {
+    "tier": "WAYBACK",
+    "kind": "first-seen",
+    "when": "2026-12-16",
+    "from": "(first observed)",
+    "to": "Tisney"
    }
   ]
  }

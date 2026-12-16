@@ -30,9 +30,17 @@ def norm(s):
     return re.sub(r'[^a-z0-9]', '', s)
 
 def is_noise_change(old, new):
-    if not old or not new: return True
-    if PLACEHOLDER.match(old) or PLACEHOLDER.match(new): return True
-    if norm(old) == norm(new): return True   # case/format flip
+    """A change row is noise only if BOTH endpoints are useless or identical.
+    Rows shaped None->RealName (or RealName->None) carry a real boundary endpoint:
+    the named side is a genuine observation; keep it for chain-building."""
+    no, nn = norm(old), norm(new)
+    if no and no == nn: return True   # case/format flip
+    if not old and not new: return True
+    if not old:  # None -> X : keep unless X is placeholder
+        return bool(PLACEHOLDER.match(new or ''))
+    if not new:  # X -> None : keep unless X is placeholder
+        return bool(PLACEHOLDER.match(old or ''))
+    if PLACEHOLDER.match(old) and PLACEHOLDER.match(new): return True
     return False
 
 # ---------- load wayback events ----------
@@ -45,7 +53,8 @@ for e in wb['events']:
         old, new = c.get('old'), c.get('new')
         if is_noise_change(old, new):
             continue
-        wayback.setdefault(str(nu), []).append({'when': date, 'from': old.strip(), 'to': new.strip()})
+        f=(old or '').strip(); t=(new or '').strip()
+        wayback.setdefault(str(nu), []).append({'when': date, 'from': f, 'to': t})
 
 # ---------- load bittensor.ai generations ----------
 gens = json.load(open(f'{ROOT}/research/generations_raw.json'))
@@ -79,21 +88,34 @@ for nu in sorted(all_nu, key=lambda x: int(x)):
         })
     # WAYBACK-tier renames within/between generations
     seen_pairs = set()
+    seen_firsts = set()          # dedupe repeated None->X observations of the same name
     for w in wayback.get(nu, []):
         key = (norm(w['from']), norm(w['to']), w['when'])
         if key in seen_pairs: continue
         seen_pairs.add(key)
-        # skip if this rename is already implied by a CHAIN boundary with same names
-        # EXCEPTION: keep the rename INTO the current generation's name when the wayback
-        # chain shows interim names (it dates the rename-to-current within a window).
         dup_chain = any(norm(e.get('name','')) == norm(w['to']) and e['tier']=='CHAIN' for e in evs)
-        # keep rename-into-current-name only if some other wayback row points INTO this from-name
-        other_wayback_into_from = any(norm(x.get('to','')) == norm(w['from'])
+        if not w['from']:
+            # first-observation row (None -> X): dates the appearance of X.
+            nk=norm(w['to'])
+            if nk in seen_firsts: continue                 # same name re-observed later
+            if any(norm(e.get('name','')) == nk and e['tier']=='CHAIN' for e in evs):
+                continue                                   # chain node already anchors it
+            evs.append({'tier':'WAYBACK','kind':'first-seen','when':w['when'],
+                        'from':'(first observed)','to':w['to']})
+            seen_firsts.add(nk)
+            continue
+        # rename rows: keep unless to-name duplicates an already-recorded event
+        nk_to=norm(w['to']); nk_from=norm(w['from'])
+        if nk_to in seen_firsts and not any(norm(x.get('to',''))==nk_from for x in wayback.get(nu,[]) if x is not w):
+            # we've already recorded this name appearing; skip duplicate observation
+            continue
+        other_wayback_into_from = any(norm(x.get('to','')) == nk_from
                                       for x in wayback.get(nu,[]) if x is not w)
         if dup_chain and not other_wayback_into_from:
             continue
         evs.append({'tier':'WAYBACK','kind':'rename','when':w['when'],
                     'from':w['from'],'to':w['to']})
+        seen_firsts.add(nk_to)
     if evs:
         ledger[nu] = {'events': evs}
 
