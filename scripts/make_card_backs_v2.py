@@ -58,12 +58,12 @@ def build(nu):
     parts.append(f'    <h1>{title}</h1>')
     parts.append(f'    <span class="chip">SN{nu} · REVERSE</span>')
     parts.append('  </div>')
-    parts.append('  <p class="cat">identity &amp; ownership history · block- and archive-verified Dec 2026</p>')
+    parts.append('  <p class="cat">identity &amp; ownership history</p>')
     parts.append('  <div class="tl">')
 
     def node(cls, when, tier, what):
         return (f'    <div class="ev {cls}">\n'
-                f'      <div class="rowline"><span class="when">{H.escape(str(when))}</span><span class="tier">{tier}</span></div>\n'
+                f'      <div class="rowline"><span class="when">{H.escape(str(when))}</span></div>\n'
                 f'      <div class="what">{what}</div>\n'
                 f'    </div>')
 
@@ -79,7 +79,7 @@ def build(nu):
         when=w['when']
         frm=w.get('from') or '(first observed)'
         parts.append(f'    <div class="ev">'
-                     f'<div class="rowline"><span class="when">{H.escape(when)}</span><span class="tier">WAYBACK</span>'
+                     f'<div class="rowline"><span class="when">{H.escape(when)}</span>'
                      f'<span class="what" style="margin-top:0"><b>{H.escape(frm)}</b> → <b>{H.escape(w["to"])}</b></span></div>'
                      f'</div>')
     if not evs:
