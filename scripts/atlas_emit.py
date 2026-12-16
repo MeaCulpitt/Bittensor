@@ -63,11 +63,24 @@ body{margin:0;background:
         background:rgba(13,18,32,.82);backdrop-filter:blur(8px);padding:14px}
 #drawer.open{display:block}
 #dclose{float:right;background:none;border:1px solid var(--line);color:var(--muted);
-        border-radius:8px;padding:4px 10px;cursor:pointer;font-family:var(--mono);font-size:11px}
-.cardwrap{width:100%;display:flex;justify-content:center}
+        border-radius:8px;padding:4px 10px;cursor:pointer;font-family:var(--mono);font-size:11px;z-index:5;position:relative}
+.flipscene{perspective:1600px;width:100%}
+.flipinner{position:relative;width:100%;transition:transform .55s cubic-bezier(.4,.1,.2,1);
+           transform-style:preserve-3d}
+.face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.back{position:absolute;top:0;left:0;width:100%;transform:rotateY(180deg)}
+.cardwrap{width:100%;display:flex;justify-content:center;transform:none}
 .cardwrap .card,.cardwrap > div{transform-origin:top center}
 .flipbtn{font-family:var(--mono);font-size:11px;color:var(--mint);background:rgba(126,240,201,.08);
-         border:1px solid rgba(126,240,201,.3);border-radius:999px;padding:5px 14px;cursor:pointer;margin:10px 8px 0 0}
+         border:1px solid rgba(126,240,201,.3);border-radius:999px;padding:5px 14px;cursor:pointer;margin:0 auto}
+
+/* deck pager */
+.dnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;
+      position:relative;z-index:5}
+.navbtn{font-family:var(--mono);font-size:11px;color:var(--ink);background:var(--glass);
+        border:1px solid var(--line);border-radius:8px;padding:5px 12px;cursor:pointer}
+.navbtn:hover{border-color:var(--mint);color:var(--mint)}
+.dpos{font-family:var(--mono);font-size:10.5px;color:var(--ink);font-weight:600}
 
 /* graphs */
 #gwrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
@@ -166,24 +179,59 @@ function frontLogo(nu){
   return m?m[1]:'';
 }
 
-/* ---------- drawer ---------- */
+/* ---------- drawer: 3D flip + deck pager ---------- */
 let flipped=false, curNu=null;
 function openCard(nu){
   curNu=nu;flipped=false;drawBody();
   document.getElementById('drawer').classList.add('open');
 }
-function drawBody(){
-  const src=flipped?(DATA.backs[curNu]||'<p>No history page for this card.</p>'):(DATA.fronts[curNu]||'');
-  // strip the outer <html>/<head>/<style> — keep body + inline the style once per open into a shadow-like scope
-  const style=(src.match(/<style>([\s\S]*?)<\/style>/)||[])[1]||'';
-  const body=(src.match(/<body[^>]*>([\s\S]*)<\/body>/)||[])[1]||'';
-  document.getElementById('dbody').innerHTML=
-    `<div>${flipped&&DATA.fronts[curNu]?'<button class="flipbtn" onclick="toggleFlip()">← front</button>':''}${!flipped&&DATA.backs[curNu]?'<button class="flipbtn" onclick="toggleFlip()">history ↻</button>':''}</div>`
-    +`<style>#dstyle .idrow{margin-top:6px}${style.replace(/body\{[^}]*\}/,'')}</style>`
-    +`<div id="dstyle" class="cardwrap">${body}</div>`;
+function deckList(){
+  // current filtered+sorted order defines next/prev navigation
+  const L=filtered();
+  const i=L.findIndex(s=>s.netuid===curNu);
+  return {L,i:i<0?0:i};
 }
-function toggleFlip(){flipped=!flipped;drawBody()}
+function showOffset(d){
+  const {L,i}=deckList();
+  const j=(i+d+L.length)%L.length;
+  curNu=L[j].netuid;flipped=false;drawBody();
+}
+function drawBody(){
+  const hasBack=!!DATA.backs[curNu];
+  function face(src){
+    const style=(src.match(/<style>([\s\S]*?)<\/style>/)||[])[1]||'';
+    const body=(src.match(/<body[^>]*>([\s\S]*)<\/body>/)||[])[1]||'';
+    return `<style>${style.replace(/body\{[^}]*\}/,'').replace(/\.card\{width:460px/g,'.card{width:min(460px,100%)')}</style>
+      <div class="cardwrap">${body}</div>`;
+  }
+  const front=DATA.fronts[curNu]||'';
+  const back=DATA.backs[curNu]||'';
+  const {L,i}=deckList();
+  const s=SUBS.find(x=>x.netuid===curNu)||{};
+  document.getElementById('dbody').innerHTML=
+    `<div class="dnav">
+       <button class="navbtn" onclick="showOffset(-1)" title="previous">‹ prev</button>
+       <span class="dpos">${esc(s.name)} · SN${curNu} <span style="color:var(--muted)">· ${i+1}/${L.length}</span></span>
+       <button class="navbtn" onclick="showOffset(1)" title="next">next ›</button>
+     </div>`
+    +(hasBack?`<div style="text-align:center;margin-bottom:8px"><button class="flipbtn" id="flipper" onclick="toggleFlip()">↻ flip to ${flipped?'front':'history'}</button></div>`:'')
+    +`<div class="flipscene"><div class="flipinner" style="transform:${flipped?'rotateY(180deg)':'none'}">
+        <div class="face front">${face(front)}</div>
+        <div class="face back">${hasBack?face(back):'<p style="color:var(--muted)">No history page.</p>'}</div>
+      </div></div>`;
+}
+function toggleFlip(){
+  flipped=!flipped;
+  document.querySelector('#dbody .flipinner').style.transform=
+    flipped?'rotateY(180deg)':'rotateY(0)';
+  document.getElementById('flipper').textContent='↻ flip to '+(flipped?'front':'history');
+}
 function closeDrawer(){document.getElementById('drawer').classList.remove('open')}
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('drawer').classList.contains('open'))return;
+  if(e.key==='ArrowRight')showOffset(1);
+  else if(e.key==='ArrowLeft')showOffset(-1);
+});
 
 /* ---------- graphs (inline SVG) ---------- */
 function agg(fn){const m={};SUBS.forEach(s=>m[s.cat]=(m[s.cat]||0)+fn(s));return m}
