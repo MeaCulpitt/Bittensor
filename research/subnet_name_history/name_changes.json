@@ -1,0 +1,5619 @@
+{
+ "page": "https://taostats.io/subnets",
+ "updated_at": "2026-12-16T01:18:59",
+ "events": [
+  {
+   "captured_at": "20231227055416",
+   "date": "2023-12-27",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20240307205447",
+   "date": "2024-03-07",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20240519121431",
+   "date": "2024-05-19",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20241011022254",
+   "date": "2024-10-11",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20241123010857",
+   "date": "2024-11-23",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20250124170844",
+   "date": "2025-01-24",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20250214205042",
+   "date": "2025-02-14",
+   "window": "2025-01-24 .. 2025-02-14",
+   "changes": [
+    {
+     "netuid": 0,
+     "old": null,
+     "new": "Root"
+    },
+    {
+     "netuid": 1,
+     "old": null,
+     "new": "Apex"
+    },
+    {
+     "netuid": 2,
+     "old": null,
+     "new": "Omron"
+    },
+    {
+     "netuid": 3,
+     "old": null,
+     "new": "Templar"
+    },
+    {
+     "netuid": 4,
+     "old": null,
+     "new": "Targon"
+    },
+    {
+     "netuid": 5,
+     "old": null,
+     "new": "Open Kaito"
+    },
+    {
+     "netuid": 6,
+     "old": null,
+     "new": "Infinite Games"
+    },
+    {
+     "netuid": 7,
+     "old": null,
+     "new": "Subvortex"
+    },
+    {
+     "netuid": 8,
+     "old": null,
+     "new": "Proprietary Trading Network"
+    },
+    {
+     "netuid": 9,
+     "old": null,
+     "new": "Pretraining"
+    },
+    {
+     "netuid": 10,
+     "old": null,
+     "new": "Sturdy"
+    },
+    {
+     "netuid": 11,
+     "old": null,
+     "new": "Dippy Roleplay"
+    },
+    {
+     "netuid": 12,
+     "old": null,
+     "new": "Horde"
+    },
+    {
+     "netuid": 13,
+     "old": null,
+     "new": "Dataverse"
+    },
+    {
+     "netuid": 14,
+     "old": null,
+     "new": "VectorStore"
+    },
+    {
+     "netuid": 15,
+     "old": null,
+     "new": "De-Val"
+    },
+    {
+     "netuid": 16,
+     "old": null,
+     "new": "BitAds"
+    },
+    {
+     "netuid": 17,
+     "old": null,
+     "new": "Three Gen"
+    },
+    {
+     "netuid": 18,
+     "old": null,
+     "new": "Cortex.t"
+    },
+    {
+     "netuid": 19,
+     "old": null,
+     "new": "Nineteen"
+    },
+    {
+     "netuid": 20,
+     "old": null,
+     "new": "BitAgent - Rizzo"
+    },
+    {
+     "netuid": 21,
+     "old": null,
+     "new": "Omega Any-to-any"
+    },
+    {
+     "netuid": 22,
+     "old": null,
+     "new": "Desearch"
+    },
+    {
+     "netuid": 23,
+     "old": null,
+     "new": "SocialTensor"
+    },
+    {
+     "netuid": 24,
+     "old": null,
+     "new": "Omega"
+    },
+    {
+     "netuid": 25,
+     "old": null,
+     "new": "Protein Folding"
+    },
+    {
+     "netuid": 26,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 27,
+     "old": null,
+     "new": "NI Compute"
+    },
+    {
+     "netuid": 28,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 29,
+     "old": null,
+     "new": "Coldint"
+    },
+    {
+     "netuid": 30,
+     "old": null,
+     "new": "Bettensor"
+    },
+    {
+     "netuid": 31,
+     "old": null,
+     "new": "NAS Chain"
+    },
+    {
+     "netuid": 32,
+     "old": null,
+     "new": "It's AI"
+    },
+    {
+     "netuid": 33,
+     "old": null,
+     "new": "ReadyAI"
+    },
+    {
+     "netuid": 34,
+     "old": null,
+     "new": "BitMind"
+    },
+    {
+     "netuid": 35,
+     "old": null,
+     "new": "LogicNet"
+    },
+    {
+     "netuid": 36,
+     "old": null,
+     "new": "Web Agents - Autoppia"
+    },
+    {
+     "netuid": 37,
+     "old": null,
+     "new": "Finetuning"
+    },
+    {
+     "netuid": 38,
+     "old": null,
+     "new": "Distributed Training Subnet"
+    },
+    {
+     "netuid": 39,
+     "old": null,
+     "new": "EdgeMaxxing"
+    },
+    {
+     "netuid": 40,
+     "old": null,
+     "new": "Chunking"
+    },
+    {
+     "netuid": 41,
+     "old": null,
+     "new": "Sportstensor"
+    },
+    {
+     "netuid": 42,
+     "old": null,
+     "new": "Real-Time Data by Masa"
+    },
+    {
+     "netuid": 43,
+     "old": null,
+     "new": "Graphite"
+    },
+    {
+     "netuid": 44,
+     "old": null,
+     "new": "Score"
+    },
+    {
+     "netuid": 45,
+     "old": null,
+     "new": "Gen42 - Rizzo"
+    },
+    {
+     "netuid": 46,
+     "old": null,
+     "new": "NeuralAI"
+    },
+    {
+     "netuid": 47,
+     "old": null,
+     "new": "Condense AI"
+    },
+    {
+     "netuid": 48,
+     "old": null,
+     "new": "Nextplace AI"
+    },
+    {
+     "netuid": 49,
+     "old": null,
+     "new": "Hivetrain AutoML"
+    },
+    {
+     "netuid": 50,
+     "old": null,
+     "new": "Synth"
+    },
+    {
+     "netuid": 51,
+     "old": null,
+     "new": "Compute Subnet"
+    },
+    {
+     "netuid": 52,
+     "old": null,
+     "new": "Dojo"
+    },
+    {
+     "netuid": 53,
+     "old": null,
+     "new": "Efficient Frontier"
+    },
+    {
+     "netuid": 54,
+     "old": null,
+     "new": "WebGenieAI"
+    },
+    {
+     "netuid": 55,
+     "old": null,
+     "new": "Precog"
+    },
+    {
+     "netuid": 56,
+     "old": null,
+     "new": "Gradients"
+    },
+    {
+     "netuid": 57,
+     "old": null,
+     "new": "Gaia"
+    },
+    {
+     "netuid": 58,
+     "old": null,
+     "new": "Dippy Speech"
+    },
+    {
+     "netuid": 59,
+     "old": null,
+     "new": "Agent Arena by Masa"
+    },
+    {
+     "netuid": 60,
+     "old": null,
+     "new": "Bitsec"
+    },
+    {
+     "netuid": 61,
+     "old": null,
+     "new": "Red Team"
+    },
+    {
+     "netuid": 62,
+     "old": null,
+     "new": "AgenTao"
+    },
+    {
+     "netuid": 63,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 64,
+     "old": null,
+     "new": "Chutes"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "64": "Chutes",
+    "4": "Targon",
+    "51": "Compute Subnet",
+    "34": "BitMind",
+    "19": "Nineteen",
+    "8": "Proprietary Trading Network",
+    "46": "NeuralAI",
+    "11": "Dippy Roleplay",
+    "42": "Real-Time Data by Masa",
+    "13": "Dataverse",
+    "53": "Efficient Frontier",
+    "16": "BitAds",
+    "10": "Sturdy",
+    "1": "Apex",
+    "30": "Bettensor",
+    "5": "Open Kaito",
+    "48": "Nextplace AI",
+    "33": "ReadyAI",
+    "9": "Pretraining",
+    "50": "Synth",
+    "29": "Coldint",
+    "35": "LogicNet",
+    "6": "Infinite Games",
+    "3": "Templar",
+    "58": "Dippy Speech",
+    "56": "Gradients",
+    "41": "Sportstensor",
+    "44": "Score",
+    "45": "Gen42 - Rizzo",
+    "61": "Red Team",
+    "25": "Protein Folding",
+    "59": "Agent Arena by Masa",
+    "2": "Omron",
+    "43": "Graphite",
+    "27": "NI Compute",
+    "57": "Gaia",
+    "12": "Horde",
+    "40": "Chunking",
+    "18": "Cortex.t",
+    "20": "BitAgent - Rizzo",
+    "47": "Condense AI",
+    "22": "Desearch",
+    "52": "Dojo",
+    "32": "It's AI",
+    "24": "Omega",
+    "39": "EdgeMaxxing",
+    "60": "Bitsec",
+    "55": "Precog",
+    "14": "VectorStore",
+    "17": "Three Gen",
+    "49": "Hivetrain AutoML",
+    "15": "De-Val",
+    "31": "NAS Chain",
+    "62": "AgenTao",
+    "38": "Distributed Training Subnet",
+    "37": "Finetuning",
+    "21": "Omega Any-to-any",
+    "36": "Web Agents - Autoppia",
+    "28": "Unknown",
+    "23": "SocialTensor",
+    "54": "WebGenieAI",
+    "7": "Subvortex",
+    "26": "Unknown",
+    "63": "Unknown"
+   }
+  },
+  {
+   "captured_at": "20250305080110",
+   "date": "2025-03-05",
+   "window": "2025-02-14 .. 2025-03-05",
+   "changes": [
+    {
+     "netuid": 13,
+     "old": "Dataverse",
+     "new": "Data Universe"
+    },
+    {
+     "netuid": 28,
+     "old": "Unknown",
+     "new": "LOL"
+    },
+    {
+     "netuid": 45,
+     "old": "Gen42 - Rizzo",
+     "new": "SWE - Rizzo"
+    },
+    {
+     "netuid": 46,
+     "old": "NeuralAI",
+     "new": "Neural3D"
+    },
+    {
+     "netuid": 65,
+     "old": null,
+     "new": "TAO Private Network"
+    },
+    {
+     "netuid": 66,
+     "old": null,
+     "new": "FakeNews"
+    },
+    {
+     "netuid": 67,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 68,
+     "old": null,
+     "new": "Nova"
+    },
+    {
+     "netuid": 69,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 70,
+     "old": null,
+     "new": "Unknown"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "64": "Chutes",
+    "4": "Targon",
+    "8": "Proprietary Trading Network",
+    "34": "BitMind",
+    "51": "Compute Subnet",
+    "19": "Nineteen",
+    "10": "Sturdy",
+    "13": "Data Universe",
+    "1": "Apex",
+    "3": "Templar",
+    "56": "Gradients",
+    "11": "Dippy Roleplay",
+    "68": "Nova",
+    "42": "Real-Time Data by Masa",
+    "9": "Pretraining",
+    "25": "Protein Folding",
+    "53": "Efficient Frontier",
+    "41": "Sportstensor",
+    "5": "Open Kaito",
+    "52": "Dojo",
+    "43": "Graphite",
+    "29": "Coldint",
+    "6": "Infinite Games",
+    "30": "Bettensor",
+    "46": "Neural3D",
+    "45": "SWE - Rizzo",
+    "48": "Nextplace AI",
+    "44": "Score",
+    "70": "Unknown",
+    "17": "Three Gen",
+    "16": "BitAds",
+    "20": "BitAgent - Rizzo",
+    "40": "Chunking",
+    "32": "It's AI",
+    "37": "Finetuning",
+    "50": "Synth",
+    "58": "Dippy Speech",
+    "27": "NI Compute",
+    "33": "ReadyAI",
+    "59": "Agent Arena by Masa",
+    "61": "Red Team",
+    "21": "Omega Any-to-any",
+    "35": "LogicNet",
+    "63": "Unknown",
+    "22": "Desearch",
+    "47": "Condense AI",
+    "12": "Horde",
+    "60": "Bitsec",
+    "57": "Gaia",
+    "24": "Omega",
+    "2": "Omron",
+    "55": "Precog",
+    "65": "TAO Private Network",
+    "39": "EdgeMaxxing",
+    "69": "Unknown",
+    "18": "Cortex.t",
+    "38": "Distributed Training Subnet",
+    "62": "AgenTao",
+    "36": "Web Agents - Autoppia",
+    "26": "Unknown",
+    "66": "FakeNews",
+    "23": "SocialTensor",
+    "15": "De-Val",
+    "14": "VectorStore",
+    "28": "LOL",
+    "7": "Subvortex",
+    "67": "Unknown",
+    "54": "WebGenieAI",
+    "31": "NAS Chain",
+    "49": "Hivetrain AutoML"
+   }
+  },
+  {
+   "captured_at": "20250427101758",
+   "date": "2025-04-27",
+   "window": "2025-03-05 .. 2025-04-27",
+   "changes": [
+    {
+     "netuid": 2,
+     "old": "Omron",
+     "new": "omron"
+    },
+    {
+     "netuid": 3,
+     "old": "Templar",
+     "new": "\u03c4emplar"
+    },
+    {
+     "netuid": 5,
+     "old": "Open Kaito",
+     "new": "OpenKaito"
+    },
+    {
+     "netuid": 7,
+     "old": "Subvortex",
+     "new": "SubVortex"
+    },
+    {
+     "netuid": 9,
+     "old": "Pretraining",
+     "new": "Pretrain"
+    },
+    {
+     "netuid": 11,
+     "old": "Dippy Roleplay",
+     "new": "Dippy"
+    },
+    {
+     "netuid": 12,
+     "old": "Horde",
+     "new": "Compute Horde"
+    },
+    {
+     "netuid": 14,
+     "old": "VectorStore",
+     "new": "TAOHash"
+    },
+    {
+     "netuid": 15,
+     "old": "De-Val",
+     "new": "de_val"
+    },
+    {
+     "netuid": 17,
+     "old": "Three Gen",
+     "new": "404\u2014GEN"
+    },
+    {
+     "netuid": 18,
+     "old": "Cortex.t",
+     "new": "Zeus"
+    },
+    {
+     "netuid": 19,
+     "old": "Nineteen",
+     "new": "Nineteen.ai"
+    },
+    {
+     "netuid": 21,
+     "old": "Omega Any-to-any",
+     "new": "OMEGA Any-to-Any"
+    },
+    {
+     "netuid": 23,
+     "old": "SocialTensor",
+     "new": "Nuance"
+    },
+    {
+     "netuid": 24,
+     "old": "Omega",
+     "new": "OMEGA Labs"
+    },
+    {
+     "netuid": 25,
+     "old": "Protein Folding",
+     "new": "Folding"
+    },
+    {
+     "netuid": 26,
+     "old": "Unknown",
+     "new": "Storb"
+    },
+    {
+     "netuid": 28,
+     "old": "LOL",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 31,
+     "old": "NAS Chain",
+     "new": "NullUntilBoot"
+    },
+    {
+     "netuid": 32,
+     "old": "It's AI",
+     "new": "ItsAI"
+    },
+    {
+     "netuid": 36,
+     "old": "Web Agents - Autoppia",
+     "new": "web-agents"
+    },
+    {
+     "netuid": 38,
+     "old": "Distributed Training Subnet",
+     "new": "Distributed Training"
+    },
+    {
+     "netuid": 39,
+     "old": "EdgeMaxxing",
+     "new": "w.ai (Parked)"
+    },
+    {
+     "netuid": 41,
+     "old": "Sportstensor",
+     "new": "SPORTSTENSOR"
+    },
+    {
+     "netuid": 47,
+     "old": "Condense AI",
+     "new": "Condenses.ai"
+    },
+    {
+     "netuid": 48,
+     "old": "Nextplace AI",
+     "new": "NextPlace"
+    },
+    {
+     "netuid": 49,
+     "old": "Hivetrain AutoML",
+     "new": "polariscloud.ai"
+    },
+    {
+     "netuid": 51,
+     "old": "Compute Subnet",
+     "new": "Celium"
+    },
+    {
+     "netuid": 53,
+     "old": "Efficient Frontier",
+     "new": "EfficientFrontier"
+    },
+    {
+     "netuid": 60,
+     "old": "Bitsec",
+     "new": "Bitsec.ai"
+    },
+    {
+     "netuid": 61,
+     "old": "Red Team",
+     "new": "RedTeam"
+    },
+    {
+     "netuid": 62,
+     "old": "AgenTao",
+     "new": "Agentao"
+    },
+    {
+     "netuid": 63,
+     "old": "Unknown",
+     "new": "Alpha Trader Exchange (ATX)"
+    },
+    {
+     "netuid": 65,
+     "old": "TAO Private Network",
+     "new": "Tensor Private Network (TPN)"
+    },
+    {
+     "netuid": 68,
+     "old": "Nova",
+     "new": "NOVA"
+    },
+    {
+     "netuid": 70,
+     "old": "Unknown",
+     "new": "Vericore"
+    },
+    {
+     "netuid": 71,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 72,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 73,
+     "old": null,
+     "new": "merit"
+    },
+    {
+     "netuid": 74,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 75,
+     "old": null,
+     "new": "Hippius"
+    },
+    {
+     "netuid": 76,
+     "old": null,
+     "new": "Safe Scan"
+    },
+    {
+     "netuid": 77,
+     "old": null,
+     "new": "Liquidity"
+    },
+    {
+     "netuid": 78,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 79,
+     "old": null,
+     "new": "\u03c4aos"
+    },
+    {
+     "netuid": 80,
+     "old": null,
+     "new": "AI Factory"
+    },
+    {
+     "netuid": 81,
+     "old": null,
+     "new": "Patrol (TAO.com)"
+    },
+    {
+     "netuid": 82,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 83,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 84,
+     "old": null,
+     "new": "Docs-Insights (Ta\u03c4su)"
+    },
+    {
+     "netuid": 85,
+     "old": null,
+     "new": "Vidaio"
+    },
+    {
+     "netuid": 86,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 87,
+     "old": null,
+     "new": "CheckerChain"
+    },
+    {
+     "netuid": 88,
+     "old": null,
+     "new": "S\u03c4\u03b1king"
+    },
+    {
+     "netuid": 89,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 90,
+     "old": null,
+     "new": "brain"
+    },
+    {
+     "netuid": 91,
+     "old": null,
+     "new": "tensorprox"
+    },
+    {
+     "netuid": 92,
+     "old": null,
+     "new": "ReinforcedAI"
+    },
+    {
+     "netuid": 93,
+     "old": null,
+     "new": "Bitcast"
+    },
+    {
+     "netuid": 94,
+     "old": null,
+     "new": "Eastworld"
+    },
+    {
+     "netuid": 95,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 96,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 97,
+     "old": null,
+     "new": "LOADING"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "64": "Chutes",
+    "8": "Proprietary Trading Network",
+    "4": "Targon",
+    "56": "Gradients",
+    "51": "Celium",
+    "3": "\u03c4emplar",
+    "19": "Nineteen.ai",
+    "1": "Apex",
+    "14": "TAOHash",
+    "68": "NOVA",
+    "13": "Data Universe",
+    "34": "BitMind",
+    "17": "404\u2014GEN",
+    "52": "Dojo",
+    "44": "Score",
+    "9": "Pretrain",
+    "5": "OpenKaito",
+    "75": "Hippius",
+    "43": "Graphite",
+    "25": "Folding",
+    "53": "EfficientFrontier",
+    "33": "ReadyAI",
+    "42": "Real-Time Data by Masa",
+    "12": "Compute Horde",
+    "81": "Patrol (TAO.com)",
+    "10": "Sturdy",
+    "41": "SPORTSTENSOR",
+    "6": "Infinite Games",
+    "20": "BitAgent - Rizzo",
+    "45": "SWE - Rizzo",
+    "18": "Zeus",
+    "22": "Desearch",
+    "11": "Dippy",
+    "2": "omron",
+    "15": "de_val",
+    "57": "Gaia",
+    "38": "Distributed Training",
+    "30": "Bettensor",
+    "48": "NextPlace",
+    "37": "Finetuning",
+    "61": "RedTeam",
+    "55": "Precog",
+    "79": "\u03c4aos",
+    "60": "Bitsec.ai",
+    "32": "ItsAI",
+    "50": "Synth",
+    "65": "Tensor Private Network (TPN)",
+    "72": "Unknown",
+    "21": "OMEGA Any-to-Any",
+    "80": "AI Factory",
+    "85": "Vidaio",
+    "16": "BitAds",
+    "26": "Storb",
+    "23": "Nuance",
+    "76": "Safe Scan",
+    "40": "Chunking",
+    "24": "OMEGA Labs",
+    "28": "Unknown",
+    "46": "Neural3D",
+    "36": "web-agents",
+    "29": "Coldint",
+    "27": "NI Compute",
+    "7": "SubVortex",
+    "77": "Liquidity",
+    "31": "NullUntilBoot",
+    "59": "Agent Arena by Masa",
+    "58": "Dippy Speech",
+    "63": "Alpha Trader Exchange (ATX)",
+    "49": "polariscloud.ai",
+    "70": "Vericore",
+    "54": "WebGenieAI",
+    "39": "w.ai (Parked)",
+    "73": "merit",
+    "47": "Condenses.ai",
+    "66": "FakeNews",
+    "62": "Agentao",
+    "35": "LogicNet",
+    "69": "Unknown",
+    "74": "Unknown",
+    "67": "Unknown",
+    "84": "Docs-Insights (Ta\u03c4su)",
+    "71": "Unknown",
+    "78": "Unknown",
+    "88": "S\u03c4\u03b1king",
+    "86": "Unknown",
+    "82": "Unknown",
+    "90": "brain",
+    "91": "tensorprox",
+    "87": "CheckerChain",
+    "92": "ReinforcedAI",
+    "89": "Unknown",
+    "93": "Bitcast",
+    "96": "Unknown",
+    "94": "Eastworld",
+    "97": "LOADING",
+    "95": "Unknown",
+    "83": "Unknown"
+   }
+  },
+  {
+   "captured_at": "20250529105718",
+   "date": "2025-05-29",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20250628183128",
+   "date": "2025-06-28",
+   "window": "2025-05-29 .. 2025-06-28",
+   "changes": [
+    {
+     "netuid": 0,
+     "old": null,
+     "new": "Root"
+    },
+    {
+     "netuid": 1,
+     "old": null,
+     "new": "Apex"
+    },
+    {
+     "netuid": 2,
+     "old": null,
+     "new": "omron"
+    },
+    {
+     "netuid": 3,
+     "old": null,
+     "new": "\u03c4emplar"
+    },
+    {
+     "netuid": 4,
+     "old": null,
+     "new": "Targon"
+    },
+    {
+     "netuid": 5,
+     "old": null,
+     "new": "OpenKaito"
+    },
+    {
+     "netuid": 6,
+     "old": null,
+     "new": "Infinite Games"
+    },
+    {
+     "netuid": 7,
+     "old": null,
+     "new": "SubVortex"
+    },
+    {
+     "netuid": 8,
+     "old": null,
+     "new": "Proprietary Trading Network"
+    },
+    {
+     "netuid": 9,
+     "old": null,
+     "new": "iota"
+    },
+    {
+     "netuid": 10,
+     "old": null,
+     "new": "Sturdy"
+    },
+    {
+     "netuid": 11,
+     "old": null,
+     "new": "Dippy"
+    },
+    {
+     "netuid": 12,
+     "old": null,
+     "new": "Compute Horde"
+    },
+    {
+     "netuid": 13,
+     "old": null,
+     "new": "Data Universe"
+    },
+    {
+     "netuid": 14,
+     "old": null,
+     "new": "TAOHash"
+    },
+    {
+     "netuid": 15,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 16,
+     "old": null,
+     "new": "HashTensor"
+    },
+    {
+     "netuid": 17,
+     "old": null,
+     "new": "404\u2014GEN"
+    },
+    {
+     "netuid": 18,
+     "old": null,
+     "new": "Zeus"
+    },
+    {
+     "netuid": 19,
+     "old": null,
+     "new": "Nineteen.ai"
+    },
+    {
+     "netuid": 20,
+     "old": null,
+     "new": "BitAgent - Rizzo"
+    },
+    {
+     "netuid": 21,
+     "old": null,
+     "new": "OMEGA Any-to-Any"
+    },
+    {
+     "netuid": 22,
+     "old": null,
+     "new": "Desearch"
+    },
+    {
+     "netuid": 23,
+     "old": null,
+     "new": "Nuance"
+    },
+    {
+     "netuid": 24,
+     "old": null,
+     "new": "OMEGA Labs"
+    },
+    {
+     "netuid": 25,
+     "old": null,
+     "new": "Mainframe"
+    },
+    {
+     "netuid": 26,
+     "old": null,
+     "new": "Storb"
+    },
+    {
+     "netuid": 27,
+     "old": null,
+     "new": "Neural Internet"
+    },
+    {
+     "netuid": 28,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 29,
+     "old": null,
+     "new": "Coldint"
+    },
+    {
+     "netuid": 30,
+     "old": null,
+     "new": "Bettensor"
+    },
+    {
+     "netuid": 31,
+     "old": null,
+     "new": "CANDLES"
+    },
+    {
+     "netuid": 32,
+     "old": null,
+     "new": "ItsAI"
+    },
+    {
+     "netuid": 33,
+     "old": null,
+     "new": "ReadyAI"
+    },
+    {
+     "netuid": 34,
+     "old": null,
+     "new": "BitMind"
+    },
+    {
+     "netuid": 35,
+     "old": null,
+     "new": "LogicNet"
+    },
+    {
+     "netuid": 36,
+     "old": null,
+     "new": "Web Agents - Autoppia"
+    },
+    {
+     "netuid": 37,
+     "old": null,
+     "new": "Finetuning"
+    },
+    {
+     "netuid": 38,
+     "old": null,
+     "new": "Distributed Training"
+    },
+    {
+     "netuid": 39,
+     "old": null,
+     "new": "\ud808\udd9c\u1d21.\u1d00\u026a\u23ab\ud808\udc2d\ua66e\ud808\udc2d\u23a7\u0299\u1d00\ua731\u026a\u029f\u026a\u1d04\u1d00\ud808\udd9c"
+    },
+    {
+     "netuid": 40,
+     "old": null,
+     "new": "Chunking"
+    },
+    {
+     "netuid": 41,
+     "old": null,
+     "new": "SPORTSTENSOR"
+    },
+    {
+     "netuid": 42,
+     "old": null,
+     "new": "Real-Time Data by Masa"
+    },
+    {
+     "netuid": 43,
+     "old": null,
+     "new": "Graphite"
+    },
+    {
+     "netuid": 44,
+     "old": null,
+     "new": "Score"
+    },
+    {
+     "netuid": 45,
+     "old": null,
+     "new": "SWE - Rizzo"
+    },
+    {
+     "netuid": 46,
+     "old": null,
+     "new": "Neural3D"
+    },
+    {
+     "netuid": 47,
+     "old": null,
+     "new": "for sale"
+    },
+    {
+     "netuid": 48,
+     "old": null,
+     "new": "NextPlace"
+    },
+    {
+     "netuid": 49,
+     "old": null,
+     "new": "polariscloud.ai"
+    },
+    {
+     "netuid": 50,
+     "old": null,
+     "new": "Synth"
+    },
+    {
+     "netuid": 51,
+     "old": null,
+     "new": "Celium"
+    },
+    {
+     "netuid": 52,
+     "old": null,
+     "new": "Dojo"
+    },
+    {
+     "netuid": 53,
+     "old": null,
+     "new": "EfficientFrontier"
+    },
+    {
+     "netuid": 54,
+     "old": null,
+     "new": "Yanez MIID"
+    },
+    {
+     "netuid": 55,
+     "old": null,
+     "new": "Precog"
+    },
+    {
+     "netuid": 56,
+     "old": null,
+     "new": "Gradients"
+    },
+    {
+     "netuid": 57,
+     "old": null,
+     "new": "Gaia"
+    },
+    {
+     "netuid": 58,
+     "old": null,
+     "new": "Dippy Speech"
+    },
+    {
+     "netuid": 59,
+     "old": null,
+     "new": "Agent Arena by Masa"
+    },
+    {
+     "netuid": 60,
+     "old": null,
+     "new": "Bitsec.ai"
+    },
+    {
+     "netuid": 61,
+     "old": null,
+     "new": "RedTeam"
+    },
+    {
+     "netuid": 62,
+     "old": null,
+     "new": "Ridges AI"
+    },
+    {
+     "netuid": 63,
+     "old": null,
+     "new": "Quantum"
+    },
+    {
+     "netuid": 64,
+     "old": null,
+     "new": "Chutes"
+    },
+    {
+     "netuid": 65,
+     "old": null,
+     "new": "TAO Private Network"
+    },
+    {
+     "netuid": 66,
+     "old": null,
+     "new": "FakeNews"
+    },
+    {
+     "netuid": 67,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 68,
+     "old": null,
+     "new": "NOVA"
+    },
+    {
+     "netuid": 69,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 70,
+     "old": null,
+     "new": "Vericore"
+    },
+    {
+     "netuid": 71,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 72,
+     "old": null,
+     "new": "StreetVision by NATIX"
+    },
+    {
+     "netuid": 73,
+     "old": null,
+     "new": "merit"
+    },
+    {
+     "netuid": 74,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 75,
+     "old": null,
+     "new": "Hippius"
+    },
+    {
+     "netuid": 76,
+     "old": null,
+     "new": "Safe Scan"
+    },
+    {
+     "netuid": 77,
+     "old": null,
+     "new": "Liquidity"
+    },
+    {
+     "netuid": 78,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 79,
+     "old": null,
+     "new": "\u03c4aos"
+    },
+    {
+     "netuid": 80,
+     "old": null,
+     "new": "AI Factory"
+    },
+    {
+     "netuid": 81,
+     "old": null,
+     "new": "Patrol (TAO.com)"
+    },
+    {
+     "netuid": 82,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 83,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 84,
+     "old": null,
+     "new": "Docs-Insights (Ta\u03c4su)"
+    },
+    {
+     "netuid": 85,
+     "old": null,
+     "new": "Vidaio"
+    },
+    {
+     "netuid": 86,
+     "old": null,
+     "new": "MIAO"
+    },
+    {
+     "netuid": 87,
+     "old": null,
+     "new": "CheckerChain"
+    },
+    {
+     "netuid": 88,
+     "old": null,
+     "new": "Investing"
+    },
+    {
+     "netuid": 89,
+     "old": null,
+     "new": "InfiniteVibe.ai"
+    },
+    {
+     "netuid": 90,
+     "old": null,
+     "new": "brain"
+    },
+    {
+     "netuid": 91,
+     "old": null,
+     "new": "tensorprox"
+    },
+    {
+     "netuid": 92,
+     "old": null,
+     "new": "ReinforcedAI"
+    },
+    {
+     "netuid": 93,
+     "old": null,
+     "new": "Bitcast"
+    },
+    {
+     "netuid": 94,
+     "old": null,
+     "new": "Eastworld"
+    },
+    {
+     "netuid": 95,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 96,
+     "old": null,
+     "new": "FLock OFF"
+    },
+    {
+     "netuid": 97,
+     "old": null,
+     "new": "FlameWire"
+    },
+    {
+     "netuid": 98,
+     "old": null,
+     "new": "Creator"
+    },
+    {
+     "netuid": 99,
+     "old": null,
+     "new": "Algo"
+    },
+    {
+     "netuid": 100,
+     "old": null,
+     "new": "Signal"
+    },
+    {
+     "netuid": 101,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 102,
+     "old": null,
+     "new": "for sale"
+    },
+    {
+     "netuid": 103,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 104,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 105,
+     "old": null,
+     "new": "SoundsRight"
+    },
+    {
+     "netuid": 106,
+     "old": null,
+     "new": "VoidAI"
+    },
+    {
+     "netuid": 107,
+     "old": null,
+     "new": "Tiger Alpha"
+    },
+    {
+     "netuid": 108,
+     "old": null,
+     "new": "Internet of Intelligence"
+    },
+    {
+     "netuid": 109,
+     "old": null,
+     "new": "Si"
+    },
+    {
+     "netuid": 110,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 111,
+     "old": null,
+     "new": "oneoneone"
+    },
+    {
+     "netuid": 112,
+     "old": null,
+     "new": "TopSecret"
+    },
+    {
+     "netuid": 113,
+     "old": null,
+     "new": "taonado"
+    },
+    {
+     "netuid": 114,
+     "old": null,
+     "new": "\u0404clipse Project"
+    },
+    {
+     "netuid": 115,
+     "old": null,
+     "new": "Cognify"
+    },
+    {
+     "netuid": 116,
+     "old": null,
+     "new": "SolMev"
+    },
+    {
+     "netuid": 117,
+     "old": null,
+     "new": "RNA"
+    },
+    {
+     "netuid": 118,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 119,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 120,
+     "old": null,
+     "new": "affine"
+    },
+    {
+     "netuid": 121,
+     "old": null,
+     "new": "sundae_bar"
+    },
+    {
+     "netuid": 122,
+     "old": null,
+     "new": "Bitrecs"
+    },
+    {
+     "netuid": 123,
+     "old": null,
+     "new": "MANTIS"
+    },
+    {
+     "netuid": 124,
+     "old": null,
+     "new": "Swarm"
+    },
+    {
+     "netuid": 125,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 126,
+     "old": null,
+     "new": "Tiger Beta"
+    },
+    {
+     "netuid": 127,
+     "old": null,
+     "new": "Cel AI"
+    },
+    {
+     "netuid": 128,
+     "old": null,
+     "new": "ByteLeap"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "64": "Chutes",
+    "51": "Celium",
+    "4": "Targon",
+    "3": "\u03c4emplar",
+    "56": "Gradients",
+    "8": "Proprietary Trading Network",
+    "5": "OpenKaito",
+    "44": "Score",
+    "39": "\ud808\udd9c\u1d21.\u1d00\u026a\u23ab\ud808\udc2d\ua66e\ud808\udc2d\u23a7\u0299\u1d00\ua731\u026a\u029f\u026a\u1d04\u1d00\ud808\udd9c",
+    "14": "TAOHash",
+    "9": "iota",
+    "19": "Nineteen.ai",
+    "17": "404\u2014GEN",
+    "34": "BitMind",
+    "63": "Quantum",
+    "1": "Apex",
+    "13": "Data Universe",
+    "68": "NOVA",
+    "33": "ReadyAI",
+    "12": "Compute Horde",
+    "73": "merit",
+    "10": "Sturdy",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "43": "Graphite",
+    "62": "Ridges AI",
+    "77": "Liquidity",
+    "75": "Hippius",
+    "25": "Mainframe",
+    "11": "Dippy",
+    "41": "SPORTSTENSOR",
+    "2": "omron",
+    "50": "Synth",
+    "81": "Patrol (TAO.com)",
+    "57": "Gaia",
+    "37": "Finetuning",
+    "45": "SWE - Rizzo",
+    "6": "Infinite Games",
+    "42": "Real-Time Data by Masa",
+    "15": "Unknown",
+    "85": "Vidaio",
+    "20": "BitAgent - Rizzo",
+    "22": "Desearch",
+    "55": "Precog",
+    "16": "HashTensor",
+    "69": "Unknown",
+    "30": "Bettensor",
+    "72": "StreetVision by NATIX",
+    "18": "Zeus",
+    "28": "Unknown",
+    "27": "Neural Internet",
+    "106": "VoidAI",
+    "61": "RedTeam",
+    "21": "OMEGA Any-to-Any",
+    "32": "ItsAI",
+    "54": "Yanez MIID",
+    "48": "NextPlace",
+    "38": "Distributed Training",
+    "26": "Storb",
+    "40": "Chunking",
+    "88": "Investing",
+    "36": "Web Agents - Autoppia",
+    "29": "Coldint",
+    "31": "CANDLES",
+    "65": "TAO Private Network",
+    "24": "OMEGA Labs",
+    "46": "Neural3D",
+    "58": "Dippy Speech",
+    "23": "Nuance",
+    "7": "SubVortex",
+    "78": "Unknown",
+    "35": "LogicNet",
+    "60": "Bitsec.ai",
+    "47": "for sale",
+    "49": "polariscloud.ai",
+    "82": "Unknown",
+    "79": "\u03c4aos",
+    "59": "Agent Arena by Masa",
+    "70": "Vericore",
+    "76": "Safe Scan",
+    "66": "FakeNews",
+    "96": "FLock OFF",
+    "74": "Unknown",
+    "80": "AI Factory",
+    "93": "Bitcast",
+    "91": "tensorprox",
+    "98": "Creator",
+    "84": "Docs-Insights (Ta\u03c4su)",
+    "67": "Unknown",
+    "104": "Unknown",
+    "92": "ReinforcedAI",
+    "94": "Eastworld",
+    "90": "brain",
+    "86": "MIAO",
+    "107": "Tiger Alpha",
+    "87": "CheckerChain",
+    "113": "taonado",
+    "71": "Unknown",
+    "97": "FlameWire",
+    "105": "SoundsRight",
+    "108": "Internet of Intelligence",
+    "114": "\u0404clipse Project",
+    "89": "InfiniteVibe.ai",
+    "111": "oneoneone",
+    "123": "MANTIS",
+    "121": "sundae_bar",
+    "124": "Swarm",
+    "120": "affine",
+    "83": "Unknown",
+    "95": "Unknown",
+    "100": "Signal",
+    "117": "RNA",
+    "99": "Algo",
+    "101": "Unknown",
+    "116": "SolMev",
+    "103": "Unknown",
+    "102": "for sale",
+    "122": "Bitrecs",
+    "110": "Unknown",
+    "112": "TopSecret",
+    "126": "Tiger Beta",
+    "115": "Cognify",
+    "127": "Cel AI",
+    "109": "Si",
+    "125": "Unknown",
+    "119": "Unknown",
+    "118": "Unknown",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20250711155903",
+   "date": "2025-07-11",
+   "window": "2025-06-28 .. 2025-07-11",
+   "changes": [
+    {
+     "netuid": 39,
+     "old": "\ud808\udd9c\u1d21.\u1d00\u026a\u23ab\ud808\udc2d\ua66e\ud808\udc2d\u23a7\u0299\u1d00\ua731\u026a\u029f\u026a\u1d04\u1d00\ud808\udd9c",
+     "new": "basilica"
+    },
+    {
+     "netuid": 73,
+     "old": "merit",
+     "new": "MetaHash"
+    },
+    {
+     "netuid": 89,
+     "old": "InfiniteVibe.ai",
+     "new": "InfiniteHash"
+    },
+    {
+     "netuid": 99,
+     "old": "Algo",
+     "new": "Neza"
+    },
+    {
+     "netuid": 102,
+     "old": "for sale",
+     "new": "Get Help: 1-800-TAO-HOPE"
+    },
+    {
+     "netuid": 103,
+     "old": "Unknown",
+     "new": "HappyAI"
+    },
+    {
+     "netuid": 115,
+     "old": "Cognify",
+     "new": "SoulX"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "64": "Chutes",
+    "51": "Celium",
+    "4": "Targon",
+    "3": "\u03c4emplar",
+    "56": "Gradients",
+    "8": "Proprietary Trading Network",
+    "5": "OpenKaito",
+    "44": "Score",
+    "9": "iota",
+    "14": "TAOHash",
+    "17": "404\u2014GEN",
+    "34": "BitMind",
+    "33": "ReadyAI",
+    "19": "Nineteen.ai",
+    "39": "basilica",
+    "1": "Apex",
+    "13": "Data Universe",
+    "68": "NOVA",
+    "12": "Compute Horde",
+    "11": "Dippy",
+    "63": "Quantum",
+    "10": "Sturdy",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "43": "Graphite",
+    "75": "Hippius",
+    "62": "Ridges AI",
+    "50": "Synth",
+    "73": "MetaHash",
+    "37": "Finetuning",
+    "41": "SPORTSTENSOR",
+    "77": "Liquidity",
+    "81": "Patrol (TAO.com)",
+    "25": "Mainframe",
+    "2": "omron",
+    "29": "Coldint",
+    "45": "SWE - Rizzo",
+    "57": "Gaia",
+    "6": "Infinite Games",
+    "42": "Real-Time Data by Masa",
+    "89": "InfiniteHash",
+    "36": "Web Agents - Autoppia",
+    "106": "VoidAI",
+    "20": "BitAgent - Rizzo",
+    "85": "Vidaio",
+    "27": "Neural Internet",
+    "31": "CANDLES",
+    "22": "Desearch",
+    "30": "Bettensor",
+    "16": "HashTensor",
+    "40": "Chunking",
+    "66": "FakeNews",
+    "72": "StreetVision by NATIX",
+    "15": "Unknown",
+    "18": "Zeus",
+    "55": "Precog",
+    "58": "Dippy Speech",
+    "69": "Unknown",
+    "32": "ItsAI",
+    "28": "Unknown",
+    "61": "RedTeam",
+    "21": "OMEGA Any-to-Any",
+    "46": "Neural3D",
+    "26": "Storb",
+    "7": "SubVortex",
+    "48": "NextPlace",
+    "38": "Distributed Training",
+    "23": "Nuance",
+    "24": "OMEGA Labs",
+    "65": "TAO Private Network",
+    "54": "Yanez MIID",
+    "60": "Bitsec.ai",
+    "59": "Agent Arena by Masa",
+    "88": "Investing",
+    "47": "for sale",
+    "35": "LogicNet",
+    "49": "polariscloud.ai",
+    "78": "Unknown",
+    "76": "Safe Scan",
+    "79": "\u03c4aos",
+    "98": "Creator",
+    "70": "Vericore",
+    "96": "FLock OFF",
+    "93": "Bitcast",
+    "82": "Unknown",
+    "74": "Unknown",
+    "80": "AI Factory",
+    "67": "Unknown",
+    "84": "Docs-Insights (Ta\u03c4su)",
+    "91": "tensorprox",
+    "94": "Eastworld",
+    "71": "Unknown",
+    "92": "ReinforcedAI",
+    "104": "Unknown",
+    "87": "CheckerChain",
+    "90": "brain",
+    "86": "MIAO",
+    "108": "Internet of Intelligence",
+    "113": "taonado",
+    "114": "\u0404clipse Project",
+    "97": "FlameWire",
+    "123": "MANTIS",
+    "107": "Tiger Alpha",
+    "105": "SoundsRight",
+    "124": "Swarm",
+    "111": "oneoneone",
+    "121": "sundae_bar",
+    "109": "Si",
+    "122": "Bitrecs",
+    "127": "Cel AI",
+    "120": "affine",
+    "125": "Unknown",
+    "102": "Get Help: 1-800-TAO-HOPE",
+    "83": "Unknown",
+    "95": "Unknown",
+    "100": "Signal",
+    "117": "RNA",
+    "99": "Neza",
+    "101": "Unknown",
+    "116": "SolMev",
+    "115": "SoulX",
+    "110": "Unknown",
+    "112": "TopSecret",
+    "126": "Tiger Beta",
+    "119": "Unknown",
+    "118": "Unknown",
+    "128": "ByteLeap",
+    "103": "HappyAI"
+   }
+  },
+  {
+   "captured_at": "20250803055029",
+   "date": "2025-08-03",
+   "window": "2025-07-11 .. 2025-08-03",
+   "changes": [
+    {
+     "netuid": 10,
+     "old": "Sturdy",
+     "new": "SN10"
+    },
+    {
+     "netuid": 41,
+     "old": "SPORTSTENSOR",
+     "new": "Sportstensor"
+    },
+    {
+     "netuid": 46,
+     "old": "Neural3D",
+     "new": "Charity Auction"
+    },
+    {
+     "netuid": 51,
+     "old": "Celium",
+     "new": "lium.io"
+    },
+    {
+     "netuid": 66,
+     "old": "FakeNews",
+     "new": "Oceans"
+    },
+    {
+     "netuid": 71,
+     "old": "Unknown",
+     "new": "Kora"
+    },
+    {
+     "netuid": 102,
+     "old": "Get Help: 1-800-TAO-HOPE",
+     "new": "BetterTherapy"
+    },
+    {
+     "netuid": 109,
+     "old": "Si",
+     "new": "Taoillium"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "64": "Chutes",
+    "4": "Targon",
+    "3": "\u03c4emplar",
+    "51": "lium.io",
+    "56": "Gradients",
+    "8": "Proprietary Trading Network",
+    "9": "iota",
+    "44": "Score",
+    "5": "OpenKaito",
+    "14": "TAOHash",
+    "63": "Quantum",
+    "62": "Ridges AI",
+    "34": "BitMind",
+    "33": "ReadyAI",
+    "19": "Nineteen.ai",
+    "17": "404\u2014GEN",
+    "13": "Data Universe",
+    "1": "Apex",
+    "68": "NOVA",
+    "39": "basilica",
+    "11": "Dippy",
+    "43": "Graphite",
+    "10": "SN10",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "12": "Compute Horde",
+    "75": "Hippius",
+    "41": "Sportstensor",
+    "48": "NextPlace",
+    "50": "Synth",
+    "25": "Mainframe",
+    "77": "Liquidity",
+    "81": "Patrol (TAO.com)",
+    "37": "Finetuning",
+    "57": "Gaia",
+    "30": "Bettensor",
+    "2": "omron",
+    "6": "Infinite Games",
+    "73": "MetaHash",
+    "20": "BitAgent - Rizzo",
+    "18": "Zeus",
+    "45": "SWE - Rizzo",
+    "35": "LogicNet",
+    "89": "InfiniteHash",
+    "42": "Real-Time Data by Masa",
+    "85": "Vidaio",
+    "22": "Desearch",
+    "72": "StreetVision by NATIX",
+    "31": "CANDLES",
+    "32": "ItsAI",
+    "29": "Coldint",
+    "36": "Web Agents - Autoppia",
+    "93": "Bitcast",
+    "16": "HashTensor",
+    "106": "VoidAI",
+    "61": "RedTeam",
+    "27": "Neural Internet",
+    "54": "Yanez MIID",
+    "65": "TAO Private Network",
+    "21": "OMEGA Any-to-Any",
+    "58": "Dippy Speech",
+    "15": "Unknown",
+    "69": "Unknown",
+    "40": "Chunking",
+    "7": "SubVortex",
+    "23": "Nuance",
+    "55": "Precog",
+    "46": "Charity Auction",
+    "28": "Unknown",
+    "26": "Storb",
+    "60": "Bitsec.ai",
+    "59": "Agent Arena by Masa",
+    "24": "OMEGA Labs",
+    "76": "Safe Scan",
+    "47": "for sale",
+    "88": "Investing",
+    "38": "Distributed Training",
+    "67": "Unknown",
+    "70": "Vericore",
+    "79": "\u03c4aos",
+    "66": "Oceans",
+    "49": "polariscloud.ai",
+    "96": "FLock OFF",
+    "78": "Unknown",
+    "123": "MANTIS",
+    "80": "AI Factory",
+    "84": "Docs-Insights (Ta\u03c4su)",
+    "71": "Kora",
+    "92": "ReinforcedAI",
+    "82": "Unknown",
+    "74": "Unknown",
+    "98": "Creator",
+    "91": "tensorprox",
+    "87": "CheckerChain",
+    "94": "Eastworld",
+    "113": "taonado",
+    "86": "MIAO",
+    "104": "Unknown",
+    "124": "Swarm",
+    "105": "SoundsRight",
+    "97": "FlameWire",
+    "108": "Internet of Intelligence",
+    "120": "affine",
+    "90": "brain",
+    "107": "Tiger Alpha",
+    "114": "\u0404clipse Project",
+    "111": "oneoneone",
+    "121": "sundae_bar",
+    "99": "Neza",
+    "109": "Taoillium",
+    "122": "Bitrecs",
+    "127": "Cel AI",
+    "125": "Unknown",
+    "102": "BetterTherapy",
+    "103": "HappyAI",
+    "128": "ByteLeap",
+    "126": "Tiger Beta",
+    "83": "Unknown",
+    "95": "Unknown",
+    "100": "Signal",
+    "117": "RNA",
+    "115": "SoulX",
+    "101": "Unknown",
+    "116": "SolMev",
+    "112": "TopSecret",
+    "110": "Unknown",
+    "119": "Unknown",
+    "118": "Unknown"
+   }
+  },
+  {
+   "captured_at": "20251015164052",
+   "date": "2025-10-15",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20251117040619",
+   "date": "2025-11-17",
+   "window": "2025-10-15 .. 2025-11-17",
+   "changes": [
+    {
+     "netuid": 0,
+     "old": null,
+     "new": "Root"
+    },
+    {
+     "netuid": 1,
+     "old": null,
+     "new": "Apex"
+    },
+    {
+     "netuid": 2,
+     "old": null,
+     "new": "omron \ud83e\udd69"
+    },
+    {
+     "netuid": 3,
+     "old": null,
+     "new": "\u03c4emplar"
+    },
+    {
+     "netuid": 4,
+     "old": null,
+     "new": "Targon"
+    },
+    {
+     "netuid": 5,
+     "old": null,
+     "new": "Hone"
+    },
+    {
+     "netuid": 6,
+     "old": null,
+     "new": "Infinite Games"
+    },
+    {
+     "netuid": 7,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 8,
+     "old": null,
+     "new": "Proprietary Trading Network"
+    },
+    {
+     "netuid": 9,
+     "old": null,
+     "new": "iota"
+    },
+    {
+     "netuid": 10,
+     "old": null,
+     "new": "Swap"
+    },
+    {
+     "netuid": 11,
+     "old": null,
+     "new": "Dippy Studio"
+    },
+    {
+     "netuid": 12,
+     "old": null,
+     "new": "Compute Horde"
+    },
+    {
+     "netuid": 13,
+     "old": null,
+     "new": "Data Universe"
+    },
+    {
+     "netuid": 14,
+     "old": null,
+     "new": "TAOHash"
+    },
+    {
+     "netuid": 15,
+     "old": null,
+     "new": "BitQuant"
+    },
+    {
+     "netuid": 16,
+     "old": null,
+     "new": "BitAds"
+    },
+    {
+     "netuid": 17,
+     "old": null,
+     "new": "404\u2014GEN"
+    },
+    {
+     "netuid": 18,
+     "old": null,
+     "new": "Zeus"
+    },
+    {
+     "netuid": 19,
+     "old": null,
+     "new": "Nineteen.ai"
+    },
+    {
+     "netuid": 20,
+     "old": null,
+     "new": "Bounty Hunter"
+    },
+    {
+     "netuid": 21,
+     "old": null,
+     "new": "OMEGA Any-to-Any"
+    },
+    {
+     "netuid": 22,
+     "old": null,
+     "new": "Desearch"
+    },
+    {
+     "netuid": 23,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 24,
+     "old": null,
+     "new": "OMEGA Labs"
+    },
+    {
+     "netuid": 25,
+     "old": null,
+     "new": "Mainframe"
+    },
+    {
+     "netuid": 26,
+     "old": null,
+     "new": "Kinitro"
+    },
+    {
+     "netuid": 27,
+     "old": null,
+     "new": "Neural Internet"
+    },
+    {
+     "netuid": 28,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 29,
+     "old": null,
+     "new": "Coldint"
+    },
+    {
+     "netuid": 30,
+     "old": null,
+     "new": "Bettensor"
+    },
+    {
+     "netuid": 31,
+     "old": null,
+     "new": "CANDLES"
+    },
+    {
+     "netuid": 32,
+     "old": null,
+     "new": "ItsAI"
+    },
+    {
+     "netuid": 33,
+     "old": null,
+     "new": "ReadyAI"
+    },
+    {
+     "netuid": 34,
+     "old": null,
+     "new": "BitMind"
+    },
+    {
+     "netuid": 35,
+     "old": null,
+     "new": "Cartha"
+    },
+    {
+     "netuid": 36,
+     "old": null,
+     "new": "Web Agents - Autoppia"
+    },
+    {
+     "netuid": 37,
+     "old": null,
+     "new": "Aurelius"
+    },
+    {
+     "netuid": 38,
+     "old": null,
+     "new": "Distributed Training"
+    },
+    {
+     "netuid": 39,
+     "old": null,
+     "new": "basilica"
+    },
+    {
+     "netuid": 40,
+     "old": null,
+     "new": "Chunking"
+    },
+    {
+     "netuid": 41,
+     "old": null,
+     "new": "Sportstensor"
+    },
+    {
+     "netuid": 42,
+     "old": null,
+     "new": "Gopher"
+    },
+    {
+     "netuid": 43,
+     "old": null,
+     "new": "Graphite"
+    },
+    {
+     "netuid": 44,
+     "old": null,
+     "new": "Score"
+    },
+    {
+     "netuid": 45,
+     "old": null,
+     "new": "Talisman AI"
+    },
+    {
+     "netuid": 46,
+     "old": null,
+     "new": "RESI"
+    },
+    {
+     "netuid": 47,
+     "old": null,
+     "new": "Reboot"
+    },
+    {
+     "netuid": 48,
+     "old": null,
+     "new": "Quantum Compute"
+    },
+    {
+     "netuid": 49,
+     "old": null,
+     "new": "Nepher"
+    },
+    {
+     "netuid": 50,
+     "old": null,
+     "new": "Synth"
+    },
+    {
+     "netuid": 51,
+     "old": null,
+     "new": "lium.io"
+    },
+    {
+     "netuid": 52,
+     "old": null,
+     "new": "Dojo"
+    },
+    {
+     "netuid": 53,
+     "old": null,
+     "new": "EfficientFrontier"
+    },
+    {
+     "netuid": 54,
+     "old": null,
+     "new": "Yanez MIID"
+    },
+    {
+     "netuid": 55,
+     "old": null,
+     "new": "Precog"
+    },
+    {
+     "netuid": 56,
+     "old": null,
+     "new": "Gradients"
+    },
+    {
+     "netuid": 57,
+     "old": null,
+     "new": "Gaia"
+    },
+    {
+     "netuid": 58,
+     "old": null,
+     "new": "Parked (focused on SN11)"
+    },
+    {
+     "netuid": 59,
+     "old": null,
+     "new": "Babelbit"
+    },
+    {
+     "netuid": 60,
+     "old": null,
+     "new": "Bitsec.ai"
+    },
+    {
+     "netuid": 61,
+     "old": null,
+     "new": "RedTeam"
+    },
+    {
+     "netuid": 62,
+     "old": null,
+     "new": "Ridges"
+    },
+    {
+     "netuid": 63,
+     "old": null,
+     "new": "Quantum Innovate"
+    },
+    {
+     "netuid": 64,
+     "old": null,
+     "new": "Chutes"
+    },
+    {
+     "netuid": 65,
+     "old": null,
+     "new": "TAO Private Network"
+    },
+    {
+     "netuid": 66,
+     "old": null,
+     "new": "Oceans"
+    },
+    {
+     "netuid": 67,
+     "old": null,
+     "new": "\u03c4enex"
+    },
+    {
+     "netuid": 68,
+     "old": null,
+     "new": "NOVA"
+    },
+    {
+     "netuid": 69,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 70,
+     "old": null,
+     "new": "Vericore"
+    },
+    {
+     "netuid": 71,
+     "old": null,
+     "new": "Leadpoet"
+    },
+    {
+     "netuid": 72,
+     "old": null,
+     "new": "StreetVision by NATIX"
+    },
+    {
+     "netuid": 73,
+     "old": null,
+     "new": "MetaHash"
+    },
+    {
+     "netuid": 74,
+     "old": null,
+     "new": "Gittensor"
+    },
+    {
+     "netuid": 75,
+     "old": null,
+     "new": "Hippius"
+    },
+    {
+     "netuid": 76,
+     "old": null,
+     "new": "Safe Scan"
+    },
+    {
+     "netuid": 77,
+     "old": null,
+     "new": "Liquidity"
+    },
+    {
+     "netuid": 78,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 79,
+     "old": null,
+     "new": "\u03c4aos"
+    },
+    {
+     "netuid": 80,
+     "old": null,
+     "new": "Agent Builder"
+    },
+    {
+     "netuid": 81,
+     "old": null,
+     "new": "grail"
+    },
+    {
+     "netuid": 82,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 83,
+     "old": null,
+     "new": "CliqueAI"
+    },
+    {
+     "netuid": 84,
+     "old": null,
+     "new": "ChipForge (Tatsu)"
+    },
+    {
+     "netuid": 85,
+     "old": null,
+     "new": "Vidaio"
+    },
+    {
+     "netuid": 86,
+     "old": null,
+     "new": "The Alpha Arena"
+    },
+    {
+     "netuid": 87,
+     "old": null,
+     "new": "CheckerChain"
+    },
+    {
+     "netuid": 88,
+     "old": null,
+     "new": "Investing"
+    },
+    {
+     "netuid": 89,
+     "old": null,
+     "new": "InfiniteHash"
+    },
+    {
+     "netuid": 90,
+     "old": null,
+     "new": "brain"
+    },
+    {
+     "netuid": 91,
+     "old": null,
+     "new": "\u03c4ensorprox"
+    },
+    {
+     "netuid": 92,
+     "old": null,
+     "new": "ReinforcedAI"
+    },
+    {
+     "netuid": 93,
+     "old": null,
+     "new": "Bitcast"
+    },
+    {
+     "netuid": 94,
+     "old": null,
+     "new": "Eastworld"
+    },
+    {
+     "netuid": 95,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 96,
+     "old": null,
+     "new": "FLock OFF"
+    },
+    {
+     "netuid": 97,
+     "old": null,
+     "new": "FlameWire \ud83d\udd25"
+    },
+    {
+     "netuid": 98,
+     "old": null,
+     "new": "ForeverMoney \u4e5d\u516b"
+    },
+    {
+     "netuid": 99,
+     "old": null,
+     "new": "Neza"
+    },
+    {
+     "netuid": 100,
+     "old": null,
+     "new": "Pla\u03c4form"
+    },
+    {
+     "netuid": 101,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 102,
+     "old": null,
+     "new": "BetterTherapy"
+    },
+    {
+     "netuid": 103,
+     "old": null,
+     "new": "HappyAI"
+    },
+    {
+     "netuid": 104,
+     "old": null,
+     "new": "for sale (burn to uid1)"
+    },
+    {
+     "netuid": 105,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 106,
+     "old": null,
+     "new": "VoidAI"
+    },
+    {
+     "netuid": 107,
+     "old": null,
+     "new": "Tiger ALPHA"
+    },
+    {
+     "netuid": 108,
+     "old": null,
+     "new": "Internet of Intelligence"
+    },
+    {
+     "netuid": 109,
+     "old": null,
+     "new": "Taoillium"
+    },
+    {
+     "netuid": 110,
+     "old": null,
+     "new": "Rich Kids of TAO"
+    },
+    {
+     "netuid": 111,
+     "old": null,
+     "new": "oneoneone"
+    },
+    {
+     "netuid": 112,
+     "old": null,
+     "new": "minotaur"
+    },
+    {
+     "netuid": 113,
+     "old": null,
+     "new": "taonado"
+    },
+    {
+     "netuid": 114,
+     "old": null,
+     "new": "Level 114"
+    },
+    {
+     "netuid": 115,
+     "old": null,
+     "new": "SoulX"
+    },
+    {
+     "netuid": 116,
+     "old": null,
+     "new": "TaoLend"
+    },
+    {
+     "netuid": 117,
+     "old": null,
+     "new": "BrainPlay"
+    },
+    {
+     "netuid": 118,
+     "old": null,
+     "new": "HODL ETF"
+    },
+    {
+     "netuid": 119,
+     "old": null,
+     "new": "Akihabara"
+    },
+    {
+     "netuid": 120,
+     "old": null,
+     "new": "Affine"
+    },
+    {
+     "netuid": 121,
+     "old": null,
+     "new": "sundae_bar"
+    },
+    {
+     "netuid": 122,
+     "old": null,
+     "new": "Bitrecs"
+    },
+    {
+     "netuid": 123,
+     "old": null,
+     "new": "MANTIS"
+    },
+    {
+     "netuid": 124,
+     "old": null,
+     "new": "Swarm"
+    },
+    {
+     "netuid": 125,
+     "old": null,
+     "new": "8 Ball"
+    },
+    {
+     "netuid": 126,
+     "old": null,
+     "new": "Tiger Beta"
+    },
+    {
+     "netuid": 127,
+     "old": null,
+     "new": "SigmaArena"
+    },
+    {
+     "netuid": 128,
+     "old": null,
+     "new": "ByteLeap"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "omron \ud83e\udd69",
+    "3": "\u03c4emplar",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Infinite Games",
+    "7": "Unknown",
+    "8": "Proprietary Trading Network",
+    "9": "iota",
+    "10": "Swap",
+    "11": "Dippy Studio",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "TAOHash",
+    "15": "BitQuant",
+    "16": "BitAds",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "Nineteen.ai",
+    "20": "Bounty Hunter",
+    "21": "OMEGA Any-to-Any",
+    "22": "Desearch",
+    "23": "Unknown",
+    "24": "OMEGA Labs",
+    "25": "Mainframe",
+    "26": "Kinitro",
+    "27": "Neural Internet",
+    "28": "Unknown",
+    "29": "Coldint",
+    "30": "Bettensor",
+    "31": "CANDLES",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "Cartha",
+    "36": "Web Agents - Autoppia",
+    "37": "Aurelius",
+    "38": "Distributed Training",
+    "39": "basilica",
+    "40": "Chunking",
+    "41": "Sportstensor",
+    "42": "Gopher",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "Talisman AI",
+    "46": "RESI",
+    "47": "Reboot",
+    "48": "Quantum Compute",
+    "49": "Nepher",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "54": "Yanez MIID",
+    "55": "Precog",
+    "56": "Gradients",
+    "57": "Gaia",
+    "58": "Parked (focused on SN11)",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Quantum Innovate",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "Oceans",
+    "67": "\u03c4enex",
+    "68": "NOVA",
+    "69": "Unknown",
+    "70": "Vericore",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "MetaHash",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Safe Scan",
+    "77": "Liquidity",
+    "78": "Unknown",
+    "79": "\u03c4aos",
+    "80": "Agent Builder",
+    "81": "grail",
+    "82": "Unknown",
+    "83": "CliqueAI",
+    "84": "ChipForge (Tatsu)",
+    "85": "Vidaio",
+    "86": "The Alpha Arena",
+    "87": "CheckerChain",
+    "88": "Investing",
+    "89": "InfiniteHash",
+    "90": "brain",
+    "91": "\u03c4ensorprox",
+    "92": "ReinforcedAI",
+    "93": "Bitcast",
+    "94": "Eastworld",
+    "95": "Unknown",
+    "96": "FLock OFF",
+    "97": "FlameWire \ud83d\udd25",
+    "98": "ForeverMoney \u4e5d\u516b",
+    "99": "Neza",
+    "100": "Pla\u03c4form",
+    "101": "Unknown",
+    "102": "BetterTherapy",
+    "103": "HappyAI",
+    "104": "for sale (burn to uid1)",
+    "105": "Unknown",
+    "106": "VoidAI",
+    "107": "Tiger ALPHA",
+    "108": "Internet of Intelligence",
+    "109": "Taoillium",
+    "110": "Rich Kids of TAO",
+    "111": "oneoneone",
+    "112": "minotaur",
+    "113": "taonado",
+    "114": "Level 114",
+    "115": "SoulX",
+    "116": "TaoLend",
+    "117": "BrainPlay",
+    "118": "HODL ETF",
+    "119": "Akihabara",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "Bitrecs",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Tiger Beta",
+    "127": "SigmaArena",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20251209072639",
+   "date": "2025-12-09",
+   "window": "2025-11-17 .. 2025-12-09",
+   "changes": [
+    {
+     "netuid": 2,
+     "old": "omron \ud83e\udd69",
+     "new": "subnet-2"
+    },
+    {
+     "netuid": 6,
+     "old": "Infinite Games",
+     "new": "Numinous"
+    },
+    {
+     "netuid": 8,
+     "old": "Proprietary Trading Network",
+     "new": "Vanta"
+    },
+    {
+     "netuid": 23,
+     "old": "Unknown",
+     "new": "Trishool"
+    },
+    {
+     "netuid": 27,
+     "old": "Neural Internet",
+     "new": "Nodexo"
+    },
+    {
+     "netuid": 66,
+     "old": "Oceans",
+     "new": "AlphaCore"
+    },
+    {
+     "netuid": 86,
+     "old": "The Alpha Arena",
+     "new": "____________"
+    },
+    {
+     "netuid": 92,
+     "old": "ReinforcedAI",
+     "new": "PharmaInvest"
+    },
+    {
+     "netuid": 94,
+     "old": "Eastworld",
+     "new": "Bitsota"
+    },
+    {
+     "netuid": 109,
+     "old": "Taoillium",
+     "new": "dogelayer"
+    },
+    {
+     "netuid": 115,
+     "old": "SoulX",
+     "new": "HashiChain"
+    },
+    {
+     "netuid": 119,
+     "old": "Akihabara",
+     "new": "Satori"
+    },
+    {
+     "netuid": 127,
+     "old": "SigmaArena",
+     "new": "Astrid"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "subnet-2",
+    "3": "\u03c4emplar",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Unknown",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Swap",
+    "11": "Dippy Studio",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "TAOHash",
+    "15": "BitQuant",
+    "16": "BitAds",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "Nineteen.ai",
+    "20": "Bounty Hunter",
+    "21": "OMEGA Any-to-Any",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "OMEGA Labs",
+    "25": "Mainframe",
+    "26": "Kinitro",
+    "27": "Nodexo",
+    "28": "Unknown",
+    "29": "Coldint",
+    "30": "Bettensor",
+    "31": "CANDLES",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "Cartha",
+    "36": "Web Agents - Autoppia",
+    "37": "Aurelius",
+    "38": "Distributed Training",
+    "39": "basilica",
+    "40": "Chunking",
+    "41": "Sportstensor",
+    "42": "Gopher",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "Talisman AI",
+    "46": "RESI",
+    "47": "Reboot",
+    "48": "Quantum Compute",
+    "49": "Nepher",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "54": "Yanez MIID",
+    "55": "Precog",
+    "56": "Gradients",
+    "57": "Gaia",
+    "58": "Parked (focused on SN11)",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Quantum Innovate",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "AlphaCore",
+    "67": "\u03c4enex",
+    "68": "NOVA",
+    "69": "Unknown",
+    "70": "Vericore",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "MetaHash",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Safe Scan",
+    "77": "Liquidity",
+    "78": "Unknown",
+    "79": "\u03c4aos",
+    "80": "Agent Builder",
+    "81": "grail",
+    "82": "Unknown",
+    "83": "CliqueAI",
+    "84": "ChipForge (Tatsu)",
+    "85": "Vidaio",
+    "86": "____________",
+    "87": "CheckerChain",
+    "88": "Investing",
+    "89": "InfiniteHash",
+    "90": "brain",
+    "91": "\u03c4ensorprox",
+    "92": "PharmaInvest",
+    "93": "Bitcast",
+    "94": "Bitsota",
+    "95": "Unknown",
+    "96": "FLock OFF",
+    "97": "FlameWire \ud83d\udd25",
+    "98": "ForeverMoney \u4e5d\u516b",
+    "99": "Neza",
+    "100": "Pla\u03c4form",
+    "101": "Unknown",
+    "102": "BetterTherapy",
+    "103": "HappyAI",
+    "104": "for sale (burn to uid1)",
+    "105": "Unknown",
+    "106": "VoidAI",
+    "107": "Tiger ALPHA",
+    "108": "Internet of Intelligence",
+    "109": "dogelayer",
+    "110": "Rich Kids of TAO",
+    "111": "oneoneone",
+    "112": "minotaur",
+    "113": "taonado",
+    "114": "Level 114",
+    "115": "HashiChain",
+    "116": "TaoLend",
+    "117": "BrainPlay",
+    "118": "HODL ETF",
+    "119": "Satori",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "Bitrecs",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Tiger Beta",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20260112171709",
+   "date": "2026-01-12",
+   "window": "2025-12-09 .. 2026-01-12",
+   "changes": [
+    {
+     "netuid": 2,
+     "old": "subnet-2",
+     "new": "DSperse"
+    },
+    {
+     "netuid": 24,
+     "old": "OMEGA Labs",
+     "new": "Quasar"
+    },
+    {
+     "netuid": 30,
+     "old": "Bettensor",
+     "new": "Wahoot"
+    },
+    {
+     "netuid": 31,
+     "old": "CANDLES",
+     "new": "Halftime"
+    },
+    {
+     "netuid": 38,
+     "old": "Distributed Training",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 67,
+     "old": "\u03c4enex",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 78,
+     "old": "Unknown",
+     "new": "Loosh"
+    },
+    {
+     "netuid": 80,
+     "old": "Agent Builder",
+     "new": "dogelayer"
+    },
+    {
+     "netuid": 82,
+     "old": "Unknown",
+     "new": "Pending"
+    },
+    {
+     "netuid": 86,
+     "old": "____________",
+     "new": "\u2692"
+    },
+    {
+     "netuid": 87,
+     "old": "CheckerChain",
+     "new": "Luminar Network"
+    },
+    {
+     "netuid": 90,
+     "old": "brain",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 92,
+     "old": "PharmaInvest",
+     "new": "LUCID"
+    },
+    {
+     "netuid": 98,
+     "old": "ForeverMoney \u4e5d\u516b",
+     "new": "ForeverMoney"
+    },
+    {
+     "netuid": 102,
+     "old": "BetterTherapy",
+     "new": "ViewCast"
+    },
+    {
+     "netuid": 107,
+     "old": "Tiger ALPHA",
+     "new": "KDN-1"
+    },
+    {
+     "netuid": 108,
+     "old": "Internet of Intelligence",
+     "new": "TalkHead"
+    },
+    {
+     "netuid": 109,
+     "old": "dogelayer",
+     "new": "Reserved"
+    },
+    {
+     "netuid": 113,
+     "old": "taonado",
+     "new": "TensorUSD"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DSperse",
+    "3": "\u03c4emplar",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Unknown",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Swap",
+    "11": "Dippy Studio",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "TAOHash",
+    "15": "BitQuant",
+    "16": "BitAds",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "Nineteen.ai",
+    "20": "Bounty Hunter",
+    "21": "OMEGA Any-to-Any",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "Quasar",
+    "25": "Mainframe",
+    "26": "Kinitro",
+    "27": "Nodexo",
+    "28": "Unknown",
+    "29": "Coldint",
+    "30": "Wahoot",
+    "31": "Halftime",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "Cartha",
+    "36": "Web Agents - Autoppia",
+    "37": "Aurelius",
+    "38": "Unknown",
+    "39": "basilica",
+    "40": "Chunking",
+    "41": "Sportstensor",
+    "42": "Gopher",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "Talisman AI",
+    "46": "RESI",
+    "47": "Reboot",
+    "48": "Quantum Compute",
+    "49": "Nepher",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "54": "Yanez MIID",
+    "55": "Precog",
+    "56": "Gradients",
+    "57": "Gaia",
+    "58": "Parked (focused on SN11)",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Quantum Innovate",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "AlphaCore",
+    "67": "Unknown",
+    "68": "NOVA",
+    "69": "Unknown",
+    "70": "Vericore",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "MetaHash",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Safe Scan",
+    "77": "Liquidity",
+    "78": "Loosh",
+    "79": "\u03c4aos",
+    "80": "dogelayer",
+    "81": "grail",
+    "82": "Pending",
+    "83": "CliqueAI",
+    "84": "ChipForge (Tatsu)",
+    "85": "Vidaio",
+    "86": "\u2692",
+    "87": "Luminar Network",
+    "88": "Investing",
+    "89": "InfiniteHash",
+    "90": "Unknown",
+    "91": "\u03c4ensorprox",
+    "92": "LUCID",
+    "93": "Bitcast",
+    "94": "Bitsota",
+    "95": "Unknown",
+    "96": "FLock OFF",
+    "97": "FlameWire \ud83d\udd25",
+    "98": "ForeverMoney",
+    "99": "Neza",
+    "100": "Pla\u03c4form",
+    "101": "Unknown",
+    "102": "ViewCast",
+    "103": "HappyAI",
+    "104": "for sale (burn to uid1)",
+    "105": "Unknown",
+    "106": "VoidAI",
+    "107": "KDN-1",
+    "108": "TalkHead",
+    "109": "Reserved",
+    "110": "Rich Kids of TAO",
+    "111": "oneoneone",
+    "112": "minotaur",
+    "113": "TensorUSD",
+    "114": "Level 114",
+    "115": "HashiChain",
+    "116": "TaoLend",
+    "117": "BrainPlay",
+    "118": "HODL ETF",
+    "119": "Satori",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "Bitrecs",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Tiger Beta",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20260217155538",
+   "date": "2026-02-17",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20260321135112",
+   "date": "2026-03-21",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20260413041129",
+   "date": "2026-04-13",
+   "changes": [],
+   "names_after": {}
+  },
+  {
+   "captured_at": "20260528200451",
+   "date": "2026-05-28",
+   "window": "2026-04-13 .. 2026-05-28",
+   "changes": [
+    {
+     "netuid": 0,
+     "old": null,
+     "new": "Root"
+    },
+    {
+     "netuid": 1,
+     "old": null,
+     "new": "Apex"
+    },
+    {
+     "netuid": 2,
+     "old": null,
+     "new": "DSperse"
+    },
+    {
+     "netuid": 3,
+     "old": null,
+     "new": "deprecated"
+    },
+    {
+     "netuid": 4,
+     "old": null,
+     "new": "Targon"
+    },
+    {
+     "netuid": 5,
+     "old": null,
+     "new": "Hone"
+    },
+    {
+     "netuid": 6,
+     "old": null,
+     "new": "Numinous"
+    },
+    {
+     "netuid": 7,
+     "old": null,
+     "new": "Allways"
+    },
+    {
+     "netuid": 8,
+     "old": null,
+     "new": "Vanta"
+    },
+    {
+     "netuid": 9,
+     "old": null,
+     "new": "iota"
+    },
+    {
+     "netuid": 10,
+     "old": null,
+     "new": "Swap"
+    },
+    {
+     "netuid": 11,
+     "old": null,
+     "new": "TrajectoryRL"
+    },
+    {
+     "netuid": 12,
+     "old": null,
+     "new": "Compute Horde"
+    },
+    {
+     "netuid": 13,
+     "old": null,
+     "new": "Data Universe"
+    },
+    {
+     "netuid": 14,
+     "old": null,
+     "new": "Cacheon"
+    },
+    {
+     "netuid": 15,
+     "old": null,
+     "new": "ORO"
+    },
+    {
+     "netuid": 16,
+     "old": null,
+     "new": "BitAds"
+    },
+    {
+     "netuid": 17,
+     "old": null,
+     "new": "404\u2014GEN"
+    },
+    {
+     "netuid": 18,
+     "old": null,
+     "new": "Zeus"
+    },
+    {
+     "netuid": 19,
+     "old": null,
+     "new": "blockmachine"
+    },
+    {
+     "netuid": 20,
+     "old": null,
+     "new": "GroundLayer"
+    },
+    {
+     "netuid": 21,
+     "old": null,
+     "new": "AdTAO"
+    },
+    {
+     "netuid": 22,
+     "old": null,
+     "new": "Desearch"
+    },
+    {
+     "netuid": 23,
+     "old": null,
+     "new": "Trishool"
+    },
+    {
+     "netuid": 24,
+     "old": null,
+     "new": "Quasar"
+    },
+    {
+     "netuid": 25,
+     "old": null,
+     "new": "Mainframe"
+    },
+    {
+     "netuid": 26,
+     "old": null,
+     "new": "Perturb"
+    },
+    {
+     "netuid": 27,
+     "old": null,
+     "new": "Nodexo"
+    },
+    {
+     "netuid": 28,
+     "old": null,
+     "new": "gm"
+    },
+    {
+     "netuid": 29,
+     "old": null,
+     "new": "Coldint"
+    },
+    {
+     "netuid": 30,
+     "old": null,
+     "new": "Pending"
+    },
+    {
+     "netuid": 31,
+     "old": null,
+     "new": "Recall"
+    },
+    {
+     "netuid": 32,
+     "old": null,
+     "new": "ItsAI"
+    },
+    {
+     "netuid": 33,
+     "old": null,
+     "new": "ReadyAI"
+    },
+    {
+     "netuid": 34,
+     "old": null,
+     "new": "BitMind"
+    },
+    {
+     "netuid": 35,
+     "old": null,
+     "new": "OxMarkets"
+    },
+    {
+     "netuid": 36,
+     "old": null,
+     "new": "Eirel"
+    },
+    {
+     "netuid": 37,
+     "old": null,
+     "new": "Aurelius"
+    },
+    {
+     "netuid": 38,
+     "old": null,
+     "new": "colosseum"
+    },
+    {
+     "netuid": 39,
+     "old": null,
+     "new": "deprecated"
+    },
+    {
+     "netuid": 40,
+     "old": null,
+     "new": "Chunking"
+    },
+    {
+     "netuid": 41,
+     "old": null,
+     "new": "Almanac"
+    },
+    {
+     "netuid": 42,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 43,
+     "old": null,
+     "new": "Graphite"
+    },
+    {
+     "netuid": 44,
+     "old": null,
+     "new": "Score"
+    },
+    {
+     "netuid": 45,
+     "old": null,
+     "new": "Talisman AI"
+    },
+    {
+     "netuid": 46,
+     "old": null,
+     "new": "Zipcode"
+    },
+    {
+     "netuid": 47,
+     "old": null,
+     "new": "EvolAI"
+    },
+    {
+     "netuid": 48,
+     "old": null,
+     "new": "Quantum Compute"
+    },
+    {
+     "netuid": 49,
+     "old": null,
+     "new": "Nepher Robotics"
+    },
+    {
+     "netuid": 50,
+     "old": null,
+     "new": "Synth"
+    },
+    {
+     "netuid": 51,
+     "old": null,
+     "new": "lium.io"
+    },
+    {
+     "netuid": 52,
+     "old": null,
+     "new": "Dojo"
+    },
+    {
+     "netuid": 53,
+     "old": null,
+     "new": "EfficientFrontier"
+    },
+    {
+     "netuid": 54,
+     "old": null,
+     "new": "Yanez MIID"
+    },
+    {
+     "netuid": 55,
+     "old": null,
+     "new": "NIOME"
+    },
+    {
+     "netuid": 56,
+     "old": null,
+     "new": "Gradients"
+    },
+    {
+     "netuid": 57,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 58,
+     "old": null,
+     "new": "Pending"
+    },
+    {
+     "netuid": 59,
+     "old": null,
+     "new": "Babelbit"
+    },
+    {
+     "netuid": 60,
+     "old": null,
+     "new": "Bitsec.ai"
+    },
+    {
+     "netuid": 61,
+     "old": null,
+     "new": "RedTeam"
+    },
+    {
+     "netuid": 62,
+     "old": null,
+     "new": "Ridges"
+    },
+    {
+     "netuid": 63,
+     "old": null,
+     "new": "Enigma"
+    },
+    {
+     "netuid": 64,
+     "old": null,
+     "new": "Chutes"
+    },
+    {
+     "netuid": 65,
+     "old": null,
+     "new": "TAO Private Network"
+    },
+    {
+     "netuid": 66,
+     "old": null,
+     "new": "ninja"
+    },
+    {
+     "netuid": 67,
+     "old": null,
+     "new": "Harnyx"
+    },
+    {
+     "netuid": 68,
+     "old": null,
+     "new": "NOVA"
+    },
+    {
+     "netuid": 69,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 70,
+     "old": null,
+     "new": "NexisGen"
+    },
+    {
+     "netuid": 71,
+     "old": null,
+     "new": "Leadpoet"
+    },
+    {
+     "netuid": 72,
+     "old": null,
+     "new": "StreetVision by NATIX"
+    },
+    {
+     "netuid": 73,
+     "old": null,
+     "new": "Parked"
+    },
+    {
+     "netuid": 74,
+     "old": null,
+     "new": "Gittensor"
+    },
+    {
+     "netuid": 75,
+     "old": null,
+     "new": "Hippius"
+    },
+    {
+     "netuid": 76,
+     "old": null,
+     "new": "Byzantium"
+    },
+    {
+     "netuid": 77,
+     "old": null,
+     "new": "Liquidity"
+    },
+    {
+     "netuid": 78,
+     "old": null,
+     "new": "Vocence"
+    },
+    {
+     "netuid": 79,
+     "old": null,
+     "new": "MVTRX"
+    },
+    {
+     "netuid": 80,
+     "old": null,
+     "new": "dogelayer"
+    },
+    {
+     "netuid": 81,
+     "old": null,
+     "new": "deprecated"
+    },
+    {
+     "netuid": 82,
+     "old": null,
+     "new": "Compelle"
+    },
+    {
+     "netuid": 83,
+     "old": null,
+     "new": "CliqueAI"
+    },
+    {
+     "netuid": 84,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 85,
+     "old": null,
+     "new": "Vidaio"
+    },
+    {
+     "netuid": 86,
+     "old": null,
+     "new": "\u2692"
+    },
+    {
+     "netuid": 87,
+     "old": null,
+     "new": "Luminar Network"
+    },
+    {
+     "netuid": 88,
+     "old": null,
+     "new": "Investing"
+    },
+    {
+     "netuid": 89,
+     "old": null,
+     "new": "InfiniteHash"
+    },
+    {
+     "netuid": 90,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 91,
+     "old": null,
+     "new": "Bitstarter #1"
+    },
+    {
+     "netuid": 92,
+     "old": null,
+     "new": "TensorClaw"
+    },
+    {
+     "netuid": 93,
+     "old": null,
+     "new": "Bitcast"
+    },
+    {
+     "netuid": 94,
+     "old": null,
+     "new": "Bitsota"
+    },
+    {
+     "netuid": 95,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 96,
+     "old": null,
+     "new": "Verathos"
+    },
+    {
+     "netuid": 97,
+     "old": null,
+     "new": "Albedo"
+    },
+    {
+     "netuid": 98,
+     "old": null,
+     "new": "ForeverMoney"
+    },
+    {
+     "netuid": 99,
+     "old": null,
+     "new": "Leoma"
+    },
+    {
+     "netuid": 100,
+     "old": null,
+     "new": "Pla\u03c4form"
+    },
+    {
+     "netuid": 101,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 102,
+     "old": null,
+     "new": "ConnitoAI"
+    },
+    {
+     "netuid": 103,
+     "old": null,
+     "new": "Djinn"
+    },
+    {
+     "netuid": 104,
+     "old": null,
+     "new": "for sale (burn to uid1)"
+    },
+    {
+     "netuid": 105,
+     "old": null,
+     "new": "Beam"
+    },
+    {
+     "netuid": 106,
+     "old": null,
+     "new": "VoidAI"
+    },
+    {
+     "netuid": 107,
+     "old": null,
+     "new": "Minos"
+    },
+    {
+     "netuid": 108,
+     "old": null,
+     "new": "TalkHead"
+    },
+    {
+     "netuid": 109,
+     "old": null,
+     "new": "Academia"
+    },
+    {
+     "netuid": 110,
+     "old": null,
+     "new": "Green Compute"
+    },
+    {
+     "netuid": 111,
+     "old": null,
+     "new": "oneoneone"
+    },
+    {
+     "netuid": 112,
+     "old": null,
+     "new": "minotaur"
+    },
+    {
+     "netuid": 113,
+     "old": null,
+     "new": "TensorUSD"
+    },
+    {
+     "netuid": 114,
+     "old": null,
+     "new": "SOMA"
+    },
+    {
+     "netuid": 115,
+     "old": null,
+     "new": "HashiChain"
+    },
+    {
+     "netuid": 116,
+     "old": null,
+     "new": "TaoLend"
+    },
+    {
+     "netuid": 117,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 118,
+     "old": null,
+     "new": "Ditto"
+    },
+    {
+     "netuid": 119,
+     "old": null,
+     "new": "Satori"
+    },
+    {
+     "netuid": 120,
+     "old": null,
+     "new": "Affine"
+    },
+    {
+     "netuid": 121,
+     "old": null,
+     "new": "sundae_bar"
+    },
+    {
+     "netuid": 122,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 123,
+     "old": null,
+     "new": "MANTIS"
+    },
+    {
+     "netuid": 124,
+     "old": null,
+     "new": "Swarm"
+    },
+    {
+     "netuid": 125,
+     "old": null,
+     "new": "8 Ball"
+    },
+    {
+     "netuid": 126,
+     "old": null,
+     "new": "Poker44"
+    },
+    {
+     "netuid": 127,
+     "old": null,
+     "new": "Astrid"
+    },
+    {
+     "netuid": 128,
+     "old": null,
+     "new": "ByteLeap"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DSperse",
+    "3": "deprecated",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Allways",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Swap",
+    "11": "TrajectoryRL",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "Cacheon",
+    "15": "ORO",
+    "16": "BitAds",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "blockmachine",
+    "20": "GroundLayer",
+    "21": "AdTAO",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "Quasar",
+    "25": "Mainframe",
+    "26": "Perturb",
+    "27": "Nodexo",
+    "28": "gm",
+    "29": "Coldint",
+    "30": "Pending",
+    "31": "Recall",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "OxMarkets",
+    "36": "Eirel",
+    "37": "Aurelius",
+    "38": "colosseum",
+    "39": "deprecated",
+    "40": "Chunking",
+    "41": "Almanac",
+    "42": "Unknown",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "Talisman AI",
+    "46": "Zipcode",
+    "47": "EvolAI",
+    "48": "Quantum Compute",
+    "49": "Nepher Robotics",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "54": "Yanez MIID",
+    "55": "NIOME",
+    "56": "Gradients",
+    "57": "Unknown",
+    "58": "Pending",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Enigma",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "ninja",
+    "67": "Harnyx",
+    "68": "NOVA",
+    "69": "Unknown",
+    "70": "NexisGen",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "Parked",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Byzantium",
+    "77": "Liquidity",
+    "78": "Vocence",
+    "79": "MVTRX",
+    "80": "dogelayer",
+    "81": "deprecated",
+    "82": "Compelle",
+    "83": "CliqueAI",
+    "84": "Unknown",
+    "85": "Vidaio",
+    "86": "\u2692",
+    "87": "Luminar Network",
+    "88": "Investing",
+    "89": "InfiniteHash",
+    "90": "Unknown",
+    "91": "Bitstarter #1",
+    "92": "TensorClaw",
+    "93": "Bitcast",
+    "94": "Bitsota",
+    "95": "Unknown",
+    "96": "Verathos",
+    "97": "Albedo",
+    "98": "ForeverMoney",
+    "99": "Leoma",
+    "100": "Pla\u03c4form",
+    "101": "Unknown",
+    "102": "ConnitoAI",
+    "103": "Djinn",
+    "104": "for sale (burn to uid1)",
+    "105": "Beam",
+    "106": "VoidAI",
+    "107": "Minos",
+    "108": "TalkHead",
+    "109": "Academia",
+    "110": "Green Compute",
+    "111": "oneoneone",
+    "112": "minotaur",
+    "113": "TensorUSD",
+    "114": "SOMA",
+    "115": "HashiChain",
+    "116": "TaoLend",
+    "117": "Unknown",
+    "118": "Ditto",
+    "119": "Satori",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "Unknown",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Poker44",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20260627193736",
+   "date": "2026-06-27",
+   "window": "2026-05-28 .. 2026-06-27",
+   "changes": [
+    {
+     "netuid": 16,
+     "old": "BitAds",
+     "new": "Wait for 3 days"
+    },
+    {
+     "netuid": 27,
+     "old": "Nodexo",
+     "new": "Team TBC"
+    },
+    {
+     "netuid": 29,
+     "old": "Coldint",
+     "new": "ho\u03c4floa\u03c4"
+    },
+    {
+     "netuid": 30,
+     "old": "Pending",
+     "new": "Endure Network"
+    },
+    {
+     "netuid": 31,
+     "old": "Recall",
+     "new": "rec4ll"
+    },
+    {
+     "netuid": 38,
+     "old": "colosseum",
+     "new": "ChronoLLM"
+    },
+    {
+     "netuid": 40,
+     "old": "Chunking",
+     "new": "Ralph"
+    },
+    {
+     "netuid": 45,
+     "old": "Talisman AI",
+     "new": "AlphaRidge.ai"
+    },
+    {
+     "netuid": 80,
+     "old": "dogelayer",
+     "new": "unknown"
+    },
+    {
+     "netuid": 87,
+     "old": "Luminar Network",
+     "new": "unknown"
+    },
+    {
+     "netuid": 89,
+     "old": "InfiniteHash",
+     "new": "InfiniteQuant"
+    },
+    {
+     "netuid": 92,
+     "old": "TensorClaw",
+     "new": "wgmi"
+    },
+    {
+     "netuid": 94,
+     "old": "Bitsota",
+     "new": "pending..."
+    },
+    {
+     "netuid": 95,
+     "old": "Unknown",
+     "new": "Actual"
+    },
+    {
+     "netuid": 100,
+     "old": "Pla\u03c4form",
+     "new": "BASE"
+    },
+    {
+     "netuid": 101,
+     "old": "Unknown",
+     "new": "Tag101"
+    },
+    {
+     "netuid": 106,
+     "old": "VoidAI",
+     "new": "Nodexo"
+    },
+    {
+     "netuid": 111,
+     "old": "oneoneone",
+     "new": "Claims"
+    },
+    {
+     "netuid": 116,
+     "old": "TaoLend",
+     "new": "Memo"
+    },
+    {
+     "netuid": 122,
+     "old": "Unknown",
+     "new": "CookingTAO"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DSperse",
+    "3": "deprecated",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Allways",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Swap",
+    "11": "TrajectoryRL",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "Cacheon",
+    "15": "ORO",
+    "16": "Wait for 3 days",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "blockmachine",
+    "20": "GroundLayer",
+    "21": "AdTAO",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "Quasar",
+    "25": "Mainframe",
+    "26": "Perturb",
+    "27": "Team TBC",
+    "28": "gm",
+    "29": "ho\u03c4floa\u03c4",
+    "30": "Endure Network",
+    "31": "rec4ll",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "OxMarkets",
+    "36": "Eirel",
+    "37": "Aurelius",
+    "38": "ChronoLLM",
+    "39": "deprecated",
+    "40": "Ralph",
+    "41": "Almanac",
+    "42": "Unknown",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "AlphaRidge.ai",
+    "46": "Zipcode",
+    "47": "EvolAI",
+    "48": "Quantum Compute",
+    "49": "Nepher Robotics",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "EfficientFrontier",
+    "54": "Yanez MIID",
+    "55": "NIOME",
+    "56": "Gradients",
+    "57": "Unknown",
+    "58": "Pending",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Enigma",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "ninja",
+    "67": "Harnyx",
+    "68": "NOVA",
+    "69": "Unknown",
+    "70": "NexisGen",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "Parked",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Byzantium",
+    "77": "Liquidity",
+    "78": "Vocence",
+    "79": "MVTRX",
+    "80": "unknown",
+    "81": "deprecated",
+    "82": "Compelle",
+    "83": "CliqueAI",
+    "84": "Unknown",
+    "85": "Vidaio",
+    "86": "\u2692",
+    "87": "unknown",
+    "88": "Investing",
+    "89": "InfiniteQuant",
+    "90": "Unknown",
+    "91": "Bitstarter #1",
+    "92": "wgmi",
+    "93": "Bitcast",
+    "94": "pending...",
+    "95": "Actual",
+    "96": "Verathos",
+    "97": "Albedo",
+    "98": "ForeverMoney",
+    "99": "Leoma",
+    "100": "BASE",
+    "101": "Tag101",
+    "102": "ConnitoAI",
+    "103": "Djinn",
+    "104": "for sale (burn to uid1)",
+    "105": "Beam",
+    "106": "Nodexo",
+    "107": "Minos",
+    "108": "TalkHead",
+    "109": "Academia",
+    "110": "Green Compute",
+    "111": "Claims",
+    "112": "minotaur",
+    "113": "TensorUSD",
+    "114": "SOMA",
+    "115": "HashiChain",
+    "116": "Memo",
+    "117": "Unknown",
+    "118": "Ditto",
+    "119": "Satori",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "CookingTAO",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Poker44",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20260712121441",
+   "date": "2026-07-12",
+   "window": "2026-06-27 .. 2026-07-12",
+   "changes": [
+    {
+     "netuid": 16,
+     "old": "Wait for 3 days",
+     "new": "Fast Thinker"
+    },
+    {
+     "netuid": 53,
+     "old": "EfficientFrontier",
+     "new": "engy"
+    },
+    {
+     "netuid": 58,
+     "old": "Pending",
+     "new": "greevils"
+    },
+    {
+     "netuid": 69,
+     "old": "Unknown",
+     "new": "Herald"
+    },
+    {
+     "netuid": 91,
+     "old": "Bitstarter #1",
+     "new": "cascade"
+    },
+    {
+     "netuid": 98,
+     "old": "ForeverMoney",
+     "new": "NeverPlayAlone"
+    },
+    {
+     "netuid": 99,
+     "old": "Leoma",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 104,
+     "old": "for sale (burn to uid1)",
+     "new": "Masx.ai"
+    },
+    {
+     "netuid": 109,
+     "old": "Academia",
+     "new": "GuardArena"
+    },
+    {
+     "netuid": 117,
+     "old": "Unknown",
+     "new": "glyph"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DSperse",
+    "3": "deprecated",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Allways",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Swap",
+    "11": "TrajectoryRL",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "Cacheon",
+    "15": "ORO",
+    "16": "Fast Thinker",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "blockmachine",
+    "20": "GroundLayer",
+    "21": "AdTAO",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "Quasar",
+    "25": "Mainframe",
+    "26": "Perturb",
+    "27": "Team TBC",
+    "28": "gm",
+    "29": "ho\u03c4floa\u03c4",
+    "30": "Endure Network",
+    "31": "rec4ll",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "OxMarkets",
+    "36": "Eirel",
+    "37": "Aurelius",
+    "38": "ChronoLLM",
+    "39": "deprecated",
+    "40": "Ralph",
+    "41": "Almanac",
+    "42": "Unknown",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "AlphaRidge.ai",
+    "46": "Zipcode",
+    "47": "EvolAI",
+    "48": "Quantum Compute",
+    "49": "Nepher Robotics",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "engy",
+    "54": "Yanez MIID",
+    "55": "NIOME",
+    "56": "Gradients",
+    "57": "Unknown",
+    "58": "greevils",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Enigma",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "ninja",
+    "67": "Harnyx",
+    "68": "NOVA",
+    "69": "Herald",
+    "70": "NexisGen",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "Parked",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Byzantium",
+    "77": "Liquidity",
+    "78": "Vocence",
+    "79": "MVTRX",
+    "80": "unknown",
+    "81": "deprecated",
+    "82": "Compelle",
+    "83": "CliqueAI",
+    "84": "Unknown",
+    "85": "Vidaio",
+    "86": "\u2692",
+    "87": "unknown",
+    "88": "Investing",
+    "89": "InfiniteQuant",
+    "90": "Unknown",
+    "91": "cascade",
+    "92": "wgmi",
+    "93": "Bitcast",
+    "94": "pending...",
+    "95": "Actual",
+    "96": "Verathos",
+    "97": "Albedo",
+    "98": "NeverPlayAlone",
+    "99": "Unknown",
+    "100": "BASE",
+    "101": "Tag101",
+    "102": "ConnitoAI",
+    "103": "Djinn",
+    "104": "Masx.ai",
+    "105": "Beam",
+    "106": "Nodexo",
+    "107": "Minos",
+    "108": "TalkHead",
+    "109": "GuardArena",
+    "110": "Green Compute",
+    "111": "Claims",
+    "112": "minotaur",
+    "113": "TensorUSD",
+    "114": "SOMA",
+    "115": "HashiChain",
+    "116": "Memo",
+    "117": "glyph",
+    "118": "Ditto",
+    "119": "Satori",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "CookingTAO",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Poker44",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20260815202657",
+   "date": "2026-08-15",
+   "window": "2026-07-12 .. 2026-08-15",
+   "changes": [
+    {
+     "netuid": 3,
+     "old": "deprecated",
+     "new": "Teutonic"
+    },
+    {
+     "netuid": 10,
+     "old": "Swap",
+     "new": "Pareton"
+    },
+    {
+     "netuid": 16,
+     "old": "Fast Thinker",
+     "new": "unknown"
+    },
+    {
+     "netuid": 20,
+     "old": "GroundLayer",
+     "new": "ChronoSeek"
+    },
+    {
+     "netuid": 27,
+     "old": "Team TBC",
+     "new": "Orion"
+    },
+    {
+     "netuid": 36,
+     "old": "Eirel",
+     "new": "Leoma"
+    },
+    {
+     "netuid": 46,
+     "old": "Zipcode",
+     "new": "Instant"
+    },
+    {
+     "netuid": 47,
+     "old": "EvolAI",
+     "new": "wait (reproduce paper)"
+    },
+    {
+     "netuid": 54,
+     "old": "Yanez MIID",
+     "new": "Yanez"
+    },
+    {
+     "netuid": 66,
+     "old": "ninja",
+     "new": "conjectures"
+    },
+    {
+     "netuid": 70,
+     "old": "NexisGen",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 76,
+     "old": "Byzantium",
+     "new": "Phylax"
+    },
+    {
+     "netuid": 80,
+     "old": "unknown",
+     "new": "OpenRoboto"
+    },
+    {
+     "netuid": 81,
+     "old": "deprecated",
+     "new": "Reliquary"
+    },
+    {
+     "netuid": 86,
+     "old": "\u2692",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 87,
+     "old": "unknown",
+     "new": "Provenonce"
+    },
+    {
+     "netuid": 90,
+     "old": "Unknown",
+     "new": "KubeTEE"
+    },
+    {
+     "netuid": 92,
+     "old": "wgmi",
+     "new": "Enclave"
+    },
+    {
+     "netuid": 99,
+     "old": "Unknown",
+     "new": "Thirty Spokes"
+    },
+    {
+     "netuid": 103,
+     "old": "Djinn",
+     "new": "Capcomp"
+    },
+    {
+     "netuid": 108,
+     "old": "TalkHead",
+     "new": "Prometheon"
+    },
+    {
+     "netuid": 109,
+     "old": "GuardArena",
+     "new": "Finsight"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DSperse",
+    "3": "Teutonic",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Allways",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Pareton",
+    "11": "TrajectoryRL",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "Cacheon",
+    "15": "ORO",
+    "16": "unknown",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "blockmachine",
+    "20": "ChronoSeek",
+    "21": "AdTAO",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "Quasar",
+    "25": "Mainframe",
+    "26": "Perturb",
+    "27": "Orion",
+    "28": "gm",
+    "29": "ho\u03c4floa\u03c4",
+    "30": "Endure Network",
+    "31": "rec4ll",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "OxMarkets",
+    "36": "Leoma",
+    "37": "Aurelius",
+    "38": "ChronoLLM",
+    "39": "deprecated",
+    "40": "Ralph",
+    "41": "Almanac",
+    "42": "Unknown",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "AlphaRidge.ai",
+    "46": "Instant",
+    "47": "wait (reproduce paper)",
+    "48": "Quantum Compute",
+    "49": "Nepher Robotics",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "engy",
+    "54": "Yanez",
+    "55": "NIOME",
+    "56": "Gradients",
+    "57": "Unknown",
+    "58": "greevils",
+    "59": "Babelbit",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Enigma",
+    "64": "Chutes",
+    "65": "TAO Private Network",
+    "66": "conjectures",
+    "67": "Harnyx",
+    "68": "NOVA",
+    "69": "Herald",
+    "70": "Unknown",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "Parked",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Phylax",
+    "77": "Liquidity",
+    "78": "Vocence",
+    "79": "MVTRX",
+    "80": "OpenRoboto",
+    "81": "Reliquary",
+    "82": "Compelle",
+    "83": "CliqueAI",
+    "84": "Unknown",
+    "85": "Vidaio",
+    "86": "Unknown",
+    "87": "Provenonce",
+    "88": "Investing",
+    "89": "InfiniteQuant",
+    "90": "KubeTEE",
+    "91": "cascade",
+    "92": "Enclave",
+    "93": "Bitcast",
+    "94": "pending...",
+    "95": "Actual",
+    "96": "Verathos",
+    "97": "Albedo",
+    "98": "NeverPlayAlone",
+    "99": "Thirty Spokes",
+    "100": "BASE",
+    "101": "Tag101",
+    "102": "ConnitoAI",
+    "103": "Capcomp",
+    "104": "Masx.ai",
+    "105": "Beam",
+    "106": "Nodexo",
+    "107": "Minos",
+    "108": "Prometheon",
+    "109": "Finsight",
+    "110": "Green Compute",
+    "111": "Claims",
+    "112": "minotaur",
+    "113": "TensorUSD",
+    "114": "SOMA",
+    "115": "HashiChain",
+    "116": "Memo",
+    "117": "glyph",
+    "118": "Ditto",
+    "119": "Satori",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "CookingTAO",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "8 Ball",
+    "126": "Poker44",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20261019202721",
+   "date": "2026-10-19",
+   "window": "2026-08-15 .. 2026-10-19",
+   "changes": [
+    {
+     "netuid": 2,
+     "old": "DSperse",
+     "new": "DaniLabs"
+    },
+    {
+     "netuid": 16,
+     "old": "unknown",
+     "new": "Zero Hour"
+    },
+    {
+     "netuid": 20,
+     "old": "ChronoSeek",
+     "new": "Witness"
+    },
+    {
+     "netuid": 25,
+     "old": "Mainframe",
+     "new": "UR"
+    },
+    {
+     "netuid": 28,
+     "old": "gm",
+     "new": "SayGM"
+    },
+    {
+     "netuid": 35,
+     "old": "OxMarkets",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 36,
+     "old": "Leoma",
+     "new": "Epago"
+    },
+    {
+     "netuid": 47,
+     "old": "wait (reproduce paper)",
+     "new": "GPUForge"
+    },
+    {
+     "netuid": 58,
+     "old": "greevils",
+     "new": "Attune"
+    },
+    {
+     "netuid": 59,
+     "old": "Babelbit",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 65,
+     "old": "TAO Private Network",
+     "new": "True Performance Network"
+    },
+    {
+     "netuid": 70,
+     "old": "Unknown",
+     "new": "Consted 2.0"
+    },
+    {
+     "netuid": 76,
+     "old": "Phylax",
+     "new": "Ormas"
+    },
+    {
+     "netuid": 78,
+     "old": "Vocence",
+     "new": "Umi"
+    },
+    {
+     "netuid": 82,
+     "old": "Compelle",
+     "new": "Noah"
+    },
+    {
+     "netuid": 86,
+     "old": "Unknown",
+     "new": "OnSale"
+    },
+    {
+     "netuid": 92,
+     "old": "Enclave",
+     "new": "REAX"
+    },
+    {
+     "netuid": 94,
+     "old": "pending...",
+     "new": "Cathedral"
+    },
+    {
+     "netuid": 97,
+     "old": "Albedo",
+     "new": "Ingot"
+    },
+    {
+     "netuid": 100,
+     "old": "BASE",
+     "new": "Cortex"
+    },
+    {
+     "netuid": 103,
+     "old": "Capcomp",
+     "new": "Consted"
+    },
+    {
+     "netuid": 104,
+     "old": "Masx.ai",
+     "new": "TAOstatus"
+    },
+    {
+     "netuid": 108,
+     "old": "Prometheon",
+     "new": "ChipForge"
+    },
+    {
+     "netuid": 112,
+     "old": "minotaur",
+     "new": "THOR"
+    },
+    {
+     "netuid": 113,
+     "old": "TensorUSD",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 115,
+     "old": "HashiChain",
+     "new": "MoirAI"
+    },
+    {
+     "netuid": 116,
+     "old": "Memo",
+     "new": "Carbon"
+    },
+    {
+     "netuid": 117,
+     "old": "glyph",
+     "new": "everyframe.studio"
+    },
+    {
+     "netuid": 119,
+     "old": "Satori",
+     "new": "CapabilityForge Next"
+    },
+    {
+     "netuid": 125,
+     "old": "8 Ball",
+     "new": "Refinery"
+    },
+    {
+     "netuid": 126,
+     "old": "Poker44",
+     "new": "Attelier"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DaniLabs",
+    "3": "Teutonic",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Allways",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Pareton",
+    "11": "TrajectoryRL",
+    "12": "Compute Horde",
+    "13": "Data Universe",
+    "14": "Cacheon",
+    "15": "ORO",
+    "16": "Zero Hour",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "blockmachine",
+    "20": "Witness",
+    "21": "AdTAO",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "Quasar",
+    "25": "UR",
+    "26": "Perturb",
+    "27": "Orion",
+    "28": "SayGM",
+    "29": "ho\u03c4floa\u03c4",
+    "30": "Endure Network",
+    "31": "rec4ll",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "BitMind",
+    "35": "Unknown",
+    "36": "Epago",
+    "37": "Aurelius",
+    "38": "ChronoLLM",
+    "39": "deprecated",
+    "40": "Ralph",
+    "41": "Almanac",
+    "42": "Unknown",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "AlphaRidge.ai",
+    "46": "Instant",
+    "47": "GPUForge",
+    "48": "Quantum Compute",
+    "49": "Nepher Robotics",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "engy",
+    "54": "Yanez",
+    "55": "NIOME",
+    "56": "Gradients",
+    "57": "Unknown",
+    "58": "Attune",
+    "59": "Unknown",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Enigma",
+    "64": "Chutes",
+    "65": "True Performance Network",
+    "66": "conjectures",
+    "67": "Harnyx",
+    "68": "NOVA",
+    "69": "Herald",
+    "70": "Consted 2.0",
+    "71": "Leadpoet",
+    "72": "StreetVision by NATIX",
+    "73": "Parked",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Ormas",
+    "77": "Liquidity",
+    "78": "Umi",
+    "79": "MVTRX",
+    "80": "OpenRoboto",
+    "81": "Reliquary",
+    "82": "Noah",
+    "83": "CliqueAI",
+    "84": "Unknown",
+    "85": "Vidaio",
+    "86": "OnSale",
+    "87": "Provenonce",
+    "88": "Investing",
+    "89": "InfiniteQuant",
+    "90": "KubeTEE",
+    "91": "cascade",
+    "92": "REAX",
+    "93": "Bitcast",
+    "94": "Cathedral",
+    "95": "Actual",
+    "96": "Verathos",
+    "97": "Ingot",
+    "98": "NeverPlayAlone",
+    "99": "Thirty Spokes",
+    "100": "Cortex",
+    "101": "Tag101",
+    "102": "ConnitoAI",
+    "103": "Consted",
+    "104": "TAOstatus",
+    "105": "Beam",
+    "106": "Nodexo",
+    "107": "Minos",
+    "108": "ChipForge",
+    "109": "Finsight",
+    "110": "Green Compute",
+    "111": "Claims",
+    "112": "THOR",
+    "113": "Unknown",
+    "114": "SOMA",
+    "115": "MoirAI",
+    "116": "Carbon",
+    "117": "everyframe.studio",
+    "118": "Ditto",
+    "119": "CapabilityForge Next",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "CookingTAO",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "Refinery",
+    "126": "Attelier",
+    "127": "Astrid",
+    "128": "ByteLeap"
+   }
+  },
+  {
+   "captured_at": "20261207092433",
+   "date": "2026-12-07",
+   "window": "2026-10-19 .. 2026-12-07",
+   "changes": [
+    {
+     "netuid": 7,
+     "old": "Allways",
+     "new": "Tensorader"
+    },
+    {
+     "netuid": 12,
+     "old": "Compute Horde",
+     "new": "Horde"
+    },
+    {
+     "netuid": 16,
+     "old": "Zero Hour",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 24,
+     "old": "Quasar",
+     "new": "ms.computer"
+    },
+    {
+     "netuid": 26,
+     "old": "Perturb",
+     "new": "Pocket"
+    },
+    {
+     "netuid": 27,
+     "old": "Orion",
+     "new": "Komms"
+    },
+    {
+     "netuid": 34,
+     "old": "BitMind",
+     "new": "Yugos"
+    },
+    {
+     "netuid": 35,
+     "old": "Unknown",
+     "new": "TTedu"
+    },
+    {
+     "netuid": 36,
+     "old": "Epago",
+     "new": "Weir"
+    },
+    {
+     "netuid": 39,
+     "old": "deprecated",
+     "new": "Kokoah"
+    },
+    {
+     "netuid": 42,
+     "old": "Unknown",
+     "new": "CADmind"
+    },
+    {
+     "netuid": 47,
+     "old": "GPUForge",
+     "new": "Optia"
+    },
+    {
+     "netuid": 57,
+     "old": "Unknown",
+     "new": "Roa"
+    },
+    {
+     "netuid": 70,
+     "old": "Consted 2.0",
+     "new": "Fugal"
+    },
+    {
+     "netuid": 72,
+     "old": "StreetVision by NATIX",
+     "new": "coldev"
+    },
+    {
+     "netuid": 73,
+     "old": "Parked",
+     "new": "Elenost"
+    },
+    {
+     "netuid": 78,
+     "old": "Umi",
+     "new": "Sentinel"
+    },
+    {
+     "netuid": 84,
+     "old": "Unknown",
+     "new": "Soren"
+    },
+    {
+     "netuid": 99,
+     "old": "Thirty Spokes",
+     "new": "Axonry"
+    },
+    {
+     "netuid": 103,
+     "old": "Consted",
+     "new": "Terza Inference"
+    },
+    {
+     "netuid": 109,
+     "old": "Finsight",
+     "new": "Unknown"
+    },
+    {
+     "netuid": 113,
+     "old": "Unknown",
+     "new": "Elo"
+    },
+    {
+     "netuid": 114,
+     "old": "SOMA",
+     "new": "bitts.io"
+    },
+    {
+     "netuid": 127,
+     "old": "Astrid",
+     "new": "Zils"
+    },
+    {
+     "netuid": 129,
+     "old": null,
+     "new": "Microtensor"
+    },
+    {
+     "netuid": 130,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 131,
+     "old": null,
+     "new": "Unidroid"
+    },
+    {
+     "netuid": 132,
+     "old": null,
+     "new": "kitani"
+    },
+    {
+     "netuid": 133,
+     "old": null,
+     "new": "signet"
+    },
+    {
+     "netuid": 134,
+     "old": null,
+     "new": "Unknown"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "1": "Apex",
+    "2": "DaniLabs",
+    "3": "Teutonic",
+    "4": "Targon",
+    "5": "Hone",
+    "6": "Numinous",
+    "7": "Tensorader",
+    "8": "Vanta",
+    "9": "iota",
+    "10": "Pareton",
+    "11": "TrajectoryRL",
+    "12": "Horde",
+    "13": "Data Universe",
+    "14": "Cacheon",
+    "15": "ORO",
+    "16": "Unknown",
+    "17": "404\u2014GEN",
+    "18": "Zeus",
+    "19": "blockmachine",
+    "20": "Witness",
+    "21": "AdTAO",
+    "22": "Desearch",
+    "23": "Trishool",
+    "24": "ms.computer",
+    "25": "UR",
+    "26": "Pocket",
+    "27": "Komms",
+    "28": "SayGM",
+    "29": "ho\u03c4floa\u03c4",
+    "30": "Endure Network",
+    "31": "rec4ll",
+    "32": "ItsAI",
+    "33": "ReadyAI",
+    "34": "Yugos",
+    "35": "TTedu",
+    "36": "Weir",
+    "37": "Aurelius",
+    "38": "ChronoLLM",
+    "39": "Kokoah",
+    "40": "Ralph",
+    "41": "Almanac",
+    "42": "CADmind",
+    "43": "Graphite",
+    "44": "Score",
+    "45": "AlphaRidge.ai",
+    "46": "Instant",
+    "47": "Optia",
+    "48": "Quantum Compute",
+    "49": "Nepher Robotics",
+    "50": "Synth",
+    "51": "lium.io",
+    "52": "Dojo",
+    "53": "engy",
+    "54": "Yanez",
+    "55": "NIOME",
+    "56": "Gradients",
+    "57": "Roa",
+    "58": "Attune",
+    "59": "Unknown",
+    "60": "Bitsec.ai",
+    "61": "RedTeam",
+    "62": "Ridges",
+    "63": "Enigma",
+    "64": "Chutes",
+    "65": "True Performance Network",
+    "66": "conjectures",
+    "67": "Harnyx",
+    "68": "NOVA",
+    "69": "Herald",
+    "70": "Fugal",
+    "71": "Leadpoet",
+    "72": "coldev",
+    "73": "Elenost",
+    "74": "Gittensor",
+    "75": "Hippius",
+    "76": "Ormas",
+    "77": "Liquidity",
+    "78": "Sentinel",
+    "79": "MVTRX",
+    "80": "OpenRoboto",
+    "81": "Reliquary",
+    "82": "Noah",
+    "83": "CliqueAI",
+    "84": "Soren",
+    "85": "Vidaio",
+    "86": "OnSale",
+    "87": "Provenonce",
+    "88": "Investing",
+    "89": "InfiniteQuant",
+    "90": "KubeTEE",
+    "91": "cascade",
+    "92": "REAX",
+    "93": "Bitcast",
+    "94": "Cathedral",
+    "95": "Actual",
+    "96": "Verathos",
+    "97": "Ingot",
+    "98": "NeverPlayAlone",
+    "99": "Axonry",
+    "100": "Cortex",
+    "101": "Tag101",
+    "102": "ConnitoAI",
+    "103": "Terza Inference",
+    "104": "TAOstatus",
+    "105": "Beam",
+    "106": "Nodexo",
+    "107": "Minos",
+    "108": "ChipForge",
+    "109": "Unknown",
+    "110": "Green Compute",
+    "111": "Claims",
+    "112": "THOR",
+    "113": "Elo",
+    "114": "bitts.io",
+    "115": "MoirAI",
+    "116": "Carbon",
+    "117": "everyframe.studio",
+    "118": "Ditto",
+    "119": "CapabilityForge Next",
+    "120": "Affine",
+    "121": "sundae_bar",
+    "122": "CookingTAO",
+    "123": "MANTIS",
+    "124": "Swarm",
+    "125": "Refinery",
+    "126": "Attelier",
+    "127": "Zils",
+    "128": "ByteLeap",
+    "129": "Microtensor",
+    "130": "Unknown",
+    "131": "Unidroid",
+    "132": "kitani",
+    "133": "signet",
+    "134": "Unknown"
+   }
+  },
+  {
+   "captured_at": "20261216011859",
+   "date": "2026-12-16",
+   "live": true,
+   "changes": [
+    {
+     "netuid": 33,
+     "old": "ReadyAI",
+     "new": "SN33"
+    },
+    {
+     "netuid": 86,
+     "old": "OnSale",
+     "new": "RacksDock"
+    },
+    {
+     "netuid": 118,
+     "old": "Ditto",
+     "new": "HeyDitto"
+    },
+    {
+     "netuid": 130,
+     "old": "Unknown",
+     "new": "Atlas"
+    },
+    {
+     "netuid": 134,
+     "old": "Unknown",
+     "new": "Chain Insights"
+    },
+    {
+     "netuid": 135,
+     "old": null,
+     "new": "Layer 1"
+    },
+    {
+     "netuid": 136,
+     "old": null,
+     "new": "Livedreams"
+    },
+    {
+     "netuid": 137,
+     "old": null,
+     "new": "Prexon AI"
+    },
+    {
+     "netuid": 138,
+     "old": null,
+     "new": "Unknown"
+    },
+    {
+     "netuid": 139,
+     "old": null,
+     "new": "Tisney"
+    }
+   ],
+   "names_after": {
+    "0": "Root",
+    "51": "lium.io",
+    "64": "Chutes",
+    "4": "Targon",
+    "8": "Vanta",
+    "120": "Affine",
+    "53": "engy",
+    "44": "Score",
+    "9": "iota",
+    "3": "Teutonic",
+    "28": "SayGM",
+    "75": "Hippius",
+    "68": "NOVA",
+    "110": "Green Compute",
+    "56": "Gradients",
+    "34": "Yugos",
+    "93": "Bitcast",
+    "5": "Hone",
+    "24": "ms.computer",
+    "39": "Kokoah",
+    "107": "Minos",
+    "11": "TrajectoryRL",
+    "48": "Quantum Compute",
+    "114": "bitts.io",
+    "14": "Cacheon",
+    "19": "blockmachine",
+    "62": "Ridges",
+    "95": "Actual",
+    "41": "Almanac",
+    "17": "404\u2014GEN",
+    "74": "Gittensor",
+    "80": "OpenRoboto",
+    "15": "ORO",
+    "61": "RedTeam",
+    "124": "Swarm",
+    "52": "Dojo",
+    "50": "Synth",
+    "112": "THOR",
+    "1": "Apex",
+    "77": "Liquidity",
+    "83": "CliqueAI",
+    "12": "Horde",
+    "81": "Reliquary",
+    "104": "TAOstatus",
+    "97": "Ingot",
+    "10": "Pareton",
+    "13": "Data Universe",
+    "54": "Yanez",
+    "63": "Enigma",
+    "23": "Trishool",
+    "33": "SN33",
+    "30": "Endure Network",
+    "85": "Vidaio",
+    "2": "DaniLabs",
+    "18": "Zeus",
+    "25": "UR",
+    "32": "ItsAI",
+    "111": "Claims",
+    "79": "MVTRX",
+    "66": "conjectures",
+    "22": "Desearch",
+    "117": "everyframe.studio",
+    "89": "InfiniteQuant",
+    "21": "AdTAO",
+    "128": "ByteLeap",
+    "88": "Investing",
+    "37": "Aurelius",
+    "29": "ho\u03c4floa\u03c4",
+    "6": "Numinous",
+    "90": "KubeTEE",
+    "42": "CADmind",
+    "43": "Graphite",
+    "58": "Attune",
+    "92": "REAX",
+    "46": "Instant",
+    "121": "sundae_bar",
+    "60": "Bitsec.ai",
+    "38": "ChronoLLM",
+    "71": "Leadpoet",
+    "105": "Beam",
+    "118": "HeyDitto",
+    "101": "Tag101",
+    "27": "Komms",
+    "116": "Carbon",
+    "72": "coldev",
+    "73": "Elenost",
+    "45": "AlphaRidge.ai",
+    "55": "NIOME",
+    "65": "True Performance Network",
+    "106": "Nodexo",
+    "20": "Witness",
+    "69": "Herald",
+    "35": "TTedu",
+    "94": "Cathedral",
+    "31": "rec4ll",
+    "127": "Zils",
+    "82": "Noah",
+    "125": "Refinery",
+    "123": "MANTIS",
+    "126": "Attelier",
+    "98": "NeverPlayAlone",
+    "67": "Harnyx",
+    "87": "Provenonce",
+    "100": "Cortex",
+    "91": "cascade",
+    "102": "ConnitoAI",
+    "115": "MoirAI",
+    "119": "CapabilityForge Next",
+    "36": "Weir",
+    "26": "Pocket",
+    "49": "Nepher Robotics",
+    "113": "Elo",
+    "99": "Axonry",
+    "86": "RacksDock",
+    "122": "CookingTAO",
+    "96": "Verathos",
+    "135": "Layer 1",
+    "84": "Soren",
+    "59": "Unknown",
+    "40": "Ralph",
+    "130": "Atlas",
+    "76": "Ormas",
+    "129": "Microtensor",
+    "131": "Unidroid",
+    "132": "kitani",
+    "108": "ChipForge",
+    "47": "Optia",
+    "70": "Fugal",
+    "103": "Terza Inference",
+    "133": "signet",
+    "136": "Livedreams",
+    "7": "Tensorader",
+    "57": "Roa",
+    "137": "Prexon AI",
+    "78": "Sentinel",
+    "139": "Tisney",
+    "138": "Unknown",
+    "134": "Chain Insights",
+    "16": "Unknown",
+    "109": "Unknown"
+   }
+  }
+ ]
+}
