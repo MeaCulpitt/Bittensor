@@ -16,45 +16,48 @@ TEMPLATE=r"""<!DOCTYPE html>
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  font-family:var(--sans);color:var(--ink);gap:14px;padding:24px 12px;
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+  font-family:var(--sans);color:var(--ink);padding:14px 12px;
   background:radial-gradient(60% 40% at 85% -10%, rgba(167,139,250,.25) 0%, transparent 55%),
              radial-gradient(50% 35% at 0% 100%, rgba(126,240,201,.15) 0%, transparent 50%),
              var(--bg)}
-.top{display:flex;align-items:center;gap:14px}
-.navbtn{font-family:var(--mono);font-size:12px;color:var(--ink);background:var(--glass);
-        border:1px solid var(--line);border-radius:10px;padding:7px 16px;cursor:pointer}
-.navbtn:hover{border-color:var(--mint);color:var(--mint)}
-.dpos{font-family:var(--mono);font-size:12px;color:var(--muted);min-width:210px;text-align:center}
+/* three-column deck: arrows pinned far left/right of the card */
+.deck{display:grid;grid-template-columns:auto auto auto;align-items:center;gap:18px}
+.navbtn{font-family:var(--mono);font-size:26px;line-height:1;color:var(--muted);
+        background:none;border:none;cursor:pointer;padding:10px 8px;
+        transition:color .12s ease, transform .12s ease;user-select:none}
+.navbtn:hover{color:var(--mint);transform:scale(1.15)}
+.navbtn:active{transform:scale(.95)}
+.dpos{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:center;height:16px;margin-top:-6px}
 .dpos b{color:var(--ink)}
 .scene{perspective:1800px;width:min(460px,94vw)}
 .inner{position:relative;width:100%;transition:transform .6s cubic-bezier(.35,.1,.2,1);transform-style:preserve-3d}
 .face{backface-visibility:hidden;-webkit-backface-visibility:hidden;width:100%}
 .face.back{position:absolute;top:0;left:0;transform:rotateY(180deg)}
 .cardwrap{width:100%;display:flex;justify-content:center}
-.hint{font-family:var(--mono);font-size:10px;color:var(--muted);text-align:center;line-height:1.9}
-.hint b{color:var(--ink)}
-.flipbtn{font-family:var(--mono);font-size:11px;color:var(--mint);background:rgba(126,240,201,.08);
-         border:1px solid rgba(126,240,201,.3);border-radius:999px;padding:5px 14px;cursor:pointer}
-.searchrow{display:flex;gap:8px;margin-top:4px}
-#jump{width:220px;background:var(--glass);border:1px solid var(--line);color:var(--ink);
-      border-radius:10px;padding:7px 11px;font-size:12px;outline:none;font-family:var(--sans)}
+.flipbtn{display:block;margin:10px auto 0;font-family:var(--mono);font-size:11px;color:var(--mint);
+         background:rgba(126,240,201,.08);border:1px solid rgba(126,240,201,.3);
+         border-radius:999px;padding:5px 14px;cursor:pointer}
+.searchrow{margin-top:4px;display:flex;justify-content:center}
+#jump{width:min(460px,94vw);background:var(--glass);border:1px solid var(--line);color:var(--ink);
+      border-radius:10px;padding:7px 12px;font-size:12.5px;outline:none;font-family:var(--mono);
+      text-align:center}
+#jump::placeholder{color:var(--muted);opacity:.7}
 #jump:focus{border-color:var(--mint)}
 @media(max-height:800px){.face .card{height:auto;min-height:600px}}
 </style></head><body>
 
-<div class="top">
-  <button class="navbtn" onclick="show(-1)">‹ prev</button>
-  <span class="dpos" id="pos"></span>
-  <button class="navbtn" onclick="show(1)">next ›</button>
+<div class="deck">
+  <button class="navbtn" onclick="show(-1)" title="previous (←)">‹</button>
+  <div>
+    <input id="jump" placeholder="Jump to name or SN#…" onkeydown="if(event.key==='Enter')doJump()"
+           style="margin-bottom:12px">
+    <div class="scene"><div class="inner" id="inner"></div></div>
+    <button class="flipbtn" onclick="flip()" style="margin-top:14px">↻ flip card</button>
+    <div class="dpos" id="pos" style="margin-top:8px"></div>
+  </div>
+  <button class="navbtn" onclick="show(1)" title="next (→)">›</button>
 </div>
-<div class="searchrow">
-  <input id="jump" placeholder="Jump to name or SN#…" onkeydown="if(event.key==='Enter')doJump()">
-  <button class="navbtn" onclick="doJump()">go</button>
-</div>
-<div class="scene"><div class="inner" id="inner"></div></div>
-<button class="flipbtn" onclick="flip()" style="margin-top:-2px">↻ flip card</button>
-<div class="hint">click card to flip · <b>←</b> prev · <b>→</b> next · jump by subnet number (2) or partial name (targ)</div>
 
 <script>
 const DATA=__BLOB__;
