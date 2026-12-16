@@ -134,7 +134,7 @@ def inject(f, nu):
     block=(f'\n  <div class="sec" style="margin-top:14px">\n'
            f'    <h2>Quote</h2>\n'
            f'    <p class="lead" style="font-style:italic">&ldquo;{H.escape(q)}&rdquo;</p>\n'
-           f'    <p class="note">— {H.escape(a)} · a nod to {H.escape(tie)}</p>\n'
+           f'    <p class="note">— {H.escape(a)} </p>\n'
            f'  </div>\n')
     m=re.search(r'(  <div class="meta">)', s)
     if not m: return False
