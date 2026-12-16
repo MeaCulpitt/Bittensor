@@ -53,8 +53,7 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
     <input id="jump" placeholder="Jump to name or SN#…" onkeydown="if(event.key==='Enter')doJump()"
            style="margin-bottom:12px">
     <div class="scene"><div class="inner" id="inner"></div></div>
-    <button class="flipbtn" onclick="flip()" style="margin-top:14px">↻ flip card</button>
-    <div class="dpos" id="pos" style="margin-top:8px"></div>
+    <div class="dpos" id="pos" style="margin-top:12px"></div>
   </div>
   <button class="navbtn" onclick="show(1)" title="next (→)">›</button>
 </div>
