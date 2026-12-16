@@ -1,0 +1,2878 @@
+{
+ "1": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Apex",
+    "start": "Apr 13, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260122075624",
+    "name": "Apex"
+   }
+  ],
+  "source_direct": true
+ },
+ "2": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "DaniLabs",
+    "start": "Apr 10, 2024",
+    "end": "now",
+    "start_block": "2734060",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "3": {
+  "generations": [
+   {
+    "gen": 5,
+    "name": "Teutonic",
+    "start": "Oct 31, 2024",
+    "end": "now",
+    "start_block": "4165565",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "4": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Targon",
+    "start": "Oct 3, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260413041217",
+    "name": "Targon"
+   }
+  ],
+  "source_direct": true
+ },
+ "5": {
+  "generations": [
+   {
+    "gen": 5,
+    "name": "Hone",
+    "start": "Mar 4, 2024",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803081415",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "6": {
+  "generations": [
+   {
+    "gen": 5,
+    "name": "Numinous",
+    "start": "Jun 20, 2024",
+    "end": "now",
+    "start_block": "3219949",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "7": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Tensorader",
+    "start": "Nov 23, 2026",
+    "end": "now",
+    "start_block": "9568319",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Allways",
+    "start": "Mar 24, 2024",
+    "end": "Nov 23, 2026",
+    "start_block": "2627691",
+    "end_block": "9568298",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803090051",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "8": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Vanta",
+    "start": "Oct 12, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20251013125750",
+    "name": "Propriet..."
+   },
+   {
+    "ts": "20260413041141",
+    "name": "Vanta"
+   }
+  ],
+  "source_direct": true
+ },
+ "9": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "iota",
+    "start": "Oct 14, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "10": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "Pareton",
+    "start": "May 2, 2024",
+    "end": "now",
+    "start_block": "2869647",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "11": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "TrajectoryRL",
+    "start": "May 9, 2024",
+    "end": "now",
+    "start_block": "2918568",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "12": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Horde",
+    "start": "Jan 30, 2024",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20251013130526",
+    "name": "Compute ..."
+   }
+  ],
+  "source_direct": true
+ },
+ "13": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Data Universe",
+    "start": "Dec 11, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "14": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "Cacheon",
+    "start": "Feb 3, 2025",
+    "end": "now",
+    "start_block": "4848444",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "15": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "ORO",
+    "start": "Jan 21, 2026",
+    "end": "now",
+    "start_block": "7366897",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "BitQuant",
+    "start": "Aug 25, 2024",
+    "end": "Jan 21, 2026",
+    "start_block": "3684902",
+    "end_block": "7366897",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "16": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "EG",
+    "start": "Jun 22, 2026",
+    "end": "Oct 29, 2026",
+    "start_block": "8460646",
+    "end_block": "9392847",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 2,
+    "name": "BitAds",
+    "start": "Apr 15, 2024",
+    "end": "Jun 22, 2026",
+    "start_block": "2765446",
+    "end_block": "8460646",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "17": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "404\u2014GEN",
+    "start": "Apr 28, 2024",
+    "end": "now",
+    "start_block": "2840556",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "18": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Zeus",
+    "start": "Oct 30, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261016132015",
+    "name": "Zeus"
+   }
+  ],
+  "source_direct": true
+ },
+ "19": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "blockmachine",
+    "start": "Dec 18, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "20": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Witness",
+    "start": "Dec 20, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803074304",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "21": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "AdTAO",
+    "start": "Jun 11, 2024",
+    "end": "now",
+    "start_block": "3156578",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803074357",
+    "name": "TAO"
+   },
+   {
+    "ts": "20260122063256",
+    "name": "OMEGA An..."
+   }
+  ],
+  "source_direct": true
+ },
+ "22": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Desearch",
+    "start": "Dec 26, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260721100053",
+    "name": "Desearch"
+   }
+  ],
+  "source_direct": true
+ },
+ "23": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Trishool",
+    "start": "Jan 2, 2024",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803074446",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "24": {
+  "generations": [
+   {
+    "gen": 5,
+    "name": "ms.computer",
+    "start": "Mar 10, 2024",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "25": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "UR",
+    "start": "May 20, 2024",
+    "end": "now",
+    "start_block": "2998801",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "26": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "Pocket",
+    "start": "Nov 15, 2026",
+    "end": "now",
+    "start_block": "9514325",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 3,
+    "name": "Perturb",
+    "start": "May 6, 2026",
+    "end": "Nov 15, 2026",
+    "start_block": "8123781",
+    "end_block": "9514298",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 2,
+    "name": "beqar",
+    "start": "Feb 10, 2025",
+    "end": "May 6, 2026",
+    "start_block": "4893280",
+    "end_block": "8123781",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "27": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Komms",
+    "start": "Nov 16, 2023",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803074622",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "28": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "SayGM",
+    "start": "Feb 7, 2025",
+    "end": "now",
+    "start_block": "4878363",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803074717",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "29": {
+  "generations": [
+   {
+    "gen": 5,
+    "name": "ho\u03c4floa\u03c4",
+    "start": "Jul 13, 2024",
+    "end": "now",
+    "start_block": "3379782",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803074800",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "30": {
+  "generations": [
+   {
+    "gen": 6,
+    "name": "Endure Network",
+    "start": "Jun 24, 2024",
+    "end": "now",
+    "start_block": "3250216",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "31": {
+  "generations": [
+   {
+    "gen": 5,
+    "name": "rec4ll",
+    "start": "Dec 25, 2025",
+    "end": "now",
+    "start_block": "7173591",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 4,
+    "name": "CANDLES",
+    "start": "Apr 7, 2024",
+    "end": "Dec 25, 2025",
+    "start_block": "2719593",
+    "end_block": "7173591",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803080350",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "32": {
+  "generations": [
+   {
+    "gen": 8,
+    "name": "ItsAI",
+    "start": "Mar 7, 2024",
+    "end": "now",
+    "start_block": "",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260711015727",
+    "name": "ItsAI"
+   }
+  ],
+  "source_direct": true
+ },
+ "33": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "SN33",
+    "start": "May 12, 2024",
+    "end": "now",
+    "start_block": "2943950",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803080427",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "34": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Yugos",
+    "start": "Jul 29, 2024",
+    "end": "now",
+    "start_block": "3493948",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803080512",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "35": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "TTedu",
+    "start": "Nov 11, 2026",
+    "end": "now",
+    "start_block": "9485521",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Jacob Robert Steeves",
+    "start": "Sep 11, 2026",
+    "end": "Nov 11, 2026",
+    "start_block": "9046691",
+    "end_block": "9485498",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "OxMarkets",
+    "start": "May 26, 2024",
+    "end": "Sep 11, 2026",
+    "start_block": "3037158",
+    "end_block": "9046671",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250618110052",
+    "name": "TAO"
+   },
+   {
+    "ts": "20250803080551",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "36": {
+  "generations": [
+   {
+    "gen": 8,
+    "name": "Weir",
+    "start": "Nov 2, 2026",
+    "end": "now",
+    "start_block": "9420559",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 7,
+    "name": "Bittensor",
+    "start": "Aug 20, 2026",
+    "end": "Nov 2, 2026",
+    "start_block": "8884359",
+    "end_block": "9420546",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 6,
+    "name": "Leoma",
+    "start": "Apr 4, 2026",
+    "end": "Aug 20, 2026",
+    "start_block": "7894898",
+    "end_block": "8884341",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 5,
+    "name": "Web Agents - Autoppia",
+    "start": "Feb 6, 2025",
+    "end": "Apr 4, 2026",
+    "start_block": "4871163",
+    "end_block": "7894898",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803080634",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "37": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Aurelius",
+    "start": "Jun 19, 2024",
+    "end": "now",
+    "start_block": "3212175",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803080716",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "38": {
+  "generations": [
+   {
+    "gen": 7,
+    "name": "ChronoLLM",
+    "start": "Jan 9, 2026",
+    "end": "now",
+    "start_block": "7284230",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 6,
+    "name": "Distributed Training",
+    "start": "Sep 4, 2024",
+    "end": "Jan 9, 2026",
+    "start_block": "3756684",
+    "end_block": "7284230",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "39": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Kokoah",
+    "start": "Jun 28, 2024",
+    "end": "now",
+    "start_block": "3280104",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803080829",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "40": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Ralph",
+    "start": "Jun 15, 2026",
+    "end": "now",
+    "start_block": "8409860",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Chunking",
+    "start": "Jul 12, 2024",
+    "end": "Jun 15, 2026",
+    "start_block": "3372582",
+    "end_block": "8409860",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "41": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Almanac",
+    "start": "Jul 15, 2024",
+    "end": "now",
+    "start_block": "3394182",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "42": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "CADmind",
+    "start": "Aug 15, 2024",
+    "end": "now",
+    "start_block": "3613591",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "43": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Graphite",
+    "start": "Jul 17, 2024",
+    "end": "now",
+    "start_block": "3408582",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "44": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Score",
+    "start": "Aug 6, 2024",
+    "end": "now",
+    "start_block": "3550319",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "45": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "AlphaRidge.ai",
+    "start": "Aug 18, 2024",
+    "end": "now",
+    "start_block": "3633154",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "46": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Instant",
+    "start": "Sep 27, 2024",
+    "end": "now",
+    "start_block": "3919107",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803082532",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "47": {
+  "generations": [
+   {
+    "gen": 7,
+    "name": "Optia",
+    "start": "Nov 13, 2026",
+    "end": "now",
+    "start_block": "9499920",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 6,
+    "name": "FG",
+    "start": "Jan 17, 2026",
+    "end": "Nov 13, 2026",
+    "start_block": "7340355",
+    "end_block": "9499898",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 5,
+    "name": "Reboot",
+    "start": "Nov 10, 2024",
+    "end": "Jan 17, 2026",
+    "start_block": "4236387",
+    "end_block": "7340355",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803082613",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "48": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Quantum Compute",
+    "start": "Sep 18, 2024",
+    "end": "now",
+    "start_block": "3856677",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803082700",
+    "name": "TAO"
+   },
+   {
+    "ts": "20261016132012",
+    "name": "Quantum ..."
+   }
+  ],
+  "source_direct": true
+ },
+ "49": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Nepher Robotics",
+    "start": "Oct 31, 2025",
+    "end": "now",
+    "start_block": "6783158",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Polaris Cloud",
+    "start": "Oct 23, 2024",
+    "end": "Oct 31, 2025",
+    "start_block": "4107524",
+    "end_block": "6783158",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803082911",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "50": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Synth",
+    "start": "Jan 22, 2025",
+    "end": "now",
+    "start_block": "4763204",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803085206",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "51": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "lium.io",
+    "start": "Oct 4, 2024",
+    "end": "now",
+    "start_block": "3966206",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "52": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Dojo",
+    "start": "Oct 7, 2024",
+    "end": "now",
+    "start_block": "3989825",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803085346",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "53": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "engy",
+    "start": "Nov 6, 2024",
+    "end": "now",
+    "start_block": "4203869",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "54": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "Yanez",
+    "start": "Jan 20, 2025",
+    "end": "now",
+    "start_block": "4742549",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803085418",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "55": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "NIOME",
+    "start": "Jan 14, 2025",
+    "end": "now",
+    "start_block": "4703386",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803085449",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "56": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Gradients",
+    "start": "Nov 21, 2024",
+    "end": "now",
+    "start_block": "4312927",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250802151310",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "57": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Roa",
+    "start": "Nov 21, 2026",
+    "end": "now",
+    "start_block": "9557519",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Sparket.AI",
+    "start": "Nov 25, 2024",
+    "end": "Apr 27, 2026",
+    "start_block": "4343091",
+    "end_block": "8057320",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803085522",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "58": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Attune",
+    "start": "Jun 29, 2026",
+    "end": "now",
+    "start_block": "8511017",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Pending",
+    "start": "Nov 28, 2024",
+    "end": "Jun 29, 2026",
+    "start_block": "4367003",
+    "end_block": "8511017",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "59": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Babelbit",
+    "start": "Dec 3, 2024",
+    "end": "Aug 27, 2026",
+    "start_block": "4401833",
+    "end_block": "8938751",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "60": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Bitsec.ai",
+    "start": "Jan 27, 2025",
+    "end": "now",
+    "start_block": "4796992",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260721110831",
+    "name": "Bitsec.a..."
+   }
+  ],
+  "source_direct": true
+ },
+ "61": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "RedTeam",
+    "start": "Dec 11, 2024",
+    "end": "now",
+    "start_block": "4457976",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803092649",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "62": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Ridges",
+    "start": "Dec 13, 2024",
+    "end": "now",
+    "start_block": "4474225",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250717224943",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "63": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Enigma",
+    "start": "Feb 8, 2025",
+    "end": "now",
+    "start_block": "4885578",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803092704",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "64": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Chutes",
+    "start": "Dec 21, 2024",
+    "end": "now",
+    "start_block": "4531295",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803092735",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "65": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "True Performance Network",
+    "start": "Feb 18, 2025",
+    "end": "now",
+    "start_block": "4950813",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "66": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "conjectures",
+    "start": "Feb 19, 2025",
+    "end": "now",
+    "start_block": "4958013",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "67": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Harnyx",
+    "start": "Jan 3, 2026",
+    "end": "now",
+    "start_block": "7236936",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "\u03c4enex",
+    "start": "Feb 20, 2025",
+    "end": "Jan 3, 2026",
+    "start_block": "4965213",
+    "end_block": "7236936",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261207193102",
+    "name": "Harnyx"
+   }
+  ],
+  "source_direct": true
+ },
+ "68": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "NOVA",
+    "start": "Feb 21, 2025",
+    "end": "now",
+    "start_block": "4972413",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "69": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Herald",
+    "start": "May 8, 2026",
+    "end": "now",
+    "start_block": "8138182",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "70": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "Fugal",
+    "start": "Oct 26, 2026",
+    "end": "now",
+    "start_block": "9364303",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 3,
+    "name": "Consted 2.0",
+    "start": "Aug 12, 2026",
+    "end": "Oct 26, 2026",
+    "start_block": "8825571",
+    "end_block": "9364290",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 2,
+    "name": "NexisGen",
+    "start": "Mar 20, 2026",
+    "end": "Aug 12, 2026",
+    "start_block": "7787562",
+    "end_block": "8825550",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Vericore",
+    "start": "Feb 26, 2025",
+    "end": "Mar 20, 2026",
+    "start_block": "5008428",
+    "end_block": "7787562",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "71": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Leadpoet",
+    "start": "Mar 3, 2025",
+    "end": "now",
+    "start_block": "5048438",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261016132011",
+    "name": "Leadpoet"
+   },
+   {
+    "ts": "20261205055107",
+    "name": "Leadpoet"
+   }
+  ],
+  "source_direct": true
+ },
+ "72": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "coldev",
+    "start": "Mar 5, 2025",
+    "end": "now",
+    "start_block": "5064327",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "73": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Elenost",
+    "start": "Mar 19, 2025",
+    "end": "now",
+    "start_block": "5160047",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "74": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Gittensor",
+    "start": "Mar 8, 2025",
+    "end": "now",
+    "start_block": "5086205",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "75": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Hippius",
+    "start": "Mar 11, 2025",
+    "end": "now",
+    "start_block": "5102795",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "76": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Ormas",
+    "start": "Sep 5, 2026",
+    "end": "now",
+    "start_block": "9003844",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Phylax",
+    "start": "Feb 19, 2026",
+    "end": "Sep 5, 2026",
+    "start_block": "7574784",
+    "end_block": "9003827",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Safe Scan",
+    "start": "Mar 12, 2025",
+    "end": "Feb 19, 2026",
+    "start_block": "5114649",
+    "end_block": "7574784",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "77": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Liquidity",
+    "start": "Mar 14, 2025",
+    "end": "now",
+    "start_block": "5128460",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "78": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Sentinel",
+    "start": "Nov 9, 2026",
+    "end": "now",
+    "start_block": "9471124",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Umi",
+    "start": "Apr 14, 2026",
+    "end": "Nov 9, 2026",
+    "start_block": "7966145",
+    "end_block": "9471098",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Loosh",
+    "start": "Mar 16, 2025",
+    "end": "Apr 14, 2026",
+    "start_block": "5143608",
+    "end_block": "7966145",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261016132012",
+    "name": "Umi"
+   }
+  ],
+  "source_direct": true
+ },
+ "79": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "MVTRX",
+    "start": "Mar 21, 2025",
+    "end": "now",
+    "start_block": "5173967",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260711030316",
+    "name": "MVTRX"
+   }
+  ],
+  "source_direct": true
+ },
+ "80": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "OpenRoboto",
+    "start": "Dec 22, 2025",
+    "end": "now",
+    "start_block": "7151800",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "redpull",
+    "start": "Mar 23, 2025",
+    "end": "Dec 22, 2025",
+    "start_block": "5188340",
+    "end_block": "7151800",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "81": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Reliquary",
+    "start": "Mar 25, 2025",
+    "end": "now",
+    "start_block": "5203057",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803073225",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "82": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Noah",
+    "start": "Sep 26, 2026",
+    "end": "now",
+    "start_block": "9155260",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Compelle",
+    "start": "Apr 22, 2026",
+    "end": "Sep 26, 2026",
+    "start_block": "8026517",
+    "end_block": "9155237",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Hermes",
+    "start": "Mar 27, 2025",
+    "end": "Apr 22, 2026",
+    "start_block": "5216791",
+    "end_block": "8026517",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250803073416",
+    "name": "TAO"
+   }
+  ],
+  "source_direct": true
+ },
+ "83": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "CliqueAI",
+    "start": "Mar 29, 2025",
+    "end": "now",
+    "start_block": "5231190",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "84": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Soren",
+    "start": "Nov 20, 2026",
+    "end": "now",
+    "start_block": "9546723",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "ChipForge (Tatsu)",
+    "start": "Mar 31, 2025",
+    "end": "May 1, 2026",
+    "start_block": "5248864",
+    "end_block": "8085297",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "85": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Vidaio",
+    "start": "Apr 1, 2025",
+    "end": "now",
+    "start_block": "5258781",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "86": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "RacksDock",
+    "start": "Oct 15, 2026",
+    "end": "now",
+    "start_block": "9289319",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "\u2692",
+    "start": "Nov 19, 2025",
+    "end": "Jul 24, 2026",
+    "start_block": "6914378",
+    "end_block": "8693261",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "The Alpha Arena",
+    "start": "Apr 4, 2025",
+    "end": "Nov 19, 2025",
+    "start_block": "5275445",
+    "end_block": "6914378",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "87": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Provenonce",
+    "start": "Dec 30, 2025",
+    "end": "now",
+    "start_block": "7208725",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "AceGuard",
+    "start": "Apr 6, 2025",
+    "end": "Dec 30, 2025",
+    "start_block": "5292605",
+    "end_block": "7208725",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "88": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Investing",
+    "start": "Apr 7, 2025",
+    "end": "now",
+    "start_block": "5299805",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "89": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "InfiniteQuant",
+    "start": "Apr 9, 2025",
+    "end": "now",
+    "start_block": "5313364",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "90": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "KubeTEE",
+    "start": "Jul 14, 2026",
+    "end": "now",
+    "start_block": "8618670",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20251013113740",
+    "name": "brain"
+   }
+  ],
+  "source_direct": true
+ },
+ "91": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "cascade",
+    "start": "Feb 27, 2026",
+    "end": "now",
+    "start_block": "7633645",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "\u03c4ensorprox",
+    "start": "Apr 13, 2025",
+    "end": "Feb 27, 2026",
+    "start_block": "5342193",
+    "end_block": "7633645",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "92": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "REAX",
+    "start": "Oct 9, 2026",
+    "end": "now",
+    "start_block": "9247819",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 3,
+    "name": "Available",
+    "start": "Jun 7, 2026",
+    "end": "Oct 9, 2026",
+    "start_block": "8352006",
+    "end_block": "9247803",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 2,
+    "name": "TensorClaw",
+    "start": "Dec 3, 2025",
+    "end": "Jun 7, 2026",
+    "start_block": "7013758",
+    "end_block": "8352006",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "ReinforcedAI",
+    "start": "Apr 15, 2025",
+    "end": "Dec 3, 2025",
+    "start_block": "5356404",
+    "end_block": "7013758",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261204061804",
+    "name": "REAX"
+   }
+  ],
+  "source_direct": true
+ },
+ "93": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Bitcast",
+    "start": "Apr 17, 2025",
+    "end": "now",
+    "start_block": "5370681",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261016132019",
+    "name": "Bitcast"
+   }
+  ],
+  "source_direct": true
+ },
+ "94": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Cathedral",
+    "start": "Nov 25, 2025",
+    "end": "now",
+    "start_block": "6962737",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Eastworld",
+    "start": "Apr 19, 2025",
+    "end": "Nov 25, 2025",
+    "start_block": "5386070",
+    "end_block": "6962737",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "95": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Actual",
+    "start": "Apr 22, 2025",
+    "end": "now",
+    "start_block": "5403674",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "96": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Verathos",
+    "start": "Mar 7, 2026",
+    "end": "now",
+    "start_block": "7692872",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "FLock OFF",
+    "start": "Apr 23, 2025",
+    "end": "Mar 7, 2026",
+    "start_block": "5410917",
+    "end_block": "7692872",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "97": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Ingot",
+    "start": "Mar 13, 2026",
+    "end": "now",
+    "start_block": "7735450",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "FlameWire \ud83d\udd25",
+    "start": "Apr 26, 2025",
+    "end": "Mar 13, 2026",
+    "start_block": "5432489",
+    "end_block": "7735450",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20250806094946",
+    "name": "TAO"
+   },
+   {
+    "ts": "20260716102856",
+    "name": "Albedo"
+   }
+  ],
+  "source_direct": true
+ },
+ "98": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "NeverPlayAlone",
+    "start": "Apr 27, 2025",
+    "end": "now",
+    "start_block": "5445992",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "99": {
+  "generations": [
+   {
+    "gen": 4,
+    "name": "Axonry",
+    "start": "Nov 6, 2026",
+    "end": "now",
+    "start_block": "9447220",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 3,
+    "name": "Thirty Spokes",
+    "start": "Jul 7, 2026",
+    "end": "Nov 6, 2026",
+    "start_block": "8572056",
+    "end_block": "9447194",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 2,
+    "name": "Leoma",
+    "start": "Jan 27, 2026",
+    "end": "Jul 7, 2026",
+    "start_block": "7415113",
+    "end_block": "8572056",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Neza",
+    "start": "Apr 28, 2025",
+    "end": "Jan 27, 2026",
+    "start_block": "5453192",
+    "end_block": "7415113",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "100": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Cortex",
+    "start": "Oct 19, 2025",
+    "end": "now",
+    "start_block": "6693448",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "101": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Tag101",
+    "start": "May 2, 2025",
+    "end": "now",
+    "start_block": "5481350",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "102": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "ConnitoAI",
+    "start": "Mar 28, 2026",
+    "end": "now",
+    "start_block": "7840965",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Vocence",
+    "start": "May 5, 2025",
+    "end": "Mar 28, 2026",
+    "start_block": "5499703",
+    "end_block": "7840965",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "103": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Terza Inference",
+    "start": "Oct 20, 2026",
+    "end": "now",
+    "start_block": "9321589",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Consted",
+    "start": "Aug 3, 2026",
+    "end": "Oct 20, 2026",
+    "start_block": "8762380",
+    "end_block": "9321574",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Djinn",
+    "start": "May 7, 2025",
+    "end": "Aug 3, 2026",
+    "start_block": "5515448",
+    "end_block": "8762355",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "104": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "TAOstatus",
+    "start": "May 9, 2025",
+    "end": "now",
+    "start_block": "5528520",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "105": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Beam",
+    "start": "Nov 9, 2025",
+    "end": "now",
+    "start_block": "6841399",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "SoundsRight",
+    "start": "May 11, 2025",
+    "end": "Nov 9, 2025",
+    "start_block": "5545447",
+    "end_block": "6841399",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "106": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Nodexo",
+    "start": "May 13, 2025",
+    "end": "now",
+    "start_block": "5558480",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "107": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Minos",
+    "start": "Feb 2, 2026",
+    "end": "now",
+    "start_block": "7457580",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "KDN-1",
+    "start": "May 14, 2025",
+    "end": "Feb 2, 2026",
+    "start_block": "5565706",
+    "end_block": "7457580",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "108": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "ChipForge",
+    "start": "Sep 20, 2026",
+    "end": "now",
+    "start_block": "9111253",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "Prometheon",
+    "start": "Dec 15, 2025",
+    "end": "Sep 20, 2026",
+    "start_block": "7105263",
+    "end_block": "9111229",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "Internet of Intelligence",
+    "start": "May 17, 2025",
+    "end": "Dec 15, 2025",
+    "start_block": "5586824",
+    "end_block": "7105263",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "109": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Finsight",
+    "start": "Jan 5, 2026",
+    "end": "Nov 18, 2026",
+    "start_block": "7257480",
+    "end_block": "9535898",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "dogelayer(old)",
+    "start": "May 19, 2025",
+    "end": "Jan 5, 2026",
+    "start_block": "5598862",
+    "end_block": "7257480",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "110": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Green Compute",
+    "start": "May 20, 2025",
+    "end": "now",
+    "start_block": "5606062",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "111": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Claims",
+    "start": "May 22, 2025",
+    "end": "now",
+    "start_block": "5615562",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "112": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "THOR",
+    "start": "May 25, 2025",
+    "end": "now",
+    "start_block": "5633022",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260716104652",
+    "name": "minotaur"
+   }
+  ],
+  "source_direct": true
+ },
+ "113": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Elo",
+    "start": "Nov 17, 2026",
+    "end": "now",
+    "start_block": "9525122",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "No name on record",
+    "start": "Dec 17, 2025",
+    "end": "Nov 17, 2026",
+    "start_block": "7119664",
+    "end_block": "9525098",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "taonado",
+    "start": "May 27, 2025",
+    "end": "Dec 17, 2025",
+    "start_block": "5651055",
+    "end_block": "7119664",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "114": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "bitts.io",
+    "start": "Jan 13, 2026",
+    "end": "now",
+    "start_block": "7312241",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Level 114",
+    "start": "May 30, 2025",
+    "end": "Jan 13, 2026",
+    "start_block": "5671631",
+    "end_block": "7312241",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260809074054",
+    "name": "SOMA"
+   }
+  ],
+  "source_direct": true
+ },
+ "115": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "MoirAI",
+    "start": "Jun 1, 2025",
+    "end": "now",
+    "start_block": "5683635",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "116": {
+  "generations": [
+   {
+    "gen": 3,
+    "name": "Carbon",
+    "start": "Oct 4, 2026",
+    "end": "now",
+    "start_block": "9210632",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 2,
+    "name": "for sale",
+    "start": "May 30, 2026",
+    "end": "Oct 4, 2026",
+    "start_block": "8294730",
+    "end_block": "9210610",
+    "status": "Deregistered"
+   },
+   {
+    "gen": 1,
+    "name": "TaoLend",
+    "start": "Jun 3, 2025",
+    "end": "May 30, 2026",
+    "start_block": "5699219",
+    "end_block": "8294730",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "117": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "everyframe.studio",
+    "start": "Jun 5, 2025",
+    "end": "now",
+    "start_block": "5710859",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "118": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "HeyDitto",
+    "start": "Jun 6, 2025",
+    "end": "now",
+    "start_block": "5724794",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261207115148",
+    "name": "Ditto"
+   }
+  ],
+  "source_direct": true
+ },
+ "119": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "CapabilityForge Next",
+    "start": "Jun 9, 2025",
+    "end": "now",
+    "start_block": "5740660",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "120": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Affine",
+    "start": "Jun 10, 2025",
+    "end": "now",
+    "start_block": "5749344",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "121": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "sundae_bar",
+    "start": "Jun 12, 2025",
+    "end": "now",
+    "start_block": "5766528",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "122": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "CookingTAO",
+    "start": "May 22, 2026",
+    "end": "now",
+    "start_block": "8238082",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Bitrecs",
+    "start": "Jun 14, 2025",
+    "end": "May 22, 2026",
+    "start_block": "5778578",
+    "end_block": "8238082",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "123": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "MANTIS",
+    "start": "Jun 16, 2025",
+    "end": "now",
+    "start_block": "5794330",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20260809073037",
+    "name": "MANTIS"
+   }
+  ],
+  "source_direct": true
+ },
+ "124": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Swarm",
+    "start": "Jun 19, 2025",
+    "end": "now",
+    "start_block": "5813454",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "125": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Refinery",
+    "start": "Jun 22, 2025",
+    "end": "now",
+    "start_block": "5834408",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "126": {
+  "generations": [
+   {
+    "gen": 2,
+    "name": "Attelier",
+    "start": "Feb 12, 2026",
+    "end": "now",
+    "start_block": "7525773",
+    "end_block": "now",
+    "status": "Current"
+   },
+   {
+    "gen": 1,
+    "name": "Tiger Beta",
+    "start": "Jun 23, 2025",
+    "end": "Feb 12, 2026",
+    "start_block": "5841630",
+    "end_block": "7525773",
+    "status": "Deregistered"
+   }
+  ],
+  "wayback_names": [
+   {
+    "ts": "20261205135426",
+    "name": "Attelier"
+   }
+  ],
+  "source_direct": true
+ },
+ "127": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Zils",
+    "start": "Jun 24, 2025",
+    "end": "now",
+    "start_block": "5848837",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "128": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "ByteLeap",
+    "start": "Jun 25, 2025",
+    "end": "now",
+    "start_block": "5856038",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "129": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Microtensor",
+    "start": "Nov 26, 2026",
+    "end": "now",
+    "start_block": "9588339",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "130": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Atlas",
+    "start": "Nov 28, 2026",
+    "end": "now",
+    "start_block": "9602979",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "131": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Unidroid",
+    "start": "Nov 30, 2026",
+    "end": "now",
+    "start_block": "9619721",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "132": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "kitani",
+    "start": "Dec 2, 2026",
+    "end": "now",
+    "start_block": "9633939",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "133": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "signet",
+    "start": "Dec 4, 2026",
+    "end": "now",
+    "start_block": "9648116",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "134": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Chain Insights",
+    "start": "Dec 6, 2026",
+    "end": "now",
+    "start_block": "9660010",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "135": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Layer 1",
+    "start": "Dec 7, 2026",
+    "end": "now",
+    "start_block": "9673267",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "136": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Livedreams",
+    "start": "Dec 9, 2026",
+    "end": "now",
+    "start_block": "9685809",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "137": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "Prexon AI",
+    "start": "Dec 12, 2026",
+    "end": "now",
+    "start_block": "9703433",
+    "end_block": "now",
+    "status": "Current"
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ },
+ "138": {
+  "generations": [
+   {
+    "gen": 1,
+    "name": "No name on record Current Live subnet",
+    "start": "Dec 13, 2026",
+    "end": "now",
+    "start_block": "",
+    "end_block": "",
+    "status": ""
+   }
+  ],
+  "wayback_names": [],
+  "source_direct": true
+ }
+}

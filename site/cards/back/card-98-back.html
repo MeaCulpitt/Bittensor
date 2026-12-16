@@ -46,17 +46,17 @@
   .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
            border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:4px 13px}
 
-  /* back-face additions */
-  .tl{position:relative;margin:16px 4px 0 8px;padding-left:24px;border-left:2px solid rgba(255,255,255,.14);
-      display:flex;flex-direction:column;gap:14px}
+  .tl{position:relative;margin:12px 4px 0 8px;padding-left:22px;border-left:2px solid rgba(255,255,255,.14);
+      display:flex;flex-direction:column;gap:6px}
   .ev{position:relative}
-  .ev::before{content:"";position:absolute;left:-31px;top:5px;width:11px;height:11px;border-radius:50%;
+  .ev::before{content:"";position:absolute;left:-29px;top:4px;width:9px;height:9px;border-radius:50%;
               background:#131b30;border:2px solid var(--violet)}
   .ev.now::before{background:var(--mint);border-color:var(--mint)}
-  .when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.06em}
-  .what{font-size:12.5px;line-height:1.5;margin-top:3px;color:var(--ink)}
-  .tier{font-family:var(--mono);font-size:9px;color:var(--muted);border:1px solid var(--glass-line);
-        border-radius:4px;padding:1px 6px;margin-left:7px;vertical-align:1px}
+  .when{font-family:var(--mono);font-size:10px;color:var(--mint);letter-spacing:.04em}
+  .what{font-size:11.5px;line-height:1.35;margin-top:1px;color:var(--ink)}
+  .rowline{display:flex;gap:7px;align-items:baseline;flex-wrap:wrap}
+  .tier{font-family:var(--mono);font-size:8.5px;color:var(--muted);border:1px solid var(--glass-line);
+        border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
 </style></head><body>
 <div class="card">
   <div class="idrow">
@@ -64,20 +64,15 @@
     <h1>NeverPlayAlone</h1>
     <span class="chip">SN98 · REVERSE</span>
   </div>
-  <p class="cat">identity &amp; ownership history · as verified Dec 2026</p>
-
+  <p class="cat">identity &amp; ownership history · block- and archive-verified Dec 2026</p>
   <div class="tl">
-    <div class="ev">
-      <div class="when">8 Feb 2026<span class="tier">NOTE</span></div>
-      <div class="what">Snapshot: operating as <b>Creator</b></div>
-    </div>
-    <div class="ev">
-      <div class="when">19 Mar 2026<span class="tier">NOTE</span></div>
-      <div class="what">Snapshot: operating as <b>Forever Money</b></div>
+    <div class="ev ">
+      <div class="rowline"><span class="when">Apr 27, 2025 – now</span><span class="tier">CHAIN</span></div>
+      <div class="what"><b>NeverPlayAlone</b> held the slot · blk 5445992–now</div>
     </div>
     <div class="ev now">
-      <div class="when">Apr 2025 — NOW<span class="tier">CURRENT</span></div>
-      <div class="what">Live as <b>NeverPlayAlone</b> <span class="dim">(continuously operated — two snapshot eras under prior names before the rebrand)</span></div>
+      <div class="rowline"><span class="when">Apr 2025 — NOW</span><span class="tier">CURRENT</span></div>
+      <div class="what">Live as <b>NeverPlayAlone</b></div>
     </div>
   </div>
 
