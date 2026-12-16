@@ -1,0 +1,642 @@
+{
+ "2": [
+  {
+   "as_of": "2026-03-19",
+   "was": "DSperse",
+   "now": "DaniLabs",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "3": [
+  {
+   "as_of": "2026-03-19",
+   "was": "\u03c4emplar",
+   "now": "Teutonic",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "7": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "Tensorader",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "10": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Swap",
+   "now": "Pareton",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "12": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Compute Horde",
+   "now": "Horde",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "14": [
+  {
+   "as_of": "2026-03-19",
+   "was": "TAOHash",
+   "now": "Cacheon",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "15": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "ORO",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "20": [
+  {
+   "as_of": "2026-03-19",
+   "was": "GroundLayer",
+   "now": "Witness",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "21": [
+  {
+   "as_of": "2026-03-19",
+   "was": "OMEGA.inc: The Awakening",
+   "now": "AdTAO",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "24": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Quasar",
+   "now": "ms.computer",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "25": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Mainframe (sold to Keith Singery)",
+   "now": "UR",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "26": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Kinitro",
+   "now": "Pocket",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "27": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Nodexo",
+   "now": "Komms",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "28": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "SayGM",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "29": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Coldint",
+   "now": "ho\u03c4floa\u03c4",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "30": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Pending",
+   "now": "Endure Network",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "31": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Halftime",
+   "now": "rec4ll",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "33": [
+  {
+   "as_of": "2026-03-19",
+   "was": "ReadyAI",
+   "now": "SN33",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "34": [
+  {
+   "as_of": "2026-03-19",
+   "was": "BitMind",
+   "now": "Yugos",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "35": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Cartha",
+   "now": "TTedu",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "36": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Web Agents-Autoppia",
+   "now": "Weir",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "38": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Colosseum",
+   "now": "ChronoLLM",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "39": [
+  {
+   "as_of": "2026-03-19",
+   "was": "basilica",
+   "now": "Kokoah",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "40": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Chunking (for sale)",
+   "now": "Ralph",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "42": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Gopher",
+   "now": "CADmind",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "45": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Talisman AI",
+   "now": "AlphaRidge.ai",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "46": [
+  {
+   "as_of": "2026-03-19",
+   "was": "RESI",
+   "now": "Instant",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "47": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Evol AI",
+   "now": "Optia",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "53": [
+  {
+   "as_of": "2026-03-19",
+   "was": "EfficientFrontier",
+   "now": "engy",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "54": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Yanez MIID",
+   "now": "Yanez",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "57": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Sparket AI",
+   "now": "Roa",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "58": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Handshake",
+   "now": "Attune",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "62": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Ridges AI",
+   "now": "Ridges",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "63": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Quantum Innovate",
+   "now": "Enigma",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "65": [
+  {
+   "as_of": "2026-03-19",
+   "was": "TAO Private Network",
+   "now": "True Performance Network",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "66": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Alphacore (sold to const)",
+   "now": "conjectures",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "67": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "Harnyx",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "69": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "Herald",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "70": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Vericore",
+   "now": "Fugal",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "72": [
+  {
+   "as_of": "2026-03-19",
+   "was": "StreetVision by NATIX",
+   "now": "coldev",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "73": [
+  {
+   "as_of": "2026-03-19",
+   "was": "MetaHash",
+   "now": "Elenost",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "76": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "Ormas",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "78": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Loosh",
+   "now": "Sentinel",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "80": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Dogelayer",
+   "now": "OpenRoboto",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "81": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Grail",
+   "now": "Reliquary",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "82": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Hermes",
+   "now": "Noah",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "84": [
+  {
+   "as_of": "2026-03-19",
+   "was": "ChipForge (Tatsu)",
+   "now": "Soren",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "86": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "OnSale",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "87": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Luminar Network",
+   "now": "Provenonce",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "89": [
+  {
+   "as_of": "2026-03-19",
+   "was": "InfiniteHash",
+   "now": "InfiniteQuant",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "90": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "KubeTEE",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "91": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Bitstarter #1",
+   "now": "cascade",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "92": [
+  {
+   "as_of": "2026-03-19",
+   "was": "LUCID",
+   "now": "REAX",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "94": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Bitsota",
+   "now": "Cathedral",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "95": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "Actual",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "96": [
+  {
+   "as_of": "2026-03-19",
+   "was": "X",
+   "now": "Verathos",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "97": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Constantinople",
+   "now": "Ingot",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "98": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Forever Money",
+   "now": "NeverPlayAlone",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "99": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Leoma",
+   "now": "Axonry",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "100": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Pla\u03c4form",
+   "now": "Cortex",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "101": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Unknown",
+   "now": "Tag101",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "102": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Vocence",
+   "now": "ConnitoAI",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "103": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Djinn",
+   "now": "Terza Inference",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "104": [
+  {
+   "as_of": "2026-03-19",
+   "was": "for sale",
+   "now": "TAOstatus",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "106": [
+  {
+   "as_of": "2026-03-19",
+   "was": "VoidAI",
+   "now": "Nodexo",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "108": [
+  {
+   "as_of": "2026-03-19",
+   "was": "TalkHead",
+   "now": "ChipForge",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "110": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Rich Kids of TAO",
+   "now": "Green Compute",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "111": [
+  {
+   "as_of": "2026-03-19",
+   "was": "OneOneOne",
+   "now": "Claims",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "112": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Minotaur",
+   "now": "THOR",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "113": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Tao Trader",
+   "now": "Elo",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "114": [
+  {
+   "as_of": "2026-03-19",
+   "was": "SOMA",
+   "now": "bitts.io",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "115": [
+  {
+   "as_of": "2026-03-19",
+   "was": "HashiChain",
+   "now": "MoirAI",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "116": [
+  {
+   "as_of": "2026-03-19",
+   "was": "TaoLend",
+   "now": "Carbon",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "117": [
+  {
+   "as_of": "2026-03-19",
+   "was": "BrainPlay",
+   "now": "everyframe.studio",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "118": [
+  {
+   "as_of": "2026-03-19",
+   "was": "HODL ETF",
+   "now": "HeyDitto",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "119": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Satori",
+   "now": "CapabilityForge Next",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "122": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Bitrecs",
+   "now": "CookingTAO",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "125": [
+  {
+   "as_of": "2026-03-19",
+   "was": "8 Ball",
+   "now": "Refinery",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "126": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Poker44",
+   "now": "Attelier",
+   "kind": "rename-or-handover"
+  }
+ ],
+ "127": [
+  {
+   "as_of": "2026-03-19",
+   "was": "Astrid",
+   "now": "Zils",
+   "kind": "rename-or-handover"
+  }
+ ]
+}

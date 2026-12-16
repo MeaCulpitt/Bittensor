@@ -87,6 +87,33 @@ HIST = {
  70:[{'when':'—','event':'Slot previously unnamed → <b>Fugal</b>','tier':'registry'}],
 }
 
+# ---- 19 Mar 2026 dTAO snapshot (user-provided) ----
+# Every netuid's name as of 19 Mar 2026; used for [SNAPSHOT] nodes on back faces.
+SNAP_20260319 = {
+ 1:'Apex', 2:'DSperse', 3:'τemplar', 4:'Targon', 5:'Hone', 6:'Numinous', 7:'Unknown',
+ 8:'Vanta', 9:'Iota', 10:'Swap', 11:'TrajectoryRL', 12:'Compute Horde', 13:'Data Universe',
+ 14:'TAOHash', 15:'Unknown', 16:'BitAds', 17:'404—GEN', 18:'Zeus', 19:'Blockmachine',
+ 20:'GroundLayer', 21:'OMEGA.inc: The Awakening', 22:'Desearch', 23:'Trishool', 24:'Quasar',
+ 25:'Mainframe (sold to Keith Singery)', 26:'Kinitro', 27:'Nodexo', 28:'Unknown', 29:'Coldint',
+ 30:'Pending', 31:'Halftime', 32:'ItsAI', 33:'ReadyAI', 34:'BitMind', 35:'Cartha',
+ 36:'Web Agents-Autoppia', 37:'Aurelius', 38:'Colosseum', 39:'basilica', 40:'Chunking (for sale)',
+ 41:'Almanac', 42:'Gopher', 43:'Graphite', 44:'Score', 45:'Talisman AI', 46:'RESI', 47:'Evol AI',
+ 48:'Quantum Compute', 49:'Nepher Robotics', 50:'Synth', 51:'Lium.io', 52:'Dojo',
+ 53:'EfficientFrontier', 54:'Yanez MIID', 55:'NIOME', 56:'Gradients', 57:'Sparket AI',
+ 58:'Handshake', 59:'Babelbit', 60:'Bitsec.ai', 61:'RedTeam', 62:'Ridges AI',
+ 63:'Quantum Innovate', 64:'Chutes', 65:'TAO Private Network', 66:'Alphacore (sold to const)',
+ 67:'Unknown', 68:'NOVA', 69:'Unknown', 70:'Vericore', 71:'Leadpoet',
+ 72:'StreetVision by NATIX', 73:'MetaHash', 74:'Gittensor', 75:'Hippius', 76:'Unknown',
+ 77:'Liquidity', 78:'Loosh', 79:'MVTRX', 80:'Dogelayer', 81:'Grail', 82:'Hermes',
+ 83:'CliqueAI', 84:'ChipForge (Tatsu)', 85:'Vidaio', 86:'Unknown', 87:'Luminar Network',
+ 88:'Investing', 89:'InfiniteHash', 90:'Unknown', 91:'Bitstarter #1', 92:'LUCID', 93:'Bitcast',
+ 94:'Bitsota', 95:'Unknown', 96:'X', 97:'Constantinople', 98:'Forever Money', 99:'Leoma',
+ 100:'Plaτform', 101:'Unknown', 102:'Vocence', 103:'Djinn', 104:'for sale', 105:'Beam',
+ 106:'VoidAI', 107:'Minos', 108:'TalkHead', 109:'Reserved', 110:'Rich Kids of TAO',
+ 111:'OneOneOne', 112:'Minotaur', 113:'Tao Trader', 114:'SOMA', 115:'HashiChain', 116:'TaoLend',
+ 117:'BrainPlay', 118:'HODL ETF', 119:'Satori', 120:'Affine', 121:'sundae_bar', 122:'Bitrecs',
+ 123:'MANTIS', 124:'Swarm', 125:'8 Ball', 126:'Poker44', 127:'Astrid', 128:'ByteLeap'}
+
 GLASS = open('/Users/agent/bittensor-subnets/site/cards/proposals/look-3-glass.html').read()
 CSS = re.search(r'<style>(.*?)</style>', GLASS, re.S).group(1)
 
@@ -104,7 +131,8 @@ BACK_CSS = CSS + """
         border-radius:4px;padding:1px 6px;margin-left:7px;vertical-align:1px}
 """
 
-TIER_LABEL={'chain':'CHAIN','registry':'REGISTRY','research':'VERIFIED','observed':'OBSERVED'}
+TIER_LABEL={'chain':'CHAIN','registry':'REGISTRY','research':'VERIFIED','observed':'OBSERVED',
+            'snapshot':'19 MAR SNAPSHOT'}
 
 def build_back(nu):
     s=f'{ROOT}/site/cards/card-{nu}.html'
@@ -134,6 +162,15 @@ def build_back(nu):
     parts.append('  <div class="tl">')
 
     hist=HIST.get(nu,[])
+    # Snapshot node: if the subnet bore a different name on 19 Mar 2026 and the hand-recorded
+    # history doesn't already cover it, insert a [SNAPSHOT] node just before NOW.
+    snap_name = SNAP_20260319.get(nu)
+    covered = any(snap_name and snap_name.lower() in ev['event'].lower() for ev in hist) \
+              if snap_name else False
+    if snap_name and snap_name not in ('Unknown','Pending','Reserved','for sale') \
+       and snap_name.lower() != re.sub(r'<[^>]+>','',title).strip().lower() and not covered:
+        hist = hist + [{'when':'19 Mar 2026','tier':'snapshot',
+                        'event':f'Snapshot: operating as <b>{H.escape(snap_name)}</b>'}]
     for ev in hist:
         tier=TIER_LABEL.get(ev['tier'],'NOTE')
         parts.append('    <div class="ev">')
@@ -144,11 +181,19 @@ def build_back(nu):
     # NOW node — anchor the range at the LAST history event's date when one exists,
     # so "X — NOW" states when the current incarnation began, not slot registration.
     last_when = hist[-1]['when'] if hist else (st.get('since','now'))
-    now_label = 'NOW' if not hist else f'{last_when} — NOW'
+    # The NOW label should anchor at the current incarnation's start, not the snapshot date:
+    # use the hand-recorded history's last pre-snapshot event if present, else card 'since'.
+    pre_snap = [ev['when'] for ev in hist if ev['when'] not in ('19 Mar 2026',)]
+    anchor = pre_snap[-1] if pre_snap else (st.get('since','now'))
+    now_label = 'NOW' if not hist else f'{anchor} — NOW'
     parts.append('    <div class="ev now">')
+    # bridging copy: state continuity explicitly when a snapshot caught the prior name
+    bridge = ''
+    if hist and any(ev['tier']=='snapshot' for ev in hist):
+        bridge = ' <span class="dim">(continuously operated; rebranded after the snapshot)</span>'
     parts.append(f'      <div class="when">{H.escape(now_label)}<span class="tier">CURRENT</span></div>')
     parts.append(f'      <div class="what">Live as <b>{title}</b>' +
-                 (' · same operator since registration' if not hist else '') + '</div>')
+                 (' · same operator since registration' if not hist else '') + bridge + '</div>')
     parts.append('    </div>')
     parts.append('  </div>')
     parts.append('')
