@@ -99,7 +99,8 @@ function flip(){
     flipped?'rotateY(180deg)':'rotateY(0deg)';
 }
 function hasBack(){return !!DATA.backs[cur()]}
-function show(d){idx=(idx+d+ORDER.length)%ORDER.length;flipped=false;render()}
+function show(d){idx=(idx+d+ORDER.length)%ORDER.length;render()}
+function jumpTo(i){idx=(i+ORDER.length)%ORDER.length;render()}
 function doJump(){
   const q=document.getElementById('jump').value.trim().toLowerCase();
   if(!q)return;
@@ -109,8 +110,24 @@ function doJump(){
   if(/^\d+$/.test(num)) i=ORDER.findIndex(n=>String(n)===num);
   // partial name match
   if(i<0) i=DATA.subs.findIndex(s=>ORDER.includes(s.netuid)&&s.name.toLowerCase().includes(q));
-  if(i>=0){idx=i;flipped=false;render();settleHeight();setTimeout(settleHeight,350)}
+  if(i>=0){jumpTo(i);settleHeight();setTimeout(settleHeight,350)}
 }
+let wheelLock=0;
+document.addEventListener('wheel',e=>{
+  const now=Date.now();
+  if(now-wheelLock<650) return;
+  if(Math.abs(e.deltaY)<24 && Math.abs(e.deltaX)<24) return;
+  wheelLock=now;
+  show(e.deltaY>0||e.deltaX>0?1:-1);
+},{passive:true});
+let touchX=null,touchY=null,touchedCard=false;
+document.addEventListener('touchstart',e=>{touchedCard=!!e.target.closest('.cardwrap');touchX=e.touches[0].clientX;touchY=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',e=>{
+  if(!touchedCard||touchX===null) return;
+  const dx=e.changedTouches[0].clientX-touchX, dy=e.changedTouches[0].clientY-touchY;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.4){show(dx<0?1:-1)}
+  touchedCard=false;touchX=touchY=null;
+},{passive:true});
 document.addEventListener('keydown',e=>{
   if(e.target.tagName==='INPUT')return;
   if(e.key==='ArrowRight')show(1);
@@ -121,7 +138,9 @@ render();
 </script></body></html>
 """
 
+import random
 order=[s['netuid'] for s in blob['subs']]
+random.shuffle(order)
 out=TEMPLATE.replace('__BLOB__', json.dumps(blob, ensure_ascii=False)) \
             .replace('__ORDER__', json.dumps(order))
 open('/Users/agent/bittensor-subnets/site/deck.html','w').write(out)
