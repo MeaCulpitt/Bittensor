@@ -50,8 +50,9 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
 <div class="deck">
   <button class="navbtn" onclick="show(-1)" title="previous (←)">‹</button>
   <div>
-    <input id="jump" placeholder="Jump to name or SN#…" onkeydown="if(event.key==='Enter')doJump()"
-           style="margin-bottom:12px">
+    <input id="jump" placeholder="Jump to name or SN#…"
+           onkeydown="if(event.key==='Enter'||event.keyCode===13||event.which===13){doJump();return false}"
+           onchange="doJump()" style="margin-bottom:12px">
     <div class="scene"><div class="inner" id="inner"></div></div>
     <div class="dpos" id="pos" style="margin-top:12px"></div>
   </div>
@@ -132,7 +133,11 @@ document.addEventListener('touchend',e=>{
   touchedCard=false;touchX=touchY=null;
 },{passive:true});
 document.addEventListener('keydown',e=>{
-  if(e.target.tagName==='INPUT')return;
+  if(e.target.tagName==='INPUT'){
+    if(e.key==='Enter'||e.keyCode===13){doJump();e.preventDefault()}
+    return;
+  }
+  if(e.key==='Enter'){doJump();return}   // global Enter jumps using whatever's typed
   if(e.key==='ArrowRight')show(1);
   else if(e.key==='ArrowLeft')show(-1);
 });
