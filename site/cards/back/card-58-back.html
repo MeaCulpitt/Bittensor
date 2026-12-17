@@ -46,7 +46,7 @@
   .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
            border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:4px 13px}
 
-  .tl{position:relative;margin:14px 4px 18px 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
+  .tl{position:relative;margin:14px 4px 0 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
       display:flex;flex-direction:column;gap:11px}
   .ev{position:relative}
   .ev::before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;
@@ -55,29 +55,43 @@
   .when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.05em}
   .what{font-size:11.8px;line-height:1.42;margin-top:2px;color:var(--ink)}
   .what b{font-weight:650}
-  .sec{margin-top:26px}
 </style></head><body>
 <div class="card">
   <div class="idrow">
-    <div class="logo" style="font-family:var(--mono);display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--muted)">A</div>
+    <img class="logo" src="" alt=""
+         onerror="this.outerHTML='<div class=&quot;logo&quot; style=&quot;font-family:var(--mono);display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--muted)&quot;>A</div>'">
     <h1>Attune</h1>
     <span class="chip">SN58 · REVERSE</span>
   </div>
   <p class="cat">identity &amp; history</p>
+
   <div class="tl">
-    <div class="ev ">
-      <div class="when">Nov 2024</div>
-      <div class="what">Gen-1 tenant registers ("Pending" placeholder), later branded <b>Dippy Speech</b>; parked mid-2025.</div>
+    <div class="ev">
+      <div class="when">Nov 2024<span></span></div>
+      <div class="what">Gen-1 tenant registers (placeholder "Pending" on chain), later branded
+      <b>Dippy Speech</b> under the Dippy team; parked mid-2025 as "focused on SN11".</div>
     </div>
-    <div class="ev ">
-      <div class="when">Jun 29, 2026</div>
-      <div class="what"><b>greevils</b> interim registration, gone within weeks.</div>
+
+    <div class="ev">
+      <div class="when">Jun 29, 2026<span></span></div>
+      <div class="what"><b>greevils</b> interim registration, deregistered within weeks
+      (May–Jun Handshake deregistration cycle noted in community logs).</div>
     </div>
-    <div class="ev ">
-      <div class="when">Oct 9, 2026</div>
-      <div class="what"><b>Attune</b> (Robotensor): Vector lane duels adaptive robot policies (+3 points to take the crown); Horizon pays phone-based data collectors.</div>
+
+    <div class="ev now">
+      <div class="when">Oct 9, 2026<span> · CURRENT</span></div>
+      <div class="what"><b>Attune</b> (Robotensor) launches robotics emission: <b>Vector</b> (30%) —
+      one-demonstration adaptive robot models duelled king-of-the-hill on RoboTwin 2.0 simulation,
+ challenger needs +3 points to take the crown — and <b>Horizon</b> (70%) paying contributors for
+ robot training data collected with a phone.</div>
     </div>
   </div>
 
-  <div class="meta"><b>active</b> · <b>Jun 2026</b> · <b>Robotensor</b> · <b>0.99%</b> of emissions · <b>$1.7M</b> mcap</div>
+
+  <div class="sec" style="margin-top:26px">
+    <h2>Quote</h2>
+    <p class="lead" style="font-style:italic">&ldquo;First, solve the problem. Then, write the code.&rdquo;</p>
+    <p class="note">— John Johnson</p>
+  </div>
+  <div class="meta"><b>active</b> · <b>Jun 2026</b> · <b>Robotensor</b> · <b>$1.7M</b>&nbsp;mcap</div>
 </div></body></html>
