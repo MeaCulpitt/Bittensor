@@ -108,8 +108,11 @@ function doJump(){
   // exact SN number ("14", "sn14")
   const num=q.replace(/^sn/,'');
   if(/^\d+$/.test(num)) i=ORDER.findIndex(n=>String(n)===num);
-  // partial name match
-  if(i<0) i=DATA.subs.findIndex(s=>ORDER.includes(s.netuid)&&s.name.toLowerCase().includes(q));
+  // partial name match — map to the card's position in the (shuffled) display order
+  if(i<0){
+    const sub=DATA.subs.find(s=>ORDER.includes(s.netuid)&&s.name.toLowerCase().includes(q));
+    if(sub) i=ORDER.indexOf(sub.netuid);
+  }
   if(i>=0){jumpTo(i);settleHeight();setTimeout(settleHeight,350)}
 }
 let wheelLock=0;
