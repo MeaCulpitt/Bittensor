@@ -25,12 +25,12 @@
   h1{font-size:27px;font-weight:750;margin:0;letter-spacing:-.02em}
   .chip{margin-left:auto;font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--mint);
         background:rgba(126,240,201,.12);border:1px solid rgba(126,240,201,.4);border-radius:999px;padding:5px 12px}
-  .cat{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px}
+  .cat{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:10px}
   .cat b{color:var(--violet);font-weight:600}
   .sec{margin-top:16px;background:var(--glass);border:1px solid var(--glass-line);
        border-radius:16px;padding:13px 16px}
   .sec h2{font-family:var(--mono);font-size:9.5px;font-weight:600;text-transform:uppercase;
-          letter-spacing:.14em;color:var(--mint);margin:0 0 7px;display:flex;align-items:center;gap:4px}
+          letter-spacing:.14em;color:var(--mint);margin:0 0 7px;display:flex;align-items:center;gap:6px}
   .sec h2::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--violet)}
   p.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
   ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
@@ -46,67 +46,38 @@
   .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
            border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:4px 13px}
 
-  .tl{position:relative;margin:14px 4px 0 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
-      display:flex;flex-direction:column;gap:12px}
+  .tl{position:relative;margin:14px 4px 18px 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);
+      display:flex;flex-direction:column;gap:11px}
   .ev{position:relative}
   .ev::before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;
               background:#131b30;border:2px solid var(--violet)}
   .ev.now::before{background:var(--mint);border-color:var(--mint)}
   .when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.05em}
-  .what{font-size:12px;line-height:1.45;margin-top:2px;color:var(--ink)}
+  .what{font-size:11.8px;line-height:1.42;margin-top:2px;color:var(--ink)}
   .what b{font-weight:650}
-  .tier{font-family:var(--mono);font-size:8.5px;color:var(--muted);border:1px solid var(--glass-line);
-        border-radius:4px;padding:1px 6px;margin-left:7px;vertical-align:1px}
+  .sec{margin-top:26px}
 </style></head><body>
 <div class="card">
   <div class="idrow">
-    <img class="logo" src="https://www.qbittensorlabs.com/enigma" alt=""
-         onerror="this.outerHTML='<div class=&quot;logo&quot; style=&quot;font-family:var(--mono);display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--muted)&quot;>E</div>'">
+    <img class="logo" src="https://www.qbittensorlabs.com/63.png" alt="">
     <h1>Enigma</h1>
     <span class="chip">SN63 · REVERSE</span>
   </div>
-  <p class="cat">identity &amp; ownership history · verified Dec 2026</p>
-
+  <p class="cat">identity &amp; history</p>
   <div class="tl">
-    <div class="ev">
-      <div class="when">Feb 8, 2025<span class="tier">CHAIN · blk 4885578</span></div>
-      <div class="what">Slot registered. First observed identity: <b>Alpha Trader Exchange (ATX)</b> —
-      a proposed decentralized exchange for trading Bittensor subnet alphas.</div>
+    <div class="ev ">
+      <div class="when">2024–25</div>
+      <div class="what"><b>Taonado</b>: privacy-preserving deposit pooling across subnets.</div>
     </div>
-
-    <div class="ev">
-      <div class="when">Mid 2025<span class="tier">WAYBACK</span></div>
-      <div class="what">Pivots to <b>Quantum Innovate</b> — the first quantum-computing subnet on
-      Bittensor: miners simulate quantum circuits on classical hardware, feeding real QPU access
-      in SN48.</div>
+    <div class="ev ">
+      <div class="when">2026</div>
+      <div class="what">Interim <b>No name on record</b> crawls while between operators.</div>
     </div>
-
-    <div class="ev">
-      <div class="when">Early 2026<span class="tier">REGISTRY</span></div>
-      <div class="what"><b>qBitTensor Labs</b> takes over and relaunches as <b>Enigma</b> — a
-      prize-bounty platform: funded challenges to break cryptographic targets, from RSA key
-      factoring to classically solving quantum-proof circuits.</div>
-    </div>
-
-    <div class="ev">
-      <div class="when">Jul 2026<span class="tier">RESEARCH</span></div>
-      <div class="what">One-year Enigma anniversary: raised RSA milestones up to a <b>500-bit</b>
-      prize target; winning solvers archived open-source
-      (qbittensor-labs/breaking-rsa-solutions).</div>
-    </div>
-
-    <div class="ev now">
-      <div class="when">NOW<span class="tier">CURRENT</span></div>
-      <div class="what">Live as <b>Enigma</b> — three eras in one slot:
-      α-trading exchange → quantum simulation → security-research bounties.</div>
+    <div class="ev ">
+      <div class="when">Oct 19, 2026</div>
+      <div class="what"><b>Elo</b>: browser built for AI agents — agent does the clicking; per-page checks score it.</div>
     </div>
   </div>
 
-
-  <div class="sec" style="margin-top:4px">
-    <h2>Quote</h2>
-    <p class="lead" style="font-style:italic">&ldquo;The beginning of wisdom is to call things by their proper name.&rdquo;</p>
-    <p class="note">— Confucius</p>
-  </div>
-  <div class="meta"><b>active</b> · <b>Feb 2025</b> · <b>qBitTensor Labs</b> · <b>$2.8M</b> mcap</div>
+  <div class="meta"><b>active</b> · <b>Feb 2025</b> · <b>qBitTensor Labs</b> · <b>0.06%</b> of emissions · <b>$2.9M</b> mcap</div>
 </div></body></html>
