@@ -44,7 +44,7 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
       text-align:center}
 #jump::placeholder{color:var(--muted);opacity:.7}
 #jump:focus{border-color:var(--mint)}
-@media(max-height:800px){.face .card{height:auto;min-height:600px}}
+@media(max-height:800px){.face .card{height:auto;min-height:740px}}
 </style></head><body>
 
 <div class="deck">
