@@ -39,9 +39,13 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
          background:rgba(126,240,201,.08);border:1px solid rgba(126,240,201,.3);
          border-radius:999px;padding:5px 14px;cursor:pointer}
 .searchrow{margin-top:4px;display:flex;justify-content:center}
-#jump{width:min(460px,94vw);background:var(--glass);border:1px solid var(--line);color:var(--ink);
+#jump{width:min(300px,58vw);background:var(--glass);border:1px solid var(--line);color:var(--ink);
       border-radius:10px;padding:7px 12px;font-size:12.5px;outline:none;font-family:var(--mono);
       text-align:center}
+.ordbtn{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--muted);
+        background:none;border:1px solid var(--line);border-radius:999px;padding:6px 11px;
+        cursor:pointer;margin-bottom:12px}
+.ordbtn.on{color:var(--mint);border-color:rgba(126,240,201,.45);background:rgba(126,240,201,.08)}
 #jump::placeholder{color:var(--muted);opacity:.7}
 #jump:focus{border-color:var(--mint)}
 @media(max-height:800px){.face .card{height:auto;min-height:740px}}
@@ -50,9 +54,12 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
 <div class="deck">
   <button class="navbtn" onclick="show(-1)" title="previous (←)">‹</button>
   <div>
-    <input id="jump" placeholder="Jump to name or SN#…"
-           onkeydown="if(event.key==='Enter'||event.keyCode===13||event.which===13){doJump();return false}"
-           onchange="doJump()" style="margin-bottom:12px">
+    <div style="margin-bottom:12px;display:flex;gap:8px;align-items:center">
+      <input id="jump" placeholder="Jump to name or SN#…"
+             onkeydown="if(event.key==='Enter'||event.keyCode===13||event.which===13){doJump();return false}"
+             onchange="doJump()" style="flex:1">
+      <button class="ordbtn on" id="ord-rm" onclick="setOrder('rm')" title="random order">RM</button><button class="ordbtn" id="ord-sn" onclick="setOrder('sn')" title="subnet number">SN</button><button class="ordbtn" id="ord-mc" onclick="setOrder('mc')" title="market cap">MC</button>
+    </div>
     <div class="scene"><div class="inner" id="inner"></div></div>
     <div class="dpos" id="pos" style="margin-top:12px"></div>
   </div>
@@ -61,9 +68,27 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
 
 <script>
 const DATA=__BLOB__;
-const ORDER=__ORDER__;
+let ORDER=__ORDER__;
 let idx=0, flipped=false;
 
+let mode='rm';
+const ORDER0=[...ORDER];   // mcap-ordered master
+function buildOrder(m){
+  const ids=[...ORDER0];
+  if(m==='sn') return ids.sort((a,b)=>a-b);
+  for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
+  return ids;  // rm default
+}
+ORDER=buildOrder('rm');   // boot: random order
+
+function setOrder(m){
+  if(m===mode) return;
+  const keep=ORDER[idx];
+  mode=m; ORDER=buildOrder(m);
+  idx=Math.max(0,ORDER.indexOf(keep));
+  ['rm','sn','mc'].forEach(x=>document.getElementById('ord-'+x).classList.toggle('on',x===m));
+  render(); settleHeight(); setTimeout(settleHeight,350);
+}
 function cur(){return ORDER[idx]}
 function render(){
   const nu=cur();
@@ -146,9 +171,7 @@ render();
 </script></body></html>
 """
 
-import random
-order=[s['netuid'] for s in blob['subs']]
-random.shuffle(order)
+order=[s['netuid'] for s in blob['subs']]   # mcap-ordered master; JS shuffles for 'rm' mode
 out=TEMPLATE.replace('__BLOB__', json.dumps(blob, ensure_ascii=False)) \
             .replace('__ORDER__', json.dumps(order))
 open('/Users/agent/bittensor-subnets/site/deck.html','w').write(out)
