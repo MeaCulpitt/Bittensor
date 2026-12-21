@@ -49,10 +49,24 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
 #jump::placeholder{color:var(--muted);opacity:.7}
 #jump:focus{border-color:var(--mint)}
 @media(max-height:800px){.face .card{height:auto;min-height:740px}}
+.mobile-nav{display:none}
+.navrow{display:flex;gap:26vw;justify-content:center;align-items:center;margin-top:10px}
+@media(max-width:560px){
+  .desktop-nav{display:none}
+  .mobile-nav{display:inline-block;font-size:36px;padding:14px 30px;color:var(--ink);
+              background:var(--glass);border:1px solid var(--line);border-radius:14px}
+  .navrow{gap:16vw;margin-top:14px}
+  body{padding:10px 6px}
+  .face .card{height:auto;min-height:640px;padding:22px 18px 16px}
+  .face .card h1{font-size:22px}
+  .face .card .chip{font-size:17px;padding:5px 10px}
+  .face .card .what{font-size:11px}
+  .face .card .lead{font-size:12px}
+}
 </style></head><body>
 
 <div class="deck">
-  <button class="navbtn" onclick="show(-1)" title="previous (←)">‹</button>
+  <button class="navbtn desktop-nav" onclick="show(-1)" title="previous (←)">‹</button>
   <div>
     <div style="margin-bottom:12px;display:flex;gap:8px;align-items:center">
       <input id="jump" placeholder="Jump to name or SN#…"
@@ -61,9 +75,13 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
       <button class="ordbtn on" id="ord-rm" onclick="setOrder('rm')" title="random order">RM</button><button class="ordbtn" id="ord-sn" onclick="setOrder('sn')" title="subnet number">SN</button><button class="ordbtn" id="ord-mc" onclick="setOrder('mc')" title="market cap">MC</button>
     </div>
     <div class="scene"><div class="inner" id="inner"></div></div>
-    <div class="dpos" id="pos" style="margin-top:12px"></div>
+    <div class="navrow">
+      <button class="navbtn mobile-nav" onclick="show(-1)" aria-label="previous">‹</button>
+      <div class="dpos" id="pos" style="margin:0"></div>
+      <button class="navbtn mobile-nav" onclick="show(1)" aria-label="next">›</button>
+    </div>
   </div>
-  <button class="navbtn" onclick="show(1)" title="next (→)">›</button>
+  <button class="navbtn desktop-nav" onclick="show(1)" title="next (→)">›</button>
 </div>
 
 <script>
