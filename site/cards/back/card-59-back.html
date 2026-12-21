@@ -32,20 +32,23 @@
   .sec h2{font-family:var(--mono);font-size:9.5px;font-weight:600;text-transform:uppercase;
           letter-spacing:.14em;color:var(--mint);margin:0 0 7px;display:flex;align-items:center;gap:6px}
   .sec h2::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--violet)}
-  p.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}
+  p.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink);font-style:italic;}
   ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
   li{font-size:12.5px;line-height:1.5;padding-left:16px;position:relative;color:var(--ink)}
   li::before{content:"›";position:absolute;left:2px;top:-1px;color:var(--violet);font-weight:700}
   li b{font-weight:650}
   .dim{color:var(--muted)}
   .note{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:7px}
-  .meta{margin-top:auto;padding-top:10px;text-align:center;font-family:var(--mono);font-size:10.5px;
+  .meta{margin-top:auto;padding-top:10px;text-align:center;font-family:var(--mono);font-size:10px;
         color:var(--muted);line-height:1.7}
   .meta b{color:var(--ink)}
   .links{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 14px;margin-top:4px;font-size:12px}
   .links a{color:var(--mint);text-decoration:none;background:rgba(126,240,201,.08);
            border:1px solid rgba(126,240,201,.25);border-radius:999px;padding:3px 11px}
-.tl{position:relative;margin:14px 4px 18px 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:11px}.ev{position:relative}.ev::before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#131b30;border:2px solid var(--violet)}.ev.now::before{background:var(--mint);border-color:var(--mint)}.when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.05em}.what{font-size:11.8px;line-height:1.42;margin-top:2px;color:var(--ink)}.what b{font-weight:650}.sec{margin-top:16px;background:var(--glass);border:1px solid var(--glass-line);border-radius:16px;padding:13px 16px}.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink)}.note{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:7px}</style></head><body>
+.tl{position:relative;margin:14px 4px 18px 8px;padding-left:23px;border-left:2px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:11px}.ev{position:relative}.ev::before{content:"";position:absolute;left:-30px;top:5px;width:10px;height:10px;border-radius:50%;background:#131b30;border:2px solid var(--violet)}.ev.now::before{background:var(--mint);border-color:var(--mint)}.when{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.05em}.what{font-size:11.8px;line-height:1.42;margin-top:2px;color:var(--ink)}.what b{font-weight:650}.sec{margin-top:16px;background:var(--glass);border:1px solid var(--glass-line);border-radius:16px;padding:13px 16px}.lead{margin:0;font-size:13px;line-height:1.55;color:var(--ink);font-style:italic;}.note{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:7px}
+.quotePin{margin-top:auto !important}
+.meta{margin-top:16px;white-space:normal}
+</style></head><body>
 <div class="card">
   <div class="idrow">
     <h1>Unknown</h1>
@@ -76,7 +79,7 @@
     </div>
   </div>
 
-<div class="sec" style="margin-top:16px;background:var(--glass);border:1px solid var(--glass-line);border-radius:16px;padding:13px 16px">
+<div class="sec quotePin" style="margin-top:16px;background:var(--glass);border:1px solid var(--glass-line);border-radius:16px;padding:13px 16px">
     <h2>Quote</h2>
     <p class="lead">&ldquo;Every journey starts with a single block.&rdquo;</p>
     <p class="note">— chain proverb</p>
