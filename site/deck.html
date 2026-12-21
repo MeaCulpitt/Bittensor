@@ -44,11 +44,21 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
 .mobile-nav{display:none}
 .navrow{display:flex;gap:26vw;justify-content:center;align-items:center;margin-top:10px}
 @media(max-width:560px){
+  .deck{display:block}
   .desktop-nav{display:none}
-  .mobile-nav{display:inline-block;font-size:36px;padding:14px 30px;color:var(--ink);
-              background:var(--glass);border:1px solid var(--line);border-radius:14px}
-  .navrow{gap:16vw;margin-top:14px}
   body{padding:10px 6px}
+  .scene{margin:0 auto}
+  .cardwrap{margin:0 auto;justify-content:center}
+  .inner{width:100%}
+  /* arrows overlay card edges, vertically centered */
+  .navrow{position:absolute;left:-6px;right:-6px;top:50%;transform:translateY(-50%);
+          display:flex;justify-content:space-between;pointer-events:none;z-index:7}
+  .navrow .mobile-nav{pointer-events:auto;display:inline-block;width:46px;height:46px;
+                      font-size:30px;line-height:46px;padding:0;text-align:center;
+                      color:var(--ink);background:rgba(13,18,32,.72);border:1px solid var(--line);
+                      border-radius:50%;backdrop-filter:blur(6px)}
+  .navrow .dpos{display:none}
+  .face{position:relative}
   .face .card{height:auto;min-height:640px;padding:22px 18px 16px}
   .face .card h1{font-size:22px}
   .face .card .chip{font-size:17px;padding:5px 10px}
@@ -66,11 +76,13 @@ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:c
              onchange="doJump()" style="flex:1">
       <button class="ordbtn on" id="ord-rm" onclick="setOrder('rm')" title="random order">RM</button><button class="ordbtn" id="ord-sn" onclick="setOrder('sn')" title="subnet number">SN</button><button class="ordbtn" id="ord-mc" onclick="setOrder('mc')" title="market cap">MC</button>
     </div>
-    <div class="scene"><div class="inner" id="inner"></div></div>
-    <div class="navrow">
-      <button class="navbtn mobile-nav" onclick="show(-1)" aria-label="previous">‹</button>
-      <div class="dpos" id="pos" style="margin:0"></div>
-      <button class="navbtn mobile-nav" onclick="show(1)" aria-label="next">›</button>
+    <div class="scene" style="position:relative">
+      <div class="inner" id="inner"></div>
+      <div class="navrow">
+        <button class="navbtn mobile-nav" onclick="show(-1)" aria-label="previous">‹</button>
+        <div class="dpos" id="pos" style="margin:0"></div>
+        <button class="navbtn mobile-nav" onclick="show(1)" aria-label="next">›</button>
+      </div>
     </div>
   </div>
   <button class="navbtn desktop-nav" onclick="show(1)" title="next (→)">›</button>
