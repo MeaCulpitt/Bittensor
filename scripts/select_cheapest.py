@@ -31,6 +31,8 @@ import argparse
 import json
 import re
 import sys
+from datetime import datetime, timezone
+from pathlib import Path
 
 import llm_price_by_level as lpl
 
@@ -41,6 +43,10 @@ SN_NAME = {64: "Chutes (SN64)", 53: "engy (SN53)", 132: "Kitani (SN132)",
 # User's funded subnets (prepaid balance / API key) — 2026-12-23: Chutes only.
 # Update here as funding changes, or override per call with --funded.
 DEFAULT_FUNDED = {PROVIDERS["chutes"]}
+
+# Local snapshot of last selection per prompt class, used for change warnings.
+HISTORY = Path(__file__).resolve().parent / ".selection_history.json"
+DRIFT_PCT = 5.0  # warn if the winner's price moved >= this % since the last run
 
 OUT_FN = {"image": "image-gen", "video": "video-gen", "audio": "tts", "music": "music"}
 
@@ -107,6 +113,8 @@ def main():
                     help="funded subnets: chutes,engy,kitani,terza,saygm (or SN64,..., or all); "
                          "default: " + ",".join(k for k, v in sorted(PROVIDERS.items(), key=lambda kv: kv[1])
                                                 if v in DEFAULT_FUNDED))
+    ap.add_argument("--margin", type=float, default=5.0, metavar="PCT",
+                    help="warn if the runner-up is within PCT% of the winner (default 5)")
     ap.add_argument("--json", dest="json_path", metavar="PATH", help="write selection + runners to PATH")
     args = ap.parse_args()
 
@@ -150,6 +158,59 @@ def main():
     runners = sorted(pool_funded if pool_funded else pool, key=key)[1:4]
 
     funded_str = ", ".join(sorted(SN_NAME[s] for s in funded)) if funded else "all subnets (--funded all)"
+
+    # Change warnings: close margin to the runner-up + drift / selection change
+    # vs the local snapshot of the last run for this prompt class.
+    now = datetime.now(timezone.utc)
+    hkey = "|".join([",".join(sorted(str(s) for s in funded)) if funded else "all",
+                     out_fn or fn, args.level or "any"])
+    try:
+        history = json.loads(HISTORY.read_text()) if HISTORY.exists() else {}
+    except (json.JSONDecodeError, OSError):
+        history = {}
+    prev = history.get(hkey)
+    warnings = []
+    if prev and prev.get("model"):
+        try:
+            age_min = (now - datetime.fromisoformat(prev["ts"])).total_seconds() / 60
+            ago = (f" since {int(age_min)} min ago" if age_min < 90
+                   else f" since {int(age_min // 60)}h ago")
+        except (ValueError, TypeError, KeyError):
+            ago = ""
+        if pick:
+            if prev["model"] != pick["model"]:
+                warnings.append(f"selection changed{ago}: {prev['model']} (${prev.get('in_price'):.3f})"
+                                f" -> {pick['model']} (${pick['in_price']:.3f})")
+            elif prev.get("in_price"):
+                drift = (pick["in_price"] - prev["in_price"]) / prev["in_price"] * 100
+                if abs(drift) >= DRIFT_PCT:
+                    warnings.append(f"price moved{ago}: {pick['model']} ${prev['in_price']:.3f}"
+                                    f" -> ${pick['in_price']:.3f} ({drift:+.1f}%)")
+    if pick and runners and pick["in_price"]:
+        gap = (runners[0]["in_price"] - pick["in_price"]) / pick["in_price"] * 100
+        if gap < args.margin:
+            warnings.append(f"close margin: {runners[0]['model']} is only {gap:.1f}% behind"
+                            f" (warn threshold {args.margin:g}%) - selection can flip on the next run")
+    if pick:
+        history[hkey] = {"model": pick["model"], "in_price": pick["in_price"],
+                         "out_price": pick.get("out_price"),
+                         "ts": now.isoformat(timespec="seconds")}
+    elif fallback:
+        history[hkey] = {"model": None, "fallback": fallback["model"],
+                         "in_price": fallback["in_price"],
+                         "ts": now.isoformat(timespec="seconds")}
+    for k in list(history):  # drop entries older than a week
+        if k == hkey:
+            continue
+        try:
+            if (now - datetime.fromisoformat(history[k]["ts"])).total_seconds() > 7 * 86400:
+                del history[k]
+        except (ValueError, TypeError, KeyError):
+            del history[k]
+    try:
+        HISTORY.write_text(json.dumps(history, indent=1))
+    except OSError:
+        pass
     ip, op, suf = fmt_price(pick) if pick else fmt_price(fallback)
 
     lines = []
@@ -173,6 +234,7 @@ def main():
     else:
         lines.append(f"NO MODEL at all for {out_fn or fn} in any live catalog")
 
+    lines += [f"[warn] {w}" for w in warnings]
     print("\n".join(lines))
 
     if args.json_path:
@@ -181,6 +243,7 @@ def main():
                 "prompt": prompt,
                 "serves": out_fn or fn,
                 "level": args.level,
+                "warnings": warnings,
                 "funded": sorted(funded) if funded else None,
                 "selected": {k: pick[k] for k in ("model", "subnet", "sn", "function", "level",
                                                    "in_price", "out_price", "cache_price",
