@@ -22,9 +22,9 @@ Funds:
   comparison and the exit code is 3.
 
 Usage:
-  python3 scripts/select_cheapest.py "Summarize this paper" --funded chutes,kitani
-  python3 scripts/select_cheapest.py "What's in this photo?" --image-in --json sel.json
-  python3 scripts/select_cheapest.py --prompt-file p.txt --out image
+  python3 scripts/thrift.py "Summarize this paper" --funded chutes,kitani
+  python3 scripts/thrift.py "What's in this photo?" --image-in --json sel.json
+  python3 scripts/thrift.py --prompt-file p.txt --out image
 Exit 0 with a selection; 2 if every source fails; 3 if nothing funded matches.
 """
 import argparse
@@ -45,7 +45,7 @@ SN_NAME = {64: "Chutes (SN64)", 53: "engy (SN53)", 132: "Kitani (SN132)",
 DEFAULT_FUNDED = {PROVIDERS["chutes"]}
 
 # Local snapshot of last selection per prompt class, used for change warnings.
-HISTORY = Path(__file__).resolve().parent / ".selection_history.json"
+HISTORY = Path(__file__).resolve().parent / ".thrift_history.json"
 DRIFT_PCT = 5.0  # warn if the winner's price moved >= this % since the last run
 
 OUT_FN = {"image": "image-gen", "video": "video-gen", "audio": "tts", "music": "music"}
