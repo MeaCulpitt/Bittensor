@@ -1,0 +1,1009 @@
+{
+ "_meta": {
+  "source": "taostats MCP getSubnets",
+  "as_of": "2026-12-23T23:42:59Z",
+  "block": 9788739,
+  "rows": 143
+ },
+ "0": {
+  "name": "Root",
+  "github_repo": null,
+  "emission_share_percent": 0,
+  "market_cap_usd": 1159151649,
+  "price_usd": 167.9228
+ },
+ "1": {
+  "name": "Apex",
+  "github_repo": "https://github.com/macrocosm-os/apex",
+  "emission_share_percent": 0.233,
+  "market_cap_usd": 4607723,
+  "price_usd": 0.8291
+ },
+ "2": {
+  "name": "DaniLabs",
+  "github_repo": "https://github.com/DaniLabsAI/subnet",
+  "emission_share_percent": 0.039,
+  "market_cap_usd": 2694449,
+  "price_usd": 0.4913
+ },
+ "3": {
+  "name": "Teutonic",
+  "github_repo": "https://github.com/unarbos/teutonic",
+  "emission_share_percent": 2.536,
+  "market_cap_usd": 20920609,
+  "price_usd": 3.3609
+ },
+ "4": {
+  "name": "Targon",
+  "github_repo": "https://github.com/manifold-inc/targon",
+  "emission_share_percent": 6.038,
+  "market_cap_usd": 47776746,
+  "price_usd": 7.6101
+ },
+ "5": {
+  "name": "Hone",
+  "github_repo": "https://github.com/hone-subnet-org/hone-subnet",
+  "emission_share_percent": 1.313,
+  "market_cap_usd": 9721038,
+  "price_usd": 1.9355
+ },
+ "6": {
+  "name": "Numinous",
+  "github_repo": "https://github.com/numinouslabs/numinous",
+  "emission_share_percent": 0.009,
+  "market_cap_usd": 2052124,
+  "price_usd": 0.3268
+ },
+ "7": {
+  "name": "Tensorader",
+  "github_repo": "https://github.com/Tensorader/subnet",
+  "emission_share_percent": 0.01,
+  "market_cap_usd": 102017,
+  "price_usd": 0.3977
+ },
+ "8": {
+  "name": "Vanta",
+  "github_repo": "https://github.com/taoshidev/vanta-network",
+  "emission_share_percent": 4.908,
+  "market_cap_usd": 37687528,
+  "price_usd": 6.3684
+ },
+ "9": {
+  "name": "iota",
+  "github_repo": "https://github.com/macrocosm-os/iota",
+  "emission_share_percent": 3.089,
+  "market_cap_usd": 22980534,
+  "price_usd": 4.0552
+ },
+ "10": {
+  "name": "Pareton",
+  "github_repo": "https://github.com/Pareton-ai/pareton",
+  "emission_share_percent": 0.048,
+  "market_cap_usd": 2773207,
+  "price_usd": 0.4962
+ },
+ "11": {
+  "name": "TrajectoryRL",
+  "github_repo": "https://github.com/trajectoryRL/trajectoryRL",
+  "emission_share_percent": 0.823,
+  "market_cap_usd": 8788250,
+  "price_usd": 1.611
+ },
+ "12": {
+  "name": "Horde",
+  "github_repo": "https://github.com/backend-developers-ltd/ComputeHorde/",
+  "emission_share_percent": 0.012,
+  "market_cap_usd": 1718578,
+  "price_usd": 0.3429
+ },
+ "13": {
+  "name": "Data Universe",
+  "github_repo": "https://github.com/macrocosm-os/data-universe",
+  "emission_share_percent": 0.119,
+  "market_cap_usd": 3944187,
+  "price_usd": 0.673
+ },
+ "14": {
+  "name": "Cacheon",
+  "github_repo": "https://github.com/latent-to/cacheon",
+  "emission_share_percent": 0.157,
+  "market_cap_usd": 3938309,
+  "price_usd": 0.7257
+ },
+ "15": {
+  "name": "ORO",
+  "github_repo": "https://github.com/ORO-AI/oro",
+  "emission_share_percent": 1.346,
+  "market_cap_usd": 5167230,
+  "price_usd": 2.0172
+ },
+ "16": {
+  "name": "Unknown",
+  "github_repo": null,
+  "emission_share_percent": 0,
+  "market_cap_usd": 40360,
+  "price_usd": 0.0969
+ },
+ "17": {
+  "name": "404—GEN",
+  "github_repo": "https://github.com/404-Repo/404-gen-subnet",
+  "emission_share_percent": 0.33,
+  "market_cap_usd": 6080937,
+  "price_usd": 0.9442
+ },
+ "18": {
+  "name": "Zeus",
+  "github_repo": "https://github.com/Orpheus-AI/Zeus",
+  "emission_share_percent": 0.024,
+  "market_cap_usd": 2612265,
+  "price_usd": 0.4268
+ },
+ "19": {
+  "name": "blockmachine",
+  "github_repo": "https://github.com/taostat/blockmachine/",
+  "emission_share_percent": 0.571,
+  "market_cap_usd": 6793305,
+  "price_usd": 1.1816
+ },
+ "20": {
+  "name": "Witness",
+  "github_repo": "https://github.com/witnessvision/witness_subnet/",
+  "emission_share_percent": 0.003,
+  "market_cap_usd": 1282996,
+  "price_usd": 0.2474
+ },
+ "21": {
+  "name": "AdTAO",
+  "github_repo": "https://github.com/ippcteam/SN21-adtao",
+  "emission_share_percent": 0.01,
+  "market_cap_usd": 2024156,
+  "price_usd": 0.3434
+ },
+ "22": {
+  "name": "Desearch",
+  "github_repo": "https://github.com/datura-ai/desearch",
+  "emission_share_percent": 0.029,
+  "market_cap_usd": 2536313,
+  "price_usd": 0.4721
+ },
+ "23": {
+  "name": "Trishool",
+  "github_repo": "https://github.com/TrishoolAI/trishool-phase2",
+  "emission_share_percent": 0.056,
+  "market_cap_usd": 2974681,
+  "price_usd": 0.5577
+ },
+ "24": {
+  "name": "ms.computer",
+  "github_repo": "https://github.com/misscomputer/mscomputer-miner",
+  "emission_share_percent": 1.015,
+  "market_cap_usd": 9170584,
+  "price_usd": 1.5774
+ },
+ "25": {
+  "name": "UR",
+  "github_repo": "https://github.com/urfoundation/sn",
+  "emission_share_percent": 0.033,
+  "market_cap_usd": 2714618,
+  "price_usd": 0.4773
+ },
+ "26": {
+  "name": "Pocket",
+  "github_repo": "https://github.com/pocketerlily/pocket-tao",
+  "emission_share_percent": 1.315,
+  "market_cap_usd": 797068,
+  "price_usd": 1.9744
+ },
+ "27": {
+  "name": "Komms",
+  "github_repo": "https://github.com/Komms-protocol/komms-docs",
+  "emission_share_percent": 0.005,
+  "market_cap_usd": 1471854,
+  "price_usd": 0.2855
+ },
+ "28": {
+  "name": "SayGM",
+  "github_repo": "https://github.com/taostat/gm-miner",
+  "emission_share_percent": 2.16,
+  "market_cap_usd": 15443415,
+  "price_usd": 2.8749
+ },
+ "29": {
+  "name": "hoτfloaτ",
+  "github_repo": "https://github.com/coldint/hotfloat",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 1680437,
+  "price_usd": 0.2763
+ },
+ "30": {
+  "name": "Endure Network",
+  "github_repo": "https://github.com/Endure-Network/endure-subnet",
+  "emission_share_percent": 0.037,
+  "market_cap_usd": 2663386,
+  "price_usd": 0.4802
+ },
+ "31": {
+  "name": "rec4ll",
+  "github_repo": "https://github.com/rec4ll-main",
+  "emission_share_percent": 0.07,
+  "market_cap_usd": 1167276,
+  "price_usd": 0.5838
+ },
+ "32": {
+  "name": "ItsAI",
+  "github_repo": "https://github.com/It-s-AI/llm-detection",
+  "emission_share_percent": 0.013,
+  "market_cap_usd": 2434010,
+  "price_usd": 0.3663
+ },
+ "33": {
+  "name": "SN33",
+  "github_repo": null,
+  "emission_share_percent": 0.039,
+  "market_cap_usd": 2662643,
+  "price_usd": 0.4955
+ },
+ "34": {
+  "name": "Yugos",
+  "github_repo": "https://github.com/BitMind-AI/yugos",
+  "emission_share_percent": 1.125,
+  "market_cap_usd": 10450718,
+  "price_usd": 1.7185
+ },
+ "35": {
+  "name": "TTedu",
+  "github_repo": "https://github.com/telureo/ttedu-subnet",
+  "emission_share_percent": 0,
+  "market_cap_usd": 1044281,
+  "price_usd": 3.2308
+ },
+ "36": {
+  "name": "Weir",
+  "github_repo": "https://github.com/weircompute/weir-subnet",
+  "emission_share_percent": 0.621,
+  "market_cap_usd": 706301,
+  "price_usd": 1.2516
+ },
+ "37": {
+  "name": "Aurelius",
+  "github_repo": "https://github.com/Aurelius-Protocol/Aurelius-Protocol",
+  "emission_share_percent": 0.017,
+  "market_cap_usd": 2025334,
+  "price_usd": 0.3897
+ },
+ "38": {
+  "name": "ChronoLLM",
+  "github_repo": "https://github.com/chronollm/sn38",
+  "emission_share_percent": 0.069,
+  "market_cap_usd": 1502930,
+  "price_usd": 0.5715
+ },
+ "39": {
+  "name": "Kokoah",
+  "github_repo": "https://github.com/kokoahdotcom/kokoah-subnet",
+  "emission_share_percent": 0.944,
+  "market_cap_usd": 7674861,
+  "price_usd": 1.5326
+ },
+ "40": {
+  "name": "Ralph",
+  "github_repo": "https://github.com/RalphLabsAI/ralph",
+  "emission_share_percent": 0.001,
+  "market_cap_usd": 301008,
+  "price_usd": 0.1931
+ },
+ "41": {
+  "name": "Almanac",
+  "github_repo": "https://github.com/corvxai/almanac",
+  "emission_share_percent": 0.585,
+  "market_cap_usd": 6733532,
+  "price_usd": 1.2542
+ },
+ "42": {
+  "name": "CADmind",
+  "github_repo": "https://github.com/cadmindai/cadmind-einstein",
+  "emission_share_percent": 0.012,
+  "market_cap_usd": 2011585,
+  "price_usd": 0.3539
+ },
+ "43": {
+  "name": "Graphite",
+  "github_repo": "https://github.com/GraphiteAI/Graphite-Subnet",
+  "emission_share_percent": 0.016,
+  "market_cap_usd": 2260587,
+  "price_usd": 0.4081
+ },
+ "44": {
+  "name": "Autonomy",
+  "github_repo": "https://github.com/score-technologies/turbovision",
+  "emission_share_percent": 3.083,
+  "market_cap_usd": 25152514,
+  "price_usd": 4.0282
+ },
+ "45": {
+  "name": "AlphaRidge.ai",
+  "github_repo": "https://github.com/Team-Rizzo/alpharidge-ai",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 1356721,
+  "price_usd": 0.2624
+ },
+ "46": {
+  "name": "Instant",
+  "github_repo": "https://github.com/Subnet46/sn46-validator",
+  "emission_share_percent": 0.008,
+  "market_cap_usd": 1716887,
+  "price_usd": 0.3233
+ },
+ "47": {
+  "name": "Optia",
+  "github_repo": null,
+  "emission_share_percent": 0.015,
+  "market_cap_usd": 96608,
+  "price_usd": 0.4228
+ },
+ "48": {
+  "name": "Quantum Compute",
+  "github_repo": "https://github.com/qbittensor-labs/quantum-compute",
+  "emission_share_percent": 0.647,
+  "market_cap_usd": 7418140,
+  "price_usd": 1.2514
+ },
+ "49": {
+  "name": "Nepher Robotics",
+  "github_repo": "https://github.com/nepher-ai/nepher-subnet",
+  "emission_share_percent": 0.001,
+  "market_cap_usd": 545388,
+  "price_usd": 0.1915
+ },
+ "50": {
+  "name": "Synth",
+  "github_repo": "https://github.com/mode-network/synth-subnet",
+  "emission_share_percent": 0.125,
+  "market_cap_usd": 4074594,
+  "price_usd": 0.6862
+ },
+ "51": {
+  "name": "lium.io",
+  "github_repo": "https://github.com/Datura-ai/lium-io",
+  "emission_share_percent": 12.736,
+  "market_cap_usd": 92910487,
+  "price_usd": 17.4432
+ },
+ "52": {
+  "name": "Dojo",
+  "github_repo": "https://github.com/tensorplex-labs/dojo",
+  "emission_share_percent": 0.318,
+  "market_cap_usd": 4819362,
+  "price_usd": 0.9273
+ },
+ "53": {
+  "name": "engy",
+  "github_repo": "https://github.com/hanlinai/engy",
+  "emission_share_percent": 3.384,
+  "market_cap_usd": 32971575,
+  "price_usd": 5.3263
+ },
+ "54": {
+  "name": "Yanez",
+  "github_repo": "https://github.com/yanez-compliance/MIID-subnet",
+  "emission_share_percent": 0.063,
+  "market_cap_usd": 3408962,
+  "price_usd": 0.5675
+ },
+ "55": {
+  "name": "NIOME",
+  "github_repo": "https://github.com/genomesio/subnet-niome",
+  "emission_share_percent": 0.002,
+  "market_cap_usd": 1276793,
+  "price_usd": 0.219
+ },
+ "56": {
+  "name": "Gradients",
+  "github_repo": "https://github.com/gradients-ai/G.O.D",
+  "emission_share_percent": 1.755,
+  "market_cap_usd": 14435477,
+  "price_usd": 2.4213
+ },
+ "57": {
+  "name": "Roa",
+  "github_repo": "roa-network/roa-subnet",
+  "emission_share_percent": 0.07,
+  "market_cap_usd": 110199,
+  "price_usd": 0.7854
+ },
+ "58": {
+  "name": "Attune",
+  "github_repo": "https://github.com/robotensor/attune-subnet",
+  "emission_share_percent": 0.909,
+  "market_cap_usd": 2063206,
+  "price_usd": 1.5694
+ },
+ "59": {
+  "name": "Unknown",
+  "github_repo": null,
+  "emission_share_percent": 0.045,
+  "market_cap_usd": 319503,
+  "price_usd": 0.507
+ },
+ "60": {
+  "name": "Bitsec.ai",
+  "github_repo": "https://github.com/Bitsec-AI/sandbox",
+  "emission_share_percent": 0.008,
+  "market_cap_usd": 1766018,
+  "price_usd": 0.3185
+ },
+ "61": {
+  "name": "RedTeam",
+  "github_repo": "https://github.com/RedTeamSubnet/RedTeam",
+  "emission_share_percent": 0.128,
+  "market_cap_usd": 4124092,
+  "price_usd": 0.6861
+ },
+ "62": {
+  "name": "Ridges",
+  "github_repo": "https://github.com/ridgesai/ridges",
+  "emission_share_percent": 0.391,
+  "market_cap_usd": 6092671,
+  "price_usd": 1.004
+ },
+ "63": {
+  "name": "Enigma",
+  "github_repo": "https://github.com/qbittensor-labs/enigma",
+  "emission_share_percent": 0.059,
+  "market_cap_usd": 3275851,
+  "price_usd": 0.546
+ },
+ "64": {
+  "name": "Chutes",
+  "github_repo": "https://github.com/chutesai/chutes",
+  "emission_share_percent": 7.187,
+  "market_cap_usd": 62208607,
+  "price_usd": 9.2602
+ },
+ "65": {
+  "name": "True Performance Network",
+  "github_repo": "https://github.com/taofu-labs/true-performance-network",
+  "emission_share_percent": 0.002,
+  "market_cap_usd": 1265551,
+  "price_usd": 0.2358
+ },
+ "66": {
+  "name": "Arbos",
+  "github_repo": "https://github.com/Arbos-Life/arbos-subnet",
+  "emission_share_percent": 0.335,
+  "market_cap_usd": 5592646,
+  "price_usd": 1.0013
+ },
+ "67": {
+  "name": "Harnyx",
+  "github_repo": "https://github.com/harnyx/harnyx",
+  "emission_share_percent": 0.015,
+  "market_cap_usd": 759322,
+  "price_usd": 0.3731
+ },
+ "68": {
+  "name": "NOVA",
+  "github_repo": "https://github.com/metanova-labs/nova/",
+  "emission_share_percent": 1.709,
+  "market_cap_usd": 13864850,
+  "price_usd": 2.3604
+ },
+ "69": {
+  "name": "Herald",
+  "github_repo": "https://github.com/HeraldMedia/herald",
+  "emission_share_percent": 0.113,
+  "market_cap_usd": 1298743,
+  "price_usd": 0.6592
+ },
+ "70": {
+  "name": "Fugal",
+  "github_repo": "https://github.com/fugal-ai/fugal-subnet",
+  "emission_share_percent": 0.01,
+  "market_cap_usd": 126650,
+  "price_usd": 0.3468
+ },
+ "71": {
+  "name": "Leadpoet",
+  "github_repo": "https://github.com/leadpoet/leadpoet",
+  "emission_share_percent": 0.005,
+  "market_cap_usd": 1473147,
+  "price_usd": 0.2811
+ },
+ "72": {
+  "name": "coldev",
+  "github_repo": "https://github.com/natixnetwork/streetvision-subnet",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 1426886,
+  "price_usd": 0.2682
+ },
+ "73": {
+  "name": "Elenost",
+  "github_repo": null,
+  "emission_share_percent": 0.005,
+  "market_cap_usd": 1316675,
+  "price_usd": 0.2803
+ },
+ "74": {
+  "name": "Gittensor",
+  "github_repo": "https://github.com/entrius/gittensor/tree/main",
+  "emission_share_percent": 0.409,
+  "market_cap_usd": 5329286,
+  "price_usd": 1.0453
+ },
+ "75": {
+  "name": "Hippius",
+  "github_repo": "https://github.com/thenervelab/thebrain",
+  "emission_share_percent": 1.953,
+  "market_cap_usd": 15012256,
+  "price_usd": 2.6892
+ },
+ "76": {
+  "name": "Ormas",
+  "github_repo": "https://github.com/heroncovelabs/ormas-subnet",
+  "emission_share_percent": 0.014,
+  "market_cap_usd": 211513,
+  "price_usd": 0.3832
+ },
+ "77": {
+  "name": "Liquidity",
+  "github_repo": "https://github.com/creativebuilds/sn77",
+  "emission_share_percent": 0.097,
+  "market_cap_usd": 3857751,
+  "price_usd": 0.6227
+ },
+ "78": {
+  "name": "Sentinel",
+  "github_repo": "https://github.com/Ayoshiss/sentinel-subnet",
+  "emission_share_percent": 0.017,
+  "market_cap_usd": 80642,
+  "price_usd": 0.5972
+ },
+ "79": {
+  "name": "MVTRX",
+  "github_repo": "https://github.com/taos-im/sn-79",
+  "emission_share_percent": 0.031,
+  "market_cap_usd": 2457476,
+  "price_usd": 0.4644
+ },
+ "80": {
+  "name": "OpenRoboto",
+  "github_repo": "https://github.com/openroboto-ai/openroboto-subnet",
+  "emission_share_percent": 1.189,
+  "market_cap_usd": 5121579,
+  "price_usd": 1.7692
+ },
+ "81": {
+  "name": "Reliquary",
+  "github_repo": "https://github.com/reliquadotai/reliquary",
+  "emission_share_percent": 0.216,
+  "market_cap_usd": 4219974,
+  "price_usd": 0.8229
+ },
+ "82": {
+  "name": "Noah",
+  "github_repo": "https://github.com/Vora-Inc/NOAH",
+  "emission_share_percent": 0.988,
+  "market_cap_usd": 1045897,
+  "price_usd": 1.5729
+ },
+ "83": {
+  "name": "CliqueAI",
+  "github_repo": "https://github.com/toptensor/CliqueAI",
+  "emission_share_percent": 0.308,
+  "market_cap_usd": 3893669,
+  "price_usd": 0.9158
+ },
+ "84": {
+  "name": "Soren",
+  "github_repo": "https://github.com/sorenlabsio/soren",
+  "emission_share_percent": 1.362,
+  "market_cap_usd": 627878,
+  "price_usd": 2.0418
+ },
+ "85": {
+  "name": "Vidaio",
+  "github_repo": "https://github.com/vidaio-subnet/vidaio-subnet",
+  "emission_share_percent": 0.032,
+  "market_cap_usd": 2524069,
+  "price_usd": 0.4636
+ },
+ "86": {
+  "name": "RacksDock",
+  "github_repo": "https://github.com/Racksdock",
+  "emission_share_percent": 0.103,
+  "market_cap_usd": 396363,
+  "price_usd": 0.6561
+ },
+ "87": {
+  "name": "Provenonce",
+  "github_repo": null,
+  "emission_share_percent": 0.023,
+  "market_cap_usd": 801550,
+  "price_usd": 0.4244
+ },
+ "88": {
+  "name": "Investing",
+  "github_repo": "https://github.com/mobiusfund/investing",
+  "emission_share_percent": 0.013,
+  "market_cap_usd": 2041383,
+  "price_usd": 0.3521
+ },
+ "89": {
+  "name": "InfiniteQuant",
+  "github_repo": "https://github.com/DeltaCompute24/InfiniteQuant-Subnet",
+  "emission_share_percent": 0.024,
+  "market_cap_usd": 2139040,
+  "price_usd": 0.4295
+ },
+ "90": {
+  "name": "KubeTEE",
+  "github_repo": "https://github.com/KubeTEE-AI/kubetee-subnet",
+  "emission_share_percent": 0.826,
+  "market_cap_usd": 1988140,
+  "price_usd": 1.4416
+ },
+ "91": {
+  "name": "cascade",
+  "github_repo": "https://github.com/TensorLink-AI/cascade",
+  "emission_share_percent": 0.017,
+  "market_cap_usd": 844058,
+  "price_usd": 0.4293
+ },
+ "92": {
+  "name": "REAX",
+  "github_repo": "https://github.com/reaxlabs/reax-subnet",
+  "emission_share_percent": 2.017,
+  "market_cap_usd": 2571923,
+  "price_usd": 3.0065
+ },
+ "93": {
+  "name": "Bitcast",
+  "github_repo": "https://github.com/bitcast-network/bitcast",
+  "emission_share_percent": 1.494,
+  "market_cap_usd": 10242714,
+  "price_usd": 2.1265
+ },
+ "94": {
+  "name": "Cathedral",
+  "github_repo": "https://github.com/cathedralai/cathedral-sandbox",
+  "emission_share_percent": 0.066,
+  "market_cap_usd": 1221435,
+  "price_usd": 0.5865
+ },
+ "95": {
+  "name": "Actual",
+  "github_repo": "https://github.com/actual-computer/actual-subnet-95",
+  "emission_share_percent": 0,
+  "market_cap_usd": 3749446,
+  "price_usd": 1.2667
+ },
+ "96": {
+  "name": "Verathos",
+  "github_repo": "https://github.com/verathos-ai/verathos",
+  "emission_share_percent": 0.003,
+  "market_cap_usd": 392636,
+  "price_usd": 0.2425
+ },
+ "97": {
+  "name": "Ingot",
+  "github_repo": "https://github.com/DendriteLabs/ingot",
+  "emission_share_percent": 1.03,
+  "market_cap_usd": 4425072,
+  "price_usd": 1.7599
+ },
+ "98": {
+  "name": "NeverPlayAlone",
+  "github_repo": "https://github.com/neverplayalone/neverplayalone_subnet",
+  "emission_share_percent": 0.002,
+  "market_cap_usd": 946975,
+  "price_usd": 0.2209
+ },
+ "99": {
+  "name": "Axonry",
+  "github_repo": "https://github.com/AxOrganization/axonry",
+  "emission_share_percent": 0.868,
+  "market_cap_usd": 703682,
+  "price_usd": 1.5558
+ },
+ "100": {
+  "name": "Cortex",
+  "github_repo": "https://github.com/CortexLM/cortex",
+  "emission_share_percent": 0.009,
+  "market_cap_usd": 753044,
+  "price_usd": 0.3298
+ },
+ "101": {
+  "name": "Tag101",
+  "github_repo": "https://github.com/tag101-ai/tag101",
+  "emission_share_percent": 0.036,
+  "market_cap_usd": 1495770,
+  "price_usd": 0.4745
+ },
+ "102": {
+  "name": "ConnitoAI",
+  "github_repo": "https://github.com/Connito-AI/Connito",
+  "emission_share_percent": 0.01,
+  "market_cap_usd": 699336,
+  "price_usd": 0.3487
+ },
+ "103": {
+  "name": "Terza Inference",
+  "github_repo": "https://github.com/terza-labs/terza-miner",
+  "emission_share_percent": 0.001,
+  "market_cap_usd": 115169,
+  "price_usd": 0.1975
+ },
+ "104": {
+  "name": "TAOstatus",
+  "github_repo": "https://github.com/taostatus/taostatus-subnet",
+  "emission_share_percent": 0,
+  "market_cap_usd": 3134650,
+  "price_usd": 0.6581
+ },
+ "105": {
+  "name": "Beam",
+  "github_repo": "https://github.com/orgs/Beam-Network/repositories",
+  "emission_share_percent": 0.041,
+  "market_cap_usd": 1587540,
+  "price_usd": 0.4879
+ },
+ "106": {
+  "name": "Nodexo",
+  "github_repo": "https://github.com/nodexo-ai/nodexo",
+  "emission_share_percent": 0.003,
+  "market_cap_usd": 1231004,
+  "price_usd": 0.2606
+ },
+ "107": {
+  "name": "Minos",
+  "github_repo": "https://github.com/minos-protocol/minos_subnet",
+  "emission_share_percent": 2.551,
+  "market_cap_usd": 8447773,
+  "price_usd": 3.318
+ },
+ "108": {
+  "name": "ChipForge",
+  "github_repo": "https://github.com/TatsuProject/ChipForge_SN108",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 143956,
+  "price_usd": 0.3082
+ },
+ "109": {
+  "name": "Unknown",
+  "github_repo": null,
+  "emission_share_percent": 0,
+  "market_cap_usd": 22726,
+  "price_usd": 0.7255
+ },
+ "110": {
+  "name": "Green Compute",
+  "github_repo": null,
+  "emission_share_percent": 2.657,
+  "market_cap_usd": 12904509,
+  "price_usd": 3.4787
+ },
+ "111": {
+  "name": "Claims",
+  "github_repo": "https://github.com/DeSciClaims/Claims",
+  "emission_share_percent": 0.042,
+  "market_cap_usd": 2348041,
+  "price_usd": 0.4985
+ },
+ "112": {
+  "name": "THOR",
+  "github_repo": null,
+  "emission_share_percent": 0.733,
+  "market_cap_usd": 4319704,
+  "price_usd": 1.3285
+ },
+ "113": {
+  "name": "Elo",
+  "github_repo": "https://github.com/elobrowser/subnet113",
+  "emission_share_percent": 1.212,
+  "market_cap_usd": 639712,
+  "price_usd": 1.8529
+ },
+ "114": {
+  "name": "bitts.io",
+  "github_repo": "https://github.com/DendriteHQ/SOMA",
+  "emission_share_percent": 2.041,
+  "market_cap_usd": 7460309,
+  "price_usd": 2.8255
+ },
+ "115": {
+  "name": "MoirAI",
+  "github_repo": "https://github.com/moirai115/MoirAI",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 673226,
+  "price_usd": 0.2686
+ },
+ "116": {
+  "name": "Carbon",
+  "github_repo": "https://github.com/carbonphysicsai/Carbon",
+  "emission_share_percent": 1.489,
+  "market_cap_usd": 1479187,
+  "price_usd": 2.1489
+ },
+ "117": {
+  "name": "everyframe.studio",
+  "github_repo": "https://github.com/everyframe-studios/everyframe-miner",
+  "emission_share_percent": 0.089,
+  "market_cap_usd": 1964903,
+  "price_usd": 0.5971
+ },
+ "118": {
+  "name": "HeyDitto",
+  "github_repo": "https://github.com/orgs/ditto-assistant/repositories",
+  "emission_share_percent": 0.017,
+  "market_cap_usd": 1298935,
+  "price_usd": 0.3835
+ },
+ "119": {
+  "name": "CapabilityForge Next",
+  "github_repo": "https://github.com/capabilityforge-next/capabilityforge",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 639250,
+  "price_usd": 0.2663
+ },
+ "120": {
+  "name": "Affine",
+  "github_repo": "https://github.com/AffineFoundation/affine",
+  "emission_share_percent": 5.411,
+  "market_cap_usd": 33041663,
+  "price_usd": 6.9091
+ },
+ "121": {
+  "name": "sundae_bar",
+  "github_repo": "https://github.com/sundae-bar/bittensor-subnet",
+  "emission_share_percent": 0.037,
+  "market_cap_usd": 1683085,
+  "price_usd": 0.4779
+ },
+ "122": {
+  "name": "CookingTAO",
+  "github_repo": "https://github.com/CookingTao",
+  "emission_share_percent": 0.012,
+  "market_cap_usd": 460495,
+  "price_usd": 0.3572
+ },
+ "123": {
+  "name": "MANTIS",
+  "github_repo": "https://github.com/Barbariandev/MANTIS",
+  "emission_share_percent": 0.002,
+  "market_cap_usd": 1084914,
+  "price_usd": 0.2352
+ },
+ "124": {
+  "name": "Swarm",
+  "github_repo": "https://github.com/swarm-subnet/swarm",
+  "emission_share_percent": 0.482,
+  "market_cap_usd": 5156668,
+  "price_usd": 1.1153
+ },
+ "125": {
+  "name": "Refinery",
+  "github_repo": "https://github.com/Barbariandev/refinery",
+  "emission_share_percent": 0.004,
+  "market_cap_usd": 994205,
+  "price_usd": 0.2721
+ },
+ "126": {
+  "name": "Attelier",
+  "github_repo": "https://github.com/attelierai/attelierai_subnet/",
+  "emission_share_percent": 0.035,
+  "market_cap_usd": 890031,
+  "price_usd": 0.4724
+ },
+ "127": {
+  "name": "Zils",
+  "github_repo": "https://github.com/ooo-hq/zils",
+  "emission_share_percent": 0.007,
+  "market_cap_usd": 1108959,
+  "price_usd": 0.3258
+ },
+ "128": {
+  "name": "ByteLeap",
+  "github_repo": "https://github.com/byteleapai/byteleap-Miner",
+  "emission_share_percent": 0.025,
+  "market_cap_usd": 2107906,
+  "price_usd": 0.4309
+ },
+ "129": {
+  "name": "Microtensor",
+  "github_repo": "https://github.com/microtensor-io/microtensor-subnet",
+  "emission_share_percent": 0.128,
+  "market_cap_usd": 189977,
+  "price_usd": 0.7538
+ },
+ "130": {
+  "name": "Atlas",
+  "github_repo": "https://github.com/atlas-compute/atlas-compute",
+  "emission_share_percent": 1.06,
+  "market_cap_usd": 410647,
+  "price_usd": 1.7723
+ },
+ "131": {
+  "name": "Unidroid",
+  "github_repo": "https://github.com/Unidroid-AI/unidroid-subnet",
+  "emission_share_percent": 0.729,
+  "market_cap_usd": 268940,
+  "price_usd": 1.4181
+ },
+ "132": {
+  "name": "kitani",
+  "github_repo": "https://github.com/kitani-inc/kitani-subnet",
+  "emission_share_percent": 0.102,
+  "market_cap_usd": 161286,
+  "price_usd": 0.7989
+ },
+ "133": {
+  "name": "signet",
+  "github_repo": "https://github.com/Signtech-Lab/signet-subnet",
+  "emission_share_percent": 0.026,
+  "market_cap_usd": 103540,
+  "price_usd": 0.5716
+ },
+ "134": {
+  "name": "Chain Insights",
+  "github_repo": null,
+  "emission_share_percent": 0.002,
+  "market_cap_usd": 61831,
+  "price_usd": 1.1179
+ },
+ "135": {
+  "name": "Layer 1",
+  "github_repo": "https://github.com/layer1compute/layer1",
+  "emission_share_percent": 3.929,
+  "market_cap_usd": 774208,
+  "price_usd": 5.1554
+ },
+ "136": {
+  "name": "Livedreams",
+  "github_repo": null,
+  "emission_share_percent": 0.346,
+  "market_cap_usd": 195342,
+  "price_usd": 1.6449
+ },
+ "137": {
+  "name": "Prexon AI",
+  "github_repo": "https://github.com/prexon-ai/prexon-subnet",
+  "emission_share_percent": 0.02,
+  "market_cap_usd": 71975,
+  "price_usd": 0.8465
+ },
+ "138": {
+  "name": "Unknown",
+  "github_repo": null,
+  "emission_share_percent": 0,
+  "market_cap_usd": 30699,
+  "price_usd": 0.7131
+ },
+ "139": {
+  "name": "Tisney",
+  "github_repo": null,
+  "emission_share_percent": 0.006,
+  "market_cap_usd": 109799,
+  "price_usd": 1.1807
+ },
+ "140": {
+  "name": "Honmono",
+  "github_repo": "https://github.com/Honmono-ai/honmono-subnet",
+  "emission_share_percent": 0,
+  "market_cap_usd": 245547,
+  "price_usd": 5.1002
+ },
+ "141": {
+  "name": "TensorArx",
+  "github_repo": null,
+  "emission_share_percent": 0.677,
+  "market_cap_usd": 252691,
+  "price_usd": 4.1386
+ },
+ "142": {
+  "name": "RADiant",
+  "github_repo": "https://github.com/RADiant-subnet/RADiant-subnet",
+  "emission_share_percent": 0,
+  "market_cap_usd": 31321,
+  "price_usd": 0.6787
+ }
+}

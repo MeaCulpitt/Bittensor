@@ -1,5 +1,7 @@
 # Subnet 44: Score
 
+> Registry name was `Score` — updated to live chain name `Autonomy` (2026-12-23, taostats block 9,788,739). Owner rebrand; coverage: [taodaily 2026-12-23](https://taodaily.io/scores-rebrand-to-autonomy-signals-sn44s-bet-on-the-future-of-ai-agents/).
+
 ## One-liner
 Computer-vision research company: miners train vision models on-chain; products turn existing cameras into operational intelligence ("Making every camera intelligent")
 

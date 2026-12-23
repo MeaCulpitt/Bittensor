@@ -2,6 +2,8 @@
 
 > Registry name was `FakeNews` — updated to live chain name `conjectures`.
 
+> Registry name was `conjectures` — updated to live chain name `Arbos` (2026-12-23, block 9,788,739). Chain-registered GitHub also moved: conjectures-io/conjectures-validator → Arbos-Life/arbos-subnet.
+
 ## One-liner
 Owner describes it as: Incentivizing breakthroughs on decades-old open mathematical conjectures [1]
 ## Product / service

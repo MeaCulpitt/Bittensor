@@ -1,5 +1,7 @@
 # Subnet 86: RacksDock
 
+> Registry name was `OnSale` — live chain name `RacksDock` by the 2026-12-15 profile refresh; live_names.json synced to it 2026-12-23 (block 9,788,739).
+
 ## One-liner
 Decentralized AI cloud: dedicated NVIDIA B300 GPU servers from independent providers, verified by the network.
 
