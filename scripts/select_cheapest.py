@@ -15,10 +15,11 @@ Prompt classification (deterministic, no LLM in the loop):
   level     --level nano|small|mid|large|frontier (any level when omitted)
 
 Funds:
-  --funded chutes,engy,kitani,terza,saygm  (or SN64,SN132,...). When omitted,
-  all live sources are treated as funded. When no funded subnet can serve the
-  prompt, the cheapest overall candidate is printed for comparison and the
-  exit code is 3.
+  --funded chutes,engy,kitani,terza,saygm  (or SN64,..., or `all`). Current user
+  default is CHUTES ONLY (funded subnets as of 2026-12-23) — update the
+  DEFAULT_FUNDED set below or pass --funded explicitly. When no funded subnet
+  can serve the prompt, the cheapest overall candidate is printed for
+  comparison and the exit code is 3.
 
 Usage:
   python3 scripts/select_cheapest.py "Summarize this paper" --funded chutes,kitani
@@ -36,6 +37,10 @@ import llm_price_by_level as lpl
 PROVIDERS = {"chutes": 64, "engy": 53, "kitani": 132, "terza": 103, "saygm": 28}
 SN_NAME = {64: "Chutes (SN64)", 53: "engy (SN53)", 132: "Kitani (SN132)",
            103: "Terza (SN103)", 28: "SayGM (SN28)"}
+
+# User's funded subnets (prepaid balance / API key) — 2026-12-23: Chutes only.
+# Update here as funding changes, or override per call with --funded.
+DEFAULT_FUNDED = {PROVIDERS["chutes"]}
 
 OUT_FN = {"image": "image-gen", "video": "video-gen", "audio": "tts", "music": "music"}
 
@@ -99,7 +104,9 @@ def main():
     ap.add_argument("--level", choices=["nano", "small", "mid", "large", "frontier"],
                     help="required size level (any level when omitted)")
     ap.add_argument("--funded", metavar="LIST",
-                    help="funded subnets: chutes,engy,kitani,terza,saygm (or SN64,...); default: all live")
+                    help="funded subnets: chutes,engy,kitani,terza,saygm (or SN64,..., or all); "
+                         "default: " + ",".join(k for k, v in sorted(PROVIDERS.items(), key=lambda kv: kv[1])
+                                                if v in DEFAULT_FUNDED))
     ap.add_argument("--json", dest="json_path", metavar="PATH", help="write selection + runners to PATH")
     args = ap.parse_args()
 
@@ -112,10 +119,15 @@ def main():
     prompt = (prompt or "").strip()
 
     fn, out_fn = classify(args, prompt)
-    try:
-        funded = parse_funded(args.funded) if args.funded else None
-    except ValueError as e:
-        ap.error(str(e))
+    if args.funded is None:
+        funded = set(DEFAULT_FUNDED)
+    elif args.funded.strip().lower() == "all":
+        funded = None
+    else:
+        try:
+            funded = parse_funded(args.funded)
+        except ValueError as e:
+            ap.error(str(e))
 
     _, sources, models = lpl.run(quiet=True)
     if not any(v.get("ok") for v in sources.values()):
@@ -137,7 +149,7 @@ def main():
     fallback = min(pool, key=key) if (pool and pick is None) else None
     runners = sorted(pool_funded if pool_funded else pool, key=key)[1:4]
 
-    funded_str = ", ".join(sorted(SN_NAME[s] for s in funded)) if funded else "all live sources (no --funded given)"
+    funded_str = ", ".join(sorted(SN_NAME[s] for s in funded)) if funded else "all subnets (--funded all)"
     ip, op, suf = fmt_price(pick) if pick else fmt_price(fallback)
 
     lines = []
